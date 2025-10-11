@@ -1,65 +1,67 @@
 // src/index.ts
-import { ReputationCalculator } from './core/reputation/calculators/ReputationCalculator';
+import { ReputationService } from './core/reputation/services/ReputationService';
 import { ValidationService } from './core/validation/services/ValidationService';
 import { SmartContractService } from './core/smart-contracts/services/SmartContractService';
 import { KnowledgeService } from './core/knowledge/services/KnowledgeService';
 import { ContributionType, ReputationLevel } from './shared/types';
 
 /**
- * Main application entry point
- * Demonstrates the integration of all modules
+ * Главная точка входа приложения
+ * Демонстрирует интеграцию всех модулей согласно архитектурной документации
  */
 export class V12NexusApp {
-  private reputationCalculator: ReputationCalculator;
+  private reputationService: ReputationService;
   private validationService: ValidationService;
   private smartContractService: SmartContractService;
   private knowledgeService: KnowledgeService;
 
   constructor() {
-    this.reputationCalculator = new ReputationCalculator();
+    this.reputationService = new ReputationService();
     this.validationService = new ValidationService();
     this.smartContractService = new SmartContractService();
     this.knowledgeService = new KnowledgeService();
   }
 
   /**
-   * Initialize the application
+   * Инициализация приложения
    */
   public async initialize(): Promise<void> {
-    console.log('Initializing V12 Nexus Application...');
+    console.log('Инициализация V12 Nexus Application...');
     
-    // Initialize services
+    // Инициализация сервисов
     await this.initializeServices();
     
-    console.log('V12 Nexus Application initialized successfully!');
+    console.log('V12 Nexus Application успешно инициализировано!');
   }
 
   /**
-   * Process a new contribution
+   * Обработать новый вклад
+   * Полная реализация потока обработки вкладов
    */
   public async processContribution(contribution: any): Promise<any> {
-    console.log('Processing contribution:', contribution.id);
+    console.log('Обработка вклада:', contribution.id);
     
-    // Step 1: Validate contribution
+    // Шаг 1: Валидация вклада
     const validationResult = await this.validationService.validateContribution(contribution);
-    console.log('Validation result:', validationResult.status);
+    console.log('Результат валидации:', validationResult.status);
     
-    // Step 2: Update contribution with validation score
+    // Шаг 2: Обновление вклада с оценкой валидации
     contribution.verified = validationResult.status === 'approved';
     contribution.validationScore = validationResult.score;
     
-    // Step 3: Calculate reputation
-    const reputation = this.reputationCalculator.calculateReputation([contribution]);
-    console.log('Reputation calculated:', reputation.score, reputation.level);
+    // Шаг 3: Обновление репутации
+    await this.reputationService.updateReputation(contribution.userId, contribution);
+    const reputation = await this.reputationService.calculateReputation(contribution.userId);
+    console.log('Репутация рассчитана:', reputation.score, reputation.level);
     
-    // Step 4: Distribute rewards if approved
+    // Шаг 4: Распределение наград если одобрено
     if (contribution.verified) {
       const reward = await this.smartContractService.distributeReward(
         contribution.id,
         contribution.userId,
         contribution.value
       );
-      console.log('Reward distributed:', reward.status);
+      console.log('Награда распределена:', reward.status);
     }
     
     return {
@@ -71,7 +73,7 @@ export class V12NexusApp {
   }
 
   /**
-   * Create knowledge content
+   * Создать образовательный контент
    */
   public async createKnowledgeContent(
     title: string,
@@ -81,7 +83,7 @@ export class V12NexusApp {
     authorId: string,
     content: string
   ): Promise<any> {
-    console.log('Creating knowledge content:', title);
+    console.log('Создание образовательного контента:', title);
     
     const knowledgeItem = await this.knowledgeService.createKnowledgeItem(
       title,
@@ -92,20 +94,20 @@ export class V12NexusApp {
       content
     );
     
-    console.log('Knowledge content created:', knowledgeItem.id);
+    console.log('Образовательный контент создан:', knowledgeItem.id);
     return knowledgeItem;
   }
 
   /**
-   * Get application metrics
+   * Получить метрики приложения
    */
   public getMetrics(): any {
     return {
       reputation: {
-        weights: this.reputationCalculator.getWeights()
+        weights: this.reputationService.getWeights()
       },
       validation: {
-        // Add validation metrics
+        // Добавить метрики валидации
       },
       smartContracts: this.smartContractService.getMetrics(),
       knowledge: this.knowledgeService.getMetrics()
@@ -113,25 +115,25 @@ export class V12NexusApp {
   }
 
   /**
-   * Initialize all services
+   * Инициализировать все сервисы
    */
   private async initializeServices(): Promise<void> {
-    // Initialize validation rules
-    console.log('Initializing validation service...');
+    // Инициализация правил валидации
+    console.log('Инициализация сервиса валидации...');
     
-    // Initialize smart contracts
-    console.log('Initializing smart contract service...');
+    // Инициализация смарт-контрактов
+    console.log('Инициализация сервиса смарт-контрактов...');
     
-    // Initialize knowledge base
-    console.log('Initializing knowledge service...');
+    // Инициализация базы знаний
+    console.log('Инициализация сервиса знаний...');
     
-    console.log('All services initialized');
+    console.log('Все сервисы инициализированы');
   }
 }
 
-// Export for use in other modules
+// Экспорт для использования в других модулях
 export * from './shared/types';
-export * from './core/reputation/calculators/ReputationCalculator';
+export * from './core/reputation/services/ReputationService';
 export * from './core/validation/services/ValidationService';
 export * from './core/smart-contracts/services/SmartContractService';
 export * from './core/knowledge/services/KnowledgeService';

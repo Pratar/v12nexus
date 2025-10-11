@@ -12,7 +12,7 @@ export class ReputationController {
   }
 
   /**
-   * Get user reputation
+   * Получить репутацию пользователя
    */
   public async getUserReputation(req: Request, res: Response): Promise<void> {
     try {

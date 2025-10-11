@@ -1,25 +1,25 @@
 // src/api/rest/routes/reputation.ts
 import { Router } from 'express';
 import { ReputationController } from '../controllers/ReputationController';
-import { authMiddleware } from '../middleware/auth';
+import { authMiddleware, authorizeMiddleware } from '../middleware/auth';
 import { validationMiddleware } from '../middleware/validation';
 
 const router = Router();
 const reputationController = new ReputationController();
 
-// Get user reputation
+// Получить репутацию пользователя
 router.get('/:userId', authMiddleware, reputationController.getUserReputation);
 
-// Calculate reputation
+// Рассчитать репутацию
 router.post('/calculate', authMiddleware, validationMiddleware, reputationController.calculateReputation);
 
-// Get reputation history
+// Получить историю репутации
 router.get('/:userId/history', authMiddleware, reputationController.getReputationHistory);
 
-// Get reputation metrics
+// Получить метрики репутации
 router.get('/metrics/overview', authMiddleware, reputationController.getMetrics);
 
-// Update contribution weights (admin only)
-router.put('/weights', authMiddleware, reputationController.updateWeights);
+// Обновить веса вкладов (только для администраторов)
+router.put('/weights', authMiddleware, authorizeMiddleware('admin'), validationMiddleware, reputationController.updateWeights);
 
 export { router as reputationRoutes };
