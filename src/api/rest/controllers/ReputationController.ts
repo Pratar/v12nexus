@@ -1,14 +1,14 @@
 // src/api/rest/controllers/ReputationController.ts
 import { Request, Response } from 'express';
-import { ReputationCalculator } from '../../../core/reputation/calculators/ReputationCalculator';
+import { ReputationService } from '../../../core/reputation/services/ReputationService';
 import { Contribution, ReputationScore } from '../../../shared/types';
 import { ApiResponse } from '../../../shared/types/common';
 
 export class ReputationController {
-  private reputationCalculator: ReputationCalculator;
+  private reputationService: ReputationService;
 
   constructor() {
-    this.reputationCalculator = new ReputationCalculator();
+    this.reputationService = new ReputationService();
   }
 
   /**
@@ -21,7 +21,7 @@ export class ReputationController {
       // In a real implementation, this would fetch from database
       const contributions: Contribution[] = []; // Mock data
       
-      const reputation = this.reputationCalculator.calculateReputation(contributions);
+      const reputation = await this.reputationService.calculateReputation(userId);
       
       const response: ApiResponse<ReputationScore> = {
         success: true,
@@ -52,7 +52,7 @@ export class ReputationController {
         throw new Error('Contributions must be an array');
       }
 
-      const reputation = this.reputationCalculator.calculateReputation(contributions);
+      const reputation = await this.reputationService.calculateReputation(userId);
       
       const response: ApiResponse<ReputationScore> = {
         success: true,

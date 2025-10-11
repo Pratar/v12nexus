@@ -3,65 +3,71 @@ import { ReputationService } from './core/reputation/services/ReputationService'
 import { ValidationService } from './core/validation/services/ValidationService';
 import { SmartContractService } from './core/smart-contracts/services/SmartContractService';
 import { KnowledgeService } from './core/knowledge/services/KnowledgeService';
+import { GovernanceService } from './core/governance/services/GovernanceService';
+import { AuthService } from './core/auth/services/AuthService';
 import { ContributionType, ReputationLevel } from './shared/types';
 
 /**
- * Главная точка входа приложения
- * Демонстрирует интеграцию всех модулей согласно архитектурной документации
+ * Main application entry point
+ * Demonstrates integration of all modules per architecture documentation
  */
 export class V12NexusApp {
   private reputationService: ReputationService;
   private validationService: ValidationService;
   private smartContractService: SmartContractService;
   private knowledgeService: KnowledgeService;
+  private governanceService: GovernanceService;
+  private authService: AuthService;
 
   constructor() {
     this.reputationService = new ReputationService();
     this.validationService = new ValidationService();
     this.smartContractService = new SmartContractService();
     this.knowledgeService = new KnowledgeService();
+    this.governanceService = new GovernanceService();
+    this.authService = new AuthService();
   }
 
   /**
-   * Инициализация приложения
+   * Initialize the application
    */
   public async initialize(): Promise<void> {
-    console.log('Инициализация V12 Nexus Application...');
+    console.log('Initializing V12 Nexus Application...');
     
-    // Инициализация сервисов
+    // Initialize all services
     await this.initializeServices();
     
-    console.log('V12 Nexus Application успешно инициализировано!');
+    console.log('V12 Nexus Application successfully initialized!');
   }
 
   /**
-   * Обработать новый вклад
-   * Полная реализация потока обработки вкладов
+   * Process new contribution
+   * Full implementation of contribution processing flow
    */
   public async processContribution(contribution: any): Promise<any> {
-    console.log('Обработка вклада:', contribution.id);
+    console.log('Processing contribution:', contribution.id);
     
-    // Шаг 1: Валидация вклада
+    // Step 1: Validate contribution
     const validationResult = await this.validationService.validateContribution(contribution);
-    console.log('Результат валидации:', validationResult.status);
+    console.log('Validation result:', validationResult.status);
     
-    // Шаг 2: Обновление вклада с оценкой валидации
+    // Step 2: Update contribution with validation score
     contribution.verified = validationResult.status === 'approved';
     contribution.validationScore = validationResult.score;
     
-    // Шаг 3: Обновление репутации
+    // Step 3: Update reputation
     await this.reputationService.updateReputation(contribution.userId, contribution);
     const reputation = await this.reputationService.calculateReputation(contribution.userId);
-    console.log('Репутация рассчитана:', reputation.score, reputation.level);
+    console.log('Reputation calculated:', reputation.score, reputation.level);
     
-    // Шаг 4: Распределение наград если одобрено
+    // Step 4: Distribute rewards if approved
     if (contribution.verified) {
       const reward = await this.smartContractService.distributeReward(
         contribution.id,
         contribution.userId,
         contribution.value
       );
-      console.log('Награда распределена:', reward.status);
+      console.log('Reward distributed:', reward.status);
     }
     
     return {
@@ -73,7 +79,7 @@ export class V12NexusApp {
   }
 
   /**
-   * Создать образовательный контент
+   * Create knowledge content
    */
   public async createKnowledgeContent(
     title: string,
@@ -83,7 +89,7 @@ export class V12NexusApp {
     authorId: string,
     content: string
   ): Promise<any> {
-    console.log('Создание образовательного контента:', title);
+    console.log('Creating knowledge content:', title);
     
     const knowledgeItem = await this.knowledgeService.createKnowledgeItem(
       title,
@@ -94,12 +100,46 @@ export class V12NexusApp {
       content
     );
     
-    console.log('Образовательный контент создан:', knowledgeItem.id);
+    console.log('Knowledge content created:', knowledgeItem.id);
     return knowledgeItem;
   }
 
   /**
-   * Получить метрики приложения
+   * Create governance proposal
+   */
+  public async createProposal(
+    title: string,
+    description: string,
+    type: any,
+    proposerId: string
+  ): Promise<any> {
+    console.log('Creating governance proposal:', title);
+    
+    const proposal = await this.governanceService.createProposal(
+      title,
+      description,
+      type,
+      proposerId
+    );
+    
+    console.log('Governance proposal created:', proposal.id);
+    return proposal;
+  }
+
+  /**
+   * Authenticate user
+   */
+  public async authenticateUser(credentials: any): Promise<any> {
+    console.log('Authenticating user:', credentials.email || credentials.walletAddress);
+    
+    const session = await this.authService.authenticate(credentials);
+    console.log('User authenticated:', session.userId);
+    
+    return session;
+  }
+
+  /**
+   * Get application metrics
    */
   public getMetrics(): any {
     return {
@@ -107,33 +147,43 @@ export class V12NexusApp {
         weights: this.reputationService.getWeights()
       },
       validation: {
-        // Добавить метрики валидации
+        // Add validation metrics
       },
       smartContracts: this.smartContractService.getMetrics(),
-      knowledge: this.knowledgeService.getMetrics()
+      knowledge: this.knowledgeService.getMetrics(),
+      governance: this.governanceService.getMetrics(),
+      auth: this.authService.getMetrics()
     };
   }
 
   /**
-   * Инициализировать все сервисы
+   * Initialize all services
    */
   private async initializeServices(): Promise<void> {
-    // Инициализация правил валидации
-    console.log('Инициализация сервиса валидации...');
+    // Initialize validation rules
+    console.log('Initializing validation service...');
     
-    // Инициализация смарт-контрактов
-    console.log('Инициализация сервиса смарт-контрактов...');
+    // Initialize smart contracts
+    console.log('Initializing smart contract service...');
     
-    // Инициализация базы знаний
-    console.log('Инициализация сервиса знаний...');
+    // Initialize knowledge base
+    console.log('Initializing knowledge service...');
     
-    console.log('Все сервисы инициализированы');
+    // Initialize governance
+    console.log('Initializing governance service...');
+    
+    // Initialize authentication
+    console.log('Initializing auth service...');
+    
+    console.log('All services initialized');
   }
 }
 
-// Экспорт для использования в других модулях
+// Export for use in other modules
 export * from './shared/types';
 export * from './core/reputation/services/ReputationService';
 export * from './core/validation/services/ValidationService';
 export * from './core/smart-contracts/services/SmartContractService';
 export * from './core/knowledge/services/KnowledgeService';
+export * from './core/governance/services/GovernanceService';
+export * from './core/auth/services/AuthService';
