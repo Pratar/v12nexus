@@ -21,6 +21,10 @@ out/
 v12_*
 /dev/shm/v12*
 
+# Cursor and documentation
+.cursorrules
+docs/*.tex
+
 # Logs
 logs/
 *.log
