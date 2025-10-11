@@ -1,5 +1,6 @@
 // tests/fixtures/testData.ts
 import { Contribution, ContributionType, KnowledgeItem, LearningPath, Proposal, User, Vote } from '../../src/shared/types';
+import { randomBytes } from 'crypto';
 
 /**
  * Test Data Fixtures for V12 Nexus Testing
@@ -44,7 +45,7 @@ export async function createTestUser(
   testDb: any,
   userData: Partial<TestUser> = {}
 ): Promise<TestUser> {
-  const userId = `test-user-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
+  const userId = `test-user-${Date.now()}-${randomBytes(8).toString('hex')}`;
 
   const user: TestUser = {
     id: userId,
