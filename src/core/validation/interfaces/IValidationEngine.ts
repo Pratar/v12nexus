@@ -1,5 +1,5 @@
 // src/core/validation/interfaces/IValidationEngine.ts
-import { Contribution, ValidationResult, ValidationStatus, Validator } from '../../types';
+import { Contribution, ValidationResult, ValidationStatus, Validator } from '../../../shared/types';
 
 /**
  * Интерфейс движка валидации
@@ -11,17 +11,17 @@ export interface IValidationEngine {
    * V_i(t) = α·V_auto(t) + β·V_peer(t) + γ·V_expert(t)
    */
   validateContribution(contribution: Contribution): Promise<ValidationResult>;
-  
+
   /**
    * Получить статус валидации
    */
   getValidationStatus(contributionId: string): Promise<ValidationStatus>;
-  
+
   /**
    * Назначить валидаторов
    */
   assignValidators(contributionId: string): Promise<Validator[]>;
-  
+
   /**
    * Получить метрики валидации
    */

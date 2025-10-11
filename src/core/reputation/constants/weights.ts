@@ -1,5 +1,5 @@
 // src/core/reputation/constants/weights.ts
-import { ContributionType } from '../../types';
+import { ContributionType } from '../../../shared/types';
 
 /**
  * Contribution type weights based on mathematical model from v12.tex
