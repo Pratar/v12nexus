@@ -1,5 +1,5 @@
 // tests/fixtures/testData.ts
-import { Contribution, ContributionType, User, Proposal, Vote, KnowledgeItem, LearningPath } from '../../src/shared/types';
+import { Contribution, ContributionType, KnowledgeItem, LearningPath, Proposal, User, Vote } from '../../src/shared/types';
 
 /**
  * Test Data Fixtures for V12 Nexus Testing
@@ -45,7 +45,7 @@ export async function createTestUser(
   userData: Partial<TestUser> = {}
 ): Promise<TestUser> {
   const userId = `test-user-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
-  
+
   const user: TestUser = {
     id: userId,
     name: userData.name || 'Test User',
@@ -65,7 +65,7 @@ export async function createTestUser(
       website: 'https://example.com'
     }
   };
-  
+
   testDb.users.set(userId, user);
   return user;
 }
@@ -78,7 +78,7 @@ export async function createTestContribution(
   contributionData: Partial<TestContribution> = {}
 ): Promise<TestContribution> {
   const contributionId = `test-contrib-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
-  
+
   const contribution: TestContribution = {
     id: contributionId,
     userId: contributionData.userId || 'test-user-1',
@@ -93,7 +93,7 @@ export async function createTestContribution(
     expectedValidationScore: contributionData.expectedValidationScore || 0.9,
     expectedReputationGain: contributionData.expectedReputationGain || 45
   };
-  
+
   testDb.contributions.set(contributionId, contribution);
   return contribution;
 }
@@ -106,7 +106,7 @@ export async function createTestProposal(
   proposalData: Partial<TestProposal> = {}
 ): Promise<TestProposal> {
   const proposalId = `test-proposal-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
-  
+
   const proposal: TestProposal = {
     id: proposalId,
     title: proposalData.title || 'Test Proposal',
@@ -122,7 +122,7 @@ export async function createTestProposal(
     expectedVotes: proposalData.expectedVotes || 100,
     expectedOutcome: proposalData.expectedOutcome || 'approved'
   };
-  
+
   testDb.proposals.set(proposalId, proposal);
   return proposal;
 }
@@ -135,7 +135,7 @@ export async function createTestVote(
   voteData: Partial<Vote> = {}
 ): Promise<Vote> {
   const voteId = `test-vote-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
-  
+
   const vote: Vote = {
     id: voteId,
     proposalId: voteData.proposalId || 'test-proposal-1',
@@ -145,7 +145,7 @@ export async function createTestVote(
     createdAt: voteData.createdAt || new Date(),
     comments: voteData.comments || 'Test vote comment'
   };
-  
+
   testDb.votes.set(voteId, vote);
   return vote;
 }
@@ -158,7 +158,7 @@ export async function createTestKnowledgeItem(
   knowledgeData: Partial<KnowledgeItem> = {}
 ): Promise<KnowledgeItem> {
   const knowledgeId = `test-knowledge-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
-  
+
   const knowledgeItem: KnowledgeItem = {
     id: knowledgeId,
     title: knowledgeData.title || 'Test Knowledge Item',
@@ -177,7 +177,7 @@ export async function createTestKnowledgeItem(
     createdAt: knowledgeData.createdAt || new Date(),
     updatedAt: knowledgeData.updatedAt || new Date()
   };
-  
+
   testDb.knowledgeItems.set(knowledgeId, knowledgeItem);
   return knowledgeItem;
 }
@@ -190,7 +190,7 @@ export async function createTestLearningPath(
   pathData: Partial<LearningPath> = {}
 ): Promise<LearningPath> {
   const pathId = `test-path-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
-  
+
   const learningPath: LearningPath = {
     id: pathId,
     title: pathData.title || 'Test Learning Path',
@@ -206,7 +206,7 @@ export async function createTestLearningPath(
     createdAt: pathData.createdAt || new Date(),
     updatedAt: pathData.updatedAt || new Date()
   };
-  
+
   testDb.learningPaths.set(pathId, learningPath);
   return learningPath;
 }
@@ -220,7 +220,7 @@ export async function createMultipleTestUsers(
   baseData: Partial<TestUser> = {}
 ): Promise<TestUser[]> {
   const users: TestUser[] = [];
-  
+
   for (let i = 0; i < count; i++) {
     const user = await createTestUser(testDb, {
       ...baseData,
@@ -230,7 +230,7 @@ export async function createMultipleTestUsers(
     });
     users.push(user);
   }
-  
+
   return users;
 }
 
@@ -244,7 +244,7 @@ export async function createMultipleTestContributions(
   baseData: Partial<TestContribution> = {}
 ): Promise<TestContribution[]> {
   const contributions: TestContribution[] = [];
-  
+
   for (let i = 0; i < count; i++) {
     const contribution = await createTestContribution(testDb, {
       ...baseData,
@@ -256,7 +256,7 @@ export async function createMultipleTestContributions(
     });
     contributions.push(contribution);
   }
-  
+
   return contributions;
 }
 
@@ -272,14 +272,14 @@ export async function createCompleteWorkflowTestData(testDb: any): Promise<{
 }> {
   // Create test users
   const users = await createMultipleTestUsers(testDb, 10);
-  
+
   // Create test contributions for each user
   const contributions: TestContribution[] = [];
   for (const user of users) {
     const userContributions = await createMultipleTestContributions(testDb, 5, user.id);
     contributions.push(...userContributions);
   }
-  
+
   // Create test proposals
   const proposals: TestProposal[] = [];
   for (let i = 0; i < 5; i++) {
@@ -290,7 +290,7 @@ export async function createCompleteWorkflowTestData(testDb: any): Promise<{
     });
     proposals.push(proposal);
   }
-  
+
   // Create test knowledge items
   const knowledgeItems: KnowledgeItem[] = [];
   for (let i = 0; i < 10; i++) {
@@ -301,7 +301,7 @@ export async function createCompleteWorkflowTestData(testDb: any): Promise<{
     });
     knowledgeItems.push(knowledgeItem);
   }
-  
+
   // Create test learning paths
   const learningPaths: LearningPath[] = [];
   for (let i = 0; i < 3; i++) {
@@ -313,7 +313,7 @@ export async function createCompleteWorkflowTestData(testDb: any): Promise<{
     });
     learningPaths.push(learningPath);
   }
-  
+
   return {
     users,
     contributions,
@@ -332,7 +332,7 @@ export async function createPerformanceTestData(testDb: any): Promise<{
 }> {
   // Create 1000 users for performance testing
   const users = await createMultipleTestUsers(testDb, 1000);
-  
+
   // Create 5000 contributions for performance testing
   const contributions: TestContribution[] = [];
   for (let i = 0; i < 5000; i++) {
@@ -347,7 +347,7 @@ export async function createPerformanceTestData(testDb: any): Promise<{
     });
     contributions.push(contribution);
   }
-  
+
   return { users, contributions };
 }
 
@@ -361,7 +361,7 @@ export async function createLoadTestData(testDb: any): Promise<{
 }> {
   // Create 10000 users for load testing
   const users = await createMultipleTestUsers(testDb, 10000);
-  
+
   // Create 50000 contributions for load testing
   const contributions: TestContribution[] = [];
   for (let i = 0; i < 50000; i++) {
@@ -376,7 +376,7 @@ export async function createLoadTestData(testDb: any): Promise<{
     });
     contributions.push(contribution);
   }
-  
+
   // Create 1000 proposals for load testing
   const proposals: TestProposal[] = [];
   for (let i = 0; i < 1000; i++) {
@@ -389,7 +389,7 @@ export async function createLoadTestData(testDb: any): Promise<{
     });
     proposals.push(proposal);
   }
-  
+
   return { users, contributions, proposals };
 }
 
@@ -404,7 +404,7 @@ export async function createIntegrationTestData(testDb: any): Promise<{
 }> {
   // Create 100 users for integration testing
   const users = await createMultipleTestUsers(testDb, 100);
-  
+
   // Create 500 contributions for integration testing
   const contributions: TestContribution[] = [];
   for (let i = 0; i < 500; i++) {
@@ -419,7 +419,7 @@ export async function createIntegrationTestData(testDb: any): Promise<{
     });
     contributions.push(contribution);
   }
-  
+
   // Create 50 proposals for integration testing
   const proposals: TestProposal[] = [];
   for (let i = 0; i < 50; i++) {
@@ -432,7 +432,7 @@ export async function createIntegrationTestData(testDb: any): Promise<{
     });
     proposals.push(proposal);
   }
-  
+
   // Create votes for proposals
   const votes: Vote[] = [];
   for (const proposal of proposals) {
@@ -448,7 +448,7 @@ export async function createIntegrationTestData(testDb: any): Promise<{
       votes.push(vote);
     }
   }
-  
+
   return { users, contributions, proposals, votes };
 }
 
