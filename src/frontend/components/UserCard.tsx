@@ -1,102 +1,104 @@
 // src/frontend/components/UserCard.tsx
 import React from 'react';
-import { User, ReputationScore, ReputationLevel } from '@/types';
+import { ReputationLevel, ReputationScore } from '../../shared/types';
 
 interface UserCardProps {
-  user: User;
-  reputation: ReputationScore;
-  onReputationUpdate?: (userId: string) => void;
+  user: {
+    id: string;
+    name: string;
+    email: string;
+    profileImage?: string;
+  };
+  reputation?: ReputationScore;
+  showReputation?: boolean;
 }
-
-const ReputationLevelIcon: React.FC<{ level: ReputationLevel }> = ({ level }) => {
-  const icons = {
-    [ReputationLevel.SEEDLING]: '🌱',
-    [ReputationLevel.SPROUT]: '🌿',
-    [ReputationLevel.TREE]: '🌳',
-    [ReputationLevel.FOREST]: '🌲'
-  };
-
-  return <span className="text-2xl">{icons[level]}</span>;
-};
-
-const ReputationLevelName: React.FC<{ level: ReputationLevel }> = ({ level }) => {
-  const names = {
-    [ReputationLevel.SEEDLING]: 'Seedling',
-    [ReputationLevel.SPROUT]: 'Sprout',
-    [ReputationLevel.TREE]: 'Tree',
-    [ReputationLevel.FOREST]: 'Forest'
-  };
-
-  return <span className="font-semibold text-gray-700">{names[level]}</span>;
-};
 
 export const UserCard: React.FC<UserCardProps> = ({ 
   user, 
   reputation, 
-  onReputationUpdate 
+  showReputation = true 
 }) => {
-  const handleUpdateClick = () => {
-    if (onReputationUpdate) {
-      onReputationUpdate(user.id);
+  const getLevelColor = (level: ReputationLevel): string => {
+    switch (level) {
+      case ReputationLevel.SEEDLING:
+        return 'text-green-600 bg-green-100';
+      case ReputationLevel.SPROUT:
+        return 'text-blue-600 bg-blue-100';
+      case ReputationLevel.TREE:
+        return 'text-purple-600 bg-purple-100';
+      case ReputationLevel.FOREST:
+        return 'text-gold-600 bg-gold-100';
+      default:
+        return 'text-gray-600 bg-gray-100';
+    }
+  };
+
+  const getLevelIcon = (level: ReputationLevel): string => {
+    switch (level) {
+      case ReputationLevel.SEEDLING:
+        return '🌱';
+      case ReputationLevel.SPROUT:
+        return '🌿';
+      case ReputationLevel.TREE:
+        return '🌳';
+      case ReputationLevel.FOREST:
+        return '🌲';
+      default:
+        return '👤';
     }
   };
 
   return (
-    <div className="bg-white rounded-lg shadow-md p-6 border border-gray-200 hover:shadow-lg transition-shadow">
-      <div className="flex items-center justify-between mb-4">
-        <div className="flex items-center space-x-3">
-          <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold text-lg">
-            {user.name.charAt(0).toUpperCase()}
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold text-gray-900">{user.name}</h3>
-            <p className="text-sm text-gray-500">{user.email}</p>
-          </div>
+    <div className="bg-white rounded-lg shadow-md p-6 border border-gray-200">
+      <div className="flex items-center space-x-4">
+        <div className="flex-shrink-0">
+          {user.profileImage ? (
+            <img
+              className="h-12 w-12 rounded-full"
+              src={user.profileImage}
+              alt={user.name}
+            />
+          ) : (
+            <div className="h-12 w-12 rounded-full bg-gray-300 flex items-center justify-center">
+              <span className="text-gray-600 font-medium">
+                {user.name.charAt(0).toUpperCase()}
+              </span>
+            </div>
+          )}
         </div>
         
-        <div className="text-right">
-          <div className="flex items-center space-x-2">
-            <ReputationLevelIcon level={reputation.level} />
-            <ReputationLevelName level={reputation.level} />
-          </div>
-          <p className="text-sm text-gray-500">
-            {reputation.score} points
+        <div className="flex-1 min-w-0">
+          <h3 className="text-lg font-medium text-gray-900 truncate">
+            {user.name}
+          </h3>
+          <p className="text-sm text-gray-500 truncate">
+            {user.email}
           </p>
+          
+          {showReputation && reputation && (
+            <div className="mt-2 flex items-center space-x-2">
+              <span className="text-sm font-medium text-gray-700">
+                Reputation:
+              </span>
+              <span className="text-lg font-bold text-gray-900">
+                {reputation.score}
+              </span>
+              <span className={`px-2 py-1 rounded-full text-xs font-medium ${getLevelColor(reputation.level)}`}>
+                {getLevelIcon(reputation.level)} {reputation.level}
+              </span>
+            </div>
+          )}
         </div>
       </div>
-
-      <div className="mb-4">
-        <div className="flex justify-between text-sm text-gray-600 mb-2">
-          <span>Contributions</span>
-          <span>{reputation.contributions.length}</span>
+      
+      {showReputation && reputation && (
+        <div className="mt-4">
+          <div className="flex justify-between text-sm text-gray-500">
+            <span>Contributions: {reputation.contributions.length}</span>
+            <span>Last updated: {new Date(reputation.lastUpdated).toLocaleDateString()}</span>
+          </div>
         </div>
-        
-        <div className="w-full bg-gray-200 rounded-full h-2">
-          <div 
-            className="bg-gradient-to-r from-blue-500 to-purple-600 h-2 rounded-full transition-all duration-300"
-            style={{ 
-              width: `${Math.min((reputation.score / 500) * 100, 100)}%` 
-            }}
-          />
-        </div>
-      </div>
-
-      <div className="flex justify-between items-center">
-        <div className="text-xs text-gray-500">
-          Last updated: {reputation.lastUpdated.toLocaleDateString()}
-        </div>
-        
-        {onReputationUpdate && (
-          <button
-            onClick={handleUpdateClick}
-            className="px-3 py-1 bg-blue-500 text-white text-sm rounded hover:bg-blue-600 transition-colors"
-          >
-            Update
-          </button>
-        )}
-      </div>
+      )}
     </div>
   );
 };
-
-export default UserCard;

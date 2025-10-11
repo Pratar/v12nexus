@@ -1,43 +1,75 @@
 {
   "name": "v12nexus",
   "version": "1.0.0",
-  "description": "A Decentralized Ecosystem for Collaboration and Growth",
-  "main": "src/index.js",
+  "description": "Decentralized reputation ecosystem for collaborative development",
+  "main": "dist/index.js",
   "scripts": {
-    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\" \"npm run dev:blockchain\"",
-    "dev:frontend": "cd src/frontend && npm run dev",
-    "dev:backend": "cd src/backend && npm run dev",
-    "dev:blockchain": "cd src/core/blockchain && npm run dev",
-    "build": "npm run build:frontend && npm run build:backend && npm run build:contracts",
-    "build:frontend": "cd src/frontend && npm run build",
-    "build:backend": "cd src/backend && npm run build",
-    "build:contracts": "cd src/core/smart-contracts && npm run build",
-    "test": "npm run test:unit && npm run test:integration && npm run test:e2e",
-    "test:unit": "jest --testPathPattern=tests/unit",
-    "test:integration": "jest --testPathPattern=tests/integration",
-    "test:e2e": "playwright test",
-    "lint": "eslint src/ tests/ --ext .js,.ts,.tsx,.jsx",
-    "lint:fix": "eslint src/ tests/ --ext .js,.ts,.tsx,.jsx --fix",
-    "format": "prettier --write \"src/**/*.{js,ts,tsx,jsx,json,css,md}\"",
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write src/**/*.ts",
     "type-check": "tsc --noEmit",
-    "security": "npm audit && snyk test",
-    "docs": "typedoc src/ --out docs/api",
-    "deploy": "npm run build && npm run deploy:contracts && npm run deploy:frontend",
-    "deploy:contracts": "cd src/core/smart-contracts && npm run deploy",
-    "deploy:frontend": "cd src/frontend && npm run deploy"
+    "start": "node dist/index.js",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:restart": "docker-compose restart",
+    "docker:logs": "docker-compose logs -f"
   },
   "keywords": [
     "decentralized",
+    "reputation",
     "blockchain",
     "collaboration",
-    "reputation",
     "education",
-    "smart-contracts",
-    "peer-to-peer",
-    "ecosystem"
+    "typescript",
+    "react",
+    "nodejs"
   ],
-  "author": "Project v12 Team",
+  "author": "V12 Nexus Team",
   "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.3.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "joi": "^17.11.0",
+    "winston": "^3.11.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/morgan": "^1.9.9",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/uuid": "^9.0.7",
+    "@types/node": "^20.10.5",
+    "@types/jest": "^29.5.8",
+    "@typescript-eslint/eslint-plugin": "^6.13.1",
+    "@typescript-eslint/parser": "^6.13.1",
+    "eslint": "^8.54.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-prettier": "^5.0.1",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.2",
+    "ts-node": "^10.9.1",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "supertest": "^6.3.3",
+    "@types/supertest": "^2.0.16"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/v12nexus/v12nexus.git"
@@ -45,40 +77,5 @@
   "bugs": {
     "url": "https://github.com/v12nexus/v12nexus/issues"
   },
-  "homepage": "https://github.com/v12nexus/v12nexus#readme",
-  "engines": {
-    "node": ">=18.0.0",
-    "npm": ">=8.0.0"
-  },
-  "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "^6.0.0",
-    "@typescript-eslint/parser": "^6.0.0",
-    "concurrently": "^8.0.0",
-    "eslint": "^8.0.0",
-    "eslint-config-prettier": "^9.0.0",
-    "eslint-plugin-prettier": "^5.0.0",
-    "husky": "^8.0.0",
-    "jest": "^29.0.0",
-    "lint-staged": "^14.0.0",
-    "playwright": "^1.40.0",
-    "prettier": "^3.0.0",
-    "snyk": "^1.1200.0",
-    "typedoc": "^0.25.0",
-    "typescript": "^5.0.0"
-  },
-  "lint-staged": {
-    "src/**/*.{js,ts,tsx,jsx}": [
-      "eslint --fix",
-      "prettier --write"
-    ],
-    "src/**/*.{json,css,md}": [
-      "prettier --write"
-    ]
-  },
-  "husky": {
-    "hooks": {
-      "pre-commit": "lint-staged",
-      "pre-push": "npm run type-check && npm run test:unit"
-    }
-  }
+  "homepage": "https://github.com/v12nexus/v12nexus#readme"
 }
