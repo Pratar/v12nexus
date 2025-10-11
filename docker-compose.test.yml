@@ -26,7 +26,7 @@ services:
         condition: service_healthy
       mongodb-test:
         condition: service_healthy
-    command: npm test -- --config jest.config.simple.js --passWithNoTests
+    command: npm test -- --config jest.config.test.js --passWithNoTests
     profiles:
       - test
     healthcheck:
@@ -37,7 +37,7 @@ services:
           "test",
           "--",
           "--config",
-          "jest.config.simple.js",
+          "jest.config.test.js",
           "--passWithNoTests",
         ]
       interval: 30s
@@ -146,7 +146,7 @@ services:
         condition: service_healthy
       mongodb-test:
         condition: service_healthy
-    command: npm test -- --config jest.config.docker.js --coverage
+    command: npm test -- --config jest.config.test.js --coverage
     profiles:
       - coverage
 

@@ -47,6 +47,15 @@ export interface ReputationCalculation {
     community: number;
   };
   finalScore: number;
+  calculationDetails?: Array<{
+    contribution: Contribution;
+    weight: number;
+    contributionValue: number;
+    validationScore: number;
+    qualityFactor: number;
+    bonusMultiplier: number;
+    contributionScore: number;
+  }>;
 }
 
 export interface ReputationHistory extends BaseEntity {

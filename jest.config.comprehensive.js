@@ -43,7 +43,7 @@ module.exports = {
 
   // Setup files
   setupFilesAfterEnv: [
-    '<rootDir>/tests/setup.comprehensive.ts',
+    '<rootDir>/tests/setup.ts',
     '<rootDir>/tests/utils/custom-matchers.ts'
   ],
 
@@ -128,7 +128,7 @@ module.exports = {
   ],
 
   // Test timeout - MKK/GIOS performance requirements
-  timeout: 300000, // 5 minutes for comprehensive tests
+  testTimeout: 300000, // 5 minutes for comprehensive tests
 
   // Verbose output
   verbose: true,
@@ -329,7 +329,7 @@ module.exports = {
   testNamePattern: '',
 
   // Test timeout for different test types
-  timeout: 300000,
+  testTimeout: 300000,
 
   // Update snapshots
   updateSnapshot: false,

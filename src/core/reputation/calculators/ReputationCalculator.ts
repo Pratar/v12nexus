@@ -1,18 +1,18 @@
 // src/core/reputation/calculators/ReputationCalculator.ts
-import { 
-  Contribution, 
-  ReputationScore, 
-  ReputationLevel, 
+import {
+  Contribution,
   ContributionType,
-  ReputationCalculation 
-} from '../../types';
-import { CONTRIBUTION_WEIGHTS, BONUS_LIMITS, COMMUNITY_CONTRIBUTION_TYPES } from '../constants/weights';
+  ReputationCalculation,
+  ReputationLevel,
+  ReputationScore
+} from '../../../shared/types';
+import { BONUS_LIMITS, COMMUNITY_CONTRIBUTION_TYPES, CONTRIBUTION_WEIGHTS } from '../constants/weights';
 
 /**
  * Core reputation calculation engine implementing mathematical model from v12.tex
- * 
+ *
  * Formula: R_u(t) = Σ[i=1 to n] w_i · C_i(t) · V_i(t) · B_i(t)
- * 
+ *
  * Where:
  * - R_u(t): Reputation score of user u at time t
  * - w_i: Weight for contribution type i
@@ -21,7 +21,7 @@ import { CONTRIBUTION_WEIGHTS, BONUS_LIMITS, COMMUNITY_CONTRIBUTION_TYPES } from
  * - B_i(t): Bonus multiplier for contribution i
  */
 export class ReputationCalculator {
-  private readonly multipliers: Record<ContributionType, number>;
+  private multipliers: Record<ContributionType, number>;
 
   constructor(multipliers?: Record<ContributionType, number>) {
     this.multipliers = multipliers || CONTRIBUTION_WEIGHTS;
@@ -30,17 +30,24 @@ export class ReputationCalculator {
   /**
    * Calculate reputation score based on contributions
    * Implements the core mathematical model from v12.tex
+   * Formula: R_u(t) = Σ[i=1 to n] w_i · C_i(t) · V_i(t) · B_i(t) · Q_i(t)
    */
   public calculateReputation(contributions: Contribution[]): ReputationScore {
     const verifiedContributions = contributions.filter(c => c.verified);
-    
+
+    // Calculate base score using exact mathematical formula
     const baseScore = verifiedContributions.reduce((total, contribution) => {
-      const multiplier = this.multipliers[contribution.type];
-      return total + (contribution.value * multiplier * contribution.validationScore);
+      const weight = this.multipliers[contribution.type] || 1.0; // w_i with fallback
+      const contributionValue = contribution.value; // C_i(t)
+      const validationScore = contribution.validationScore; // V_i(t)
+      const qualityFactor = this.calculateQualityFactor(contribution); // Q_i(t)
+      const bonusMultiplier = this.calculateBonusMultiplier(contribution); // B_i(t)
+
+      // R_u(t) = Σ w_i · C_i(t) · V_i(t) · B_i(t) · Q_i(t)
+      return total + (weight * contributionValue * validationScore * bonusMultiplier * qualityFactor);
     }, 0);
 
-    const bonuses = this.calculateBonuses(verifiedContributions);
-    const finalScore = Math.round(baseScore + bonuses.total);
+    const finalScore = Math.round(baseScore);
 
     return {
       userId: verifiedContributions[0]?.userId || '',
@@ -55,8 +62,67 @@ export class ReputationCalculator {
   }
 
   /**
+   * Calculate quality factor Q_i(t) for a contribution
+   * Based on contribution metadata and validation scores
+   */
+  private calculateQualityFactor(contribution: Contribution): number {
+    // Base quality from validation score
+    let qualityFactor = contribution.validationScore;
+
+    // Additional quality factors from metadata
+    if (contribution.metadata) {
+      const technicalAccuracy = contribution.metadata.technicalAccuracy || 0.5;
+      const codeQuality = contribution.metadata.codeQuality || 0.5;
+      const documentation = contribution.metadata.documentation || 0.5;
+      const innovation = contribution.metadata.innovation || 0.5;
+      const communityValue = contribution.metadata.communityValue || 0.5;
+
+      // Weighted average of quality metrics
+      qualityFactor = (
+        technicalAccuracy * 0.25 +
+        codeQuality * 0.25 +
+        documentation * 0.15 +
+        innovation * 0.15 +
+        communityValue * 0.20
+      );
+    }
+
+    // Ensure quality factor is between 0.1 and 1.0
+    return Math.max(0.1, Math.min(1.0, qualityFactor));
+  }
+
+  /**
+   * Calculate bonus multiplier B_i(t) for a contribution
+   * Based on contribution characteristics and community impact
+   */
+  private calculateBonusMultiplier(contribution: Contribution): number {
+    let bonusMultiplier = 1.0;
+
+    // High validation score bonus
+    if (contribution.validationScore > 0.9) {
+      bonusMultiplier += 0.2;
+    } else if (contribution.validationScore > 0.8) {
+      bonusMultiplier += 0.1;
+    }
+
+    // High value contribution bonus
+    if (contribution.value >= 10) {
+      bonusMultiplier += 0.1;
+    }
+
+    // Community contribution bonus
+    if (COMMUNITY_CONTRIBUTION_TYPES.includes(contribution.type as any)) {
+      bonusMultiplier += 0.15;
+    }
+
+    // Ensure bonus multiplier is between 1.0 and 2.0
+    return Math.max(1.0, Math.min(2.0, bonusMultiplier));
+  }
+
+  /**
    * Calculate bonus points for consistency, quality, and community impact
    * Based on mathematical model from v12.tex
+   * Note: These are now calculated per-contribution in calculateBonusMultiplier
    */
   private calculateBonuses(contributions: Contribution[]): {
     consistency: number;
@@ -82,14 +148,14 @@ export class ReputationCalculator {
    */
   private calculateConsistencyBonus(contributions: Contribution[]): number {
     if (contributions.length < 10) return 0;
-    
+
     const now = new Date();
     const thirtyDaysAgo = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);
-    
+
     const recentContributions = contributions.filter(
       c => c.createdAt > thirtyDaysAgo
     );
-    
+
     return Math.min(recentContributions.length * 2, BONUS_LIMITS.CONSISTENCY_MAX);
   }
 
@@ -107,10 +173,10 @@ export class ReputationCalculator {
    * B_community(t) = min(C_community / C_threshold, B_max)
    */
   private calculateCommunityBonus(contributions: Contribution[]): number {
-    const communityContributions = contributions.filter(c => 
+    const communityContributions = contributions.filter(c =>
       COMMUNITY_CONTRIBUTION_TYPES.includes(c.type as any)
     );
-    
+
     return Math.min(communityContributions.length * 2, BONUS_LIMITS.COMMUNITY_MAX);
   }
 
@@ -131,23 +197,37 @@ export class ReputationCalculator {
    */
   public getCalculationDetails(contributions: Contribution[]): ReputationCalculation {
     const verifiedContributions = contributions.filter(c => c.verified);
-    
-    const baseScore = verifiedContributions.reduce((total, contribution) => {
-      const multiplier = this.multipliers[contribution.type];
-      return total + (contribution.value * multiplier * contribution.validationScore);
-    }, 0);
 
-    const bonuses = this.calculateBonuses(verifiedContributions);
+    const calculationDetails = verifiedContributions.map(contribution => {
+      const weight = this.multipliers[contribution.type] || 1.0; // w_i with fallback
+      const contributionValue = contribution.value;
+      const validationScore = contribution.validationScore;
+      const qualityFactor = this.calculateQualityFactor(contribution);
+      const bonusMultiplier = this.calculateBonusMultiplier(contribution);
+
+      return {
+        contribution,
+        weight,
+        contributionValue,
+        validationScore,
+        qualityFactor,
+        bonusMultiplier,
+        contributionScore: weight * contributionValue * validationScore * bonusMultiplier * qualityFactor
+      };
+    });
+
+    const baseScore = calculationDetails.reduce((total, detail) => total + detail.contributionScore, 0);
 
     return {
       baseScore,
       multipliers: this.multipliers,
       bonuses: {
-        consistency: bonuses.consistency,
-        quality: bonuses.quality,
-        community: bonuses.community
+        consistency: 0, // Now calculated per-contribution
+        quality: 0,     // Now calculated per-contribution
+        community: 0    // Now calculated per-contribution
       },
-      finalScore: baseScore + bonuses.total
+      finalScore: baseScore,
+      calculationDetails
     };
   }
 
