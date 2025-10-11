@@ -17,6 +17,10 @@ out/
 .env.test.local
 .env.production.local
 
+# v12nexus specific
+v12_*
+/dev/shm/v12*
+
 # Logs
 logs/
 *.log
@@ -139,3 +143,5 @@ Dockerfile.dev
 
 # Monitoring
 sentry.properties
+
+.cursorrules
