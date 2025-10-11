@@ -1,489 +1,371 @@
-# Project v12 Nexus - Deployment Guide
+# DEPLOYMENT.md - V12Nexus Deployment Guide
 
-## 🚀 Deployment Overview
+## 🚀 **Deployment Overview**
 
-This document outlines the deployment process for Project v12 Nexus, a decentralized reputation ecosystem built with TypeScript/React/Node.js stack.
+This document provides comprehensive deployment instructions for V12Nexus, optimized for GitHub Free Plan and various deployment environments.
 
-## 🏗️ Infrastructure Requirements
+## 📋 **Prerequisites**
 
-### Minimum System Requirements
-- **CPU:** 2 cores, 2.4GHz
-- **RAM:** 4GB minimum, 8GB recommended
-- **Storage:** 20GB SSD
-- **Network:** 100Mbps bandwidth
-- **OS:** Ubuntu 20.04+ / CentOS 8+ / macOS 10.15+
+### **System Requirements**
+- Node.js 24+ (LTS)
+- Docker 24+ with Docker Compose
+- Git 2.30+
+- npm 10+ or yarn 1.22+
 
-### Production Requirements
-- **CPU:** 4 cores, 3.0GHz
-- **RAM:** 16GB
-- **Storage:** 100GB SSD
-- **Network:** 1Gbps bandwidth
-- **Load Balancer:** Nginx/HAProxy
-- **Database:** PostgreSQL 13+ with replication
+### **Environment Variables**
+Create `.env` file with the following variables:
 
-## 🐳 Docker Deployment
-
-### Prerequisites
 ```bash
-# Install Docker and Docker Compose
-curl -fsSL https://get.docker.com -o get-docker.sh
-sh get-docker.sh
-sudo curl -L "https://github.com/docker/compose/releases/download/v2.20.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-sudo chmod +x /usr/local/bin/docker-compose
-```
-
-### Environment Configuration
-
-#### Production Environment Variables
-```bash
-# Database Configuration
-DATABASE_URL=postgresql://v12nexus:secure_password@postgres:5432/v12nexus_prod
-REDIS_URL=redis://redis:6379
-
-# Application Configuration
+# Application
 NODE_ENV=production
 PORT=3000
-API_PORT=8000
+LOG_LEVEL=info
 
-# Blockchain Configuration
-ETHEREUM_RPC_URL=https://mainnet.infura.io/v3/YOUR_INFURA_KEY
-ETHEREUM_PRIVATE_KEY=your_production_private_key
-CONTRACT_ADDRESS=0x0000000000000000000000000000000000000000
+# Database
+DATABASE_URL=postgresql://username:password@localhost:5432/v12nexus
+POSTGRES_DB=v12nexus
+POSTGRES_USER=v12nexus
+POSTGRES_PASSWORD=your_secure_password
+
+# Redis
+REDIS_URL=redis://localhost:6379
+REDIS_PASSWORD=your_redis_password
+
+# MongoDB
+MONGODB_URL=mongodb://username:password@localhost:27017/v12nexus
+MONGO_ROOT_USERNAME=v12nexus
+MONGO_ROOT_PASSWORD=your_mongo_password
+MONGO_DATABASE=v12nexus
 
 # Security
-JWT_SECRET=your_production_jwt_secret_256_bits
-JWT_EXPIRES_IN=7d
-REFRESH_TOKEN_SECRET=your_refresh_token_secret_256_bits
-BCRYPT_ROUNDS=12
-
-# External Services
-GITHUB_CLIENT_ID=your_github_client_id
-GITHUB_CLIENT_SECRET=your_github_client_secret
-SMTP_HOST=smtp.gmail.com
-SMTP_PORT=587
-SMTP_USER=your_email@gmail.com
-SMTP_PASS=your_app_password
+JWT_SECRET=your_jwt_secret_key_minimum_32_characters
+ENCRYPTION_KEY=your_encryption_key_32_characters
 
 # Monitoring
-SENTRY_DSN=your_sentry_dsn
-LOG_LEVEL=info
+GRAFANA_PASSWORD=your_grafana_password
+GRAFANA_SECRET_KEY=your_grafana_secret_key
 ```
 
-#### Development Environment Variables
-```bash
-# Database Configuration
-DATABASE_URL=postgresql://postgres:postgres@localhost:5432/v12nexus_dev
-REDIS_URL=redis://localhost:6379
+## 🐳 **Docker Deployment**
 
-# Application Configuration
-NODE_ENV=development
-PORT=3000
-API_PORT=8000
-DEBUG=v12nexus:*
-
-# Blockchain Configuration (Testnet)
-ETHEREUM_RPC_URL=https://goerli.infura.io/v3/YOUR_INFURA_KEY
-ETHEREUM_PRIVATE_KEY=your_test_private_key
-CONTRACT_ADDRESS=0x0000000000000000000000000000000000000000
-
-# Security (Development)
-JWT_SECRET=development_jwt_secret
-JWT_EXPIRES_IN=1d
-REFRESH_TOKEN_SECRET=development_refresh_secret
-BCRYPT_ROUNDS=8
-```
-
-### Docker Compose Configuration
-
-#### Production Setup
-```yaml
-version: '3.8'
-services:
-  frontend:
-    build: 
-      context: ./src/frontend
-      dockerfile: Dockerfile.prod
-    ports:
-      - "80:80"
-      - "443:443"
-    environment:
-      - NODE_ENV=production
-      - API_URL=https://api.v12nexus.com
-    depends_on:
-      - backend
-    restart: unless-stopped
-
-  backend:
-    build:
-      context: ./src/backend
-      dockerfile: Dockerfile.prod
-    ports:
-      - "8000:8000"
-    environment:
-      - NODE_ENV=production
-      - DATABASE_URL=${DATABASE_URL}
-      - REDIS_URL=${REDIS_URL}
-      - JWT_SECRET=${JWT_SECRET}
-    depends_on:
-      - postgres
-      - redis
-    restart: unless-stopped
-
-  postgres:
-    image: postgres:15
-    environment:
-      - POSTGRES_DB=v12nexus_prod
-      - POSTGRES_USER=v12nexus
-      - POSTGRES_PASSWORD=${DB_PASSWORD}
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-      - ./scripts/init-db.sql:/docker-entrypoint-initdb.d/init-db.sql
-    restart: unless-stopped
-
-  redis:
-    image: redis:7-alpine
-    volumes:
-      - redis_data:/data
-    restart: unless-stopped
-
-volumes:
-  postgres_data:
-  redis_data:
-```
-
-#### Development Setup
-```yaml
-version: '3.8'
-services:
-  frontend:
-    build: 
-      context: ./src/frontend
-      dockerfile: Dockerfile.dev
-    ports:
-      - "3000:3000"
-    volumes:
-      - ./src/frontend:/app
-      - /app/node_modules
-    environment:
-      - NODE_ENV=development
-      - API_URL=http://localhost:8000
-    depends_on:
-      - backend
-
-  backend:
-    build:
-      context: ./src/backend
-      dockerfile: Dockerfile.dev
-    ports:
-      - "8000:8000"
-    volumes:
-      - ./src/backend:/app
-      - /app/node_modules
-    environment:
-      - NODE_ENV=development
-      - DATABASE_URL=${DATABASE_URL}
-      - REDIS_URL=${REDIS_URL}
-    depends_on:
-      - postgres
-      - redis
-
-  postgres:
-    image: postgres:15
-    environment:
-      - POSTGRES_DB=v12nexus_dev
-      - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=postgres
-    ports:
-      - "5432:5432"
-    volumes:
-      - postgres_dev_data:/var/lib/postgresql/data
-
-  redis:
-    image: redis:7-alpine
-    ports:
-      - "6379:6379"
-    volumes:
-      - redis_dev_data:/data
-
-volumes:
-  postgres_dev_data:
-  redis_dev_data:
-```
-
-## 🚀 Deployment Commands
-
-### Development Deployment
+### **Quick Start**
 ```bash
 # Clone repository
 git clone https://github.com/v12nexus/v12nexus.git
 cd v12nexus
 
 # Copy environment file
-cp env.example .env
+cp .env.example .env
+# Edit .env with your configuration
 
-# Edit environment variables
-nano .env
+# Build and start services
+docker-compose --profile prod up -d
 
-# Build and start development environment
-docker-compose -f docker-compose.dev.yml build
-docker-compose -f docker-compose.dev.yml up -d
+# Check status
+docker-compose ps
+```
+
+### **Development Environment**
+```bash
+# Start development environment
+docker-compose --profile dev up -d
 
 # View logs
-docker-compose -f docker-compose.dev.yml logs -f
+docker-compose logs -f v12nexus-dev
 
-# Restart services
-docker-compose -f docker-compose.dev.yml restart
+# Stop development environment
+docker-compose --profile dev down
 ```
 
-### Production Deployment
+### **Testing Environment**
 ```bash
-# Clone repository
-git clone https://github.com/v12nexus/v12nexus.git
-cd v12nexus
+# Run tests
+docker-compose --profile test up --build --abort-on-container-exit
 
-# Copy production environment file
-cp env.example .env.production
+# Run coverage tests
+docker-compose --profile coverage up --build --abort-on-container-exit
 
-# Edit production environment variables
-nano .env.production
-
-# Build production images
-docker-compose -f docker-compose.prod.yml build
-
-# Deploy to production
-docker-compose -f docker-compose.prod.yml up -d
-
-# Verify deployment
-docker-compose -f docker-compose.prod.yml ps
-
-# View production logs
-docker-compose -f docker-compose.prod.yml logs -f
-
-# Restart production services
-docker-compose -f docker-compose.prod.yml restart
+# Clean up test environment
+docker-compose --profile test down -v
 ```
 
-## 🔧 Build Process
+## 🔧 **Manual Deployment**
 
-### Frontend Build
+### **1. Install Dependencies**
 ```bash
-# Development build
-cd src/frontend
-npm install
-npm run build:dev
-
-# Production build
-npm run build:prod
+npm ci --production
 ```
 
-### Backend Build
+### **2. Build Application**
 ```bash
-# Development build
-cd src/backend
-npm install
-npm run build:dev
-
-# Production build
-npm run build:prod
+npm run build
 ```
 
-### Smart Contracts Build
+### **3. Start Application**
 ```bash
-# Compile contracts
-cd src/core/smart-contracts
-npm install
-npm run compile
+# Development
+npm run dev
 
-# Deploy to testnet
-npm run deploy:goerli
-
-# Deploy to mainnet
-npm run deploy:mainnet
+# Production
+npm run start:prod
 ```
 
-## 🧪 Testing in Docker
-
-### Unit Tests
+### **4. Run Tests**
 ```bash
-# Run unit tests in container
-docker-compose exec backend npm run test:unit
-docker-compose exec frontend npm run test:unit
+# Unit tests
+npm run test:unit
+
+# Integration tests
+npm run test:integration
+
+# E2E tests
+npm run test:e2e
+
+# All tests
+npm run test
 ```
 
-### Integration Tests
+## 🌐 **Cloud Deployment**
+
+### **GitHub Actions (Free Plan)**
+
+The project includes optimized GitHub Actions workflows:
+
+- **CI/CD Pipeline**: `.github/workflows/ci-cd.yml`
+- **Test Deployment**: `.github/workflows/test-deploy.yml`
+- **Security Scanning**: `.github/workflows/codeql.yml`
+
+#### **Workflow Features**
+- ✅ Optimized for GitHub Free Plan (2000 minutes/month)
+- ✅ Parallel job execution
+- ✅ Docker image caching
+- ✅ Security scanning
+- ✅ Automated testing
+
+#### **Deployment Triggers**
+- **Push to main**: Full CI/CD pipeline
+- **Push to develop**: Test deployment
+- **Pull requests**: Quality checks and unit tests
+- **Manual trigger**: Workflow dispatch
+
+### **Docker Hub Deployment**
 ```bash
-# Run integration tests
-docker-compose exec backend npm run test:integration
+# Build and push to Docker Hub
+docker build -t your-username/v12nexus:latest .
+docker push your-username/v12nexus:latest
+
+# Deploy from Docker Hub
+docker run -d -p 3000:3000 --env-file .env your-username/v12nexus:latest
 ```
 
-### E2E Tests
+### **AWS ECS Deployment**
 ```bash
-# Run E2E tests
-docker-compose exec frontend npm run test:e2e
+# Build and push to ECR
+aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin your-account.dkr.ecr.us-east-1.amazonaws.com
+docker build -t v12nexus .
+docker tag v12nexus:latest your-account.dkr.ecr.us-east-1.amazonaws.com/v12nexus:latest
+docker push your-account.dkr.ecr.us-east-1.amazonaws.com/v12nexus:latest
 ```
 
-### Full Test Suite
+### **Google Cloud Run**
 ```bash
-# Run all tests
-docker-compose exec backend npm run test
-docker-compose exec frontend npm run test
+# Build and deploy to Cloud Run
+gcloud builds submit --tag gcr.io/your-project/v12nexus
+gcloud run deploy v12nexus --image gcr.io/your-project/v12nexus --platform managed --region us-central1
 ```
 
-## 📊 Monitoring and Logging
+## 📊 **Monitoring and Health Checks**
 
-### Application Monitoring
+### **Health Check Endpoints**
+- **Application**: `GET /health`
+- **Database**: `GET /health/db`
+- **Redis**: `GET /health/redis`
+- **MongoDB**: `GET /health/mongodb`
+
+### **Monitoring Stack**
+- **Prometheus**: Metrics collection
+- **Grafana**: Visualization and dashboards
+- **Jaeger**: Distributed tracing
+
+### **Access Monitoring**
 ```bash
-# View application logs
-docker-compose logs -f backend
-docker-compose logs -f frontend
+# Prometheus
+http://localhost:9090
 
-# Monitor resource usage
-docker stats
+# Grafana
+http://localhost:3001
+Username: admin
+Password: (from GRAFANA_PASSWORD env var)
 
-# Check container health
-docker-compose ps
+# Jaeger
+http://localhost:16686
 ```
 
-### Database Monitoring
+## 🔒 **Security Configuration**
+
+### **Production Security Checklist**
+- [ ] Change all default passwords
+- [ ] Use HTTPS in production
+- [ ] Configure firewall rules
+- [ ] Enable database encryption
+- [ ] Set up log monitoring
+- [ ] Configure backup strategy
+- [ ] Enable security scanning
+
+### **Environment-Specific Security**
 ```bash
-# Connect to PostgreSQL
-docker-compose exec postgres psql -U v12nexus -d v12nexus_prod
+# Production
+NODE_ENV=production
+LOG_LEVEL=warn
+CORS_ORIGIN=https://yourdomain.com
 
-# Monitor Redis
-docker-compose exec redis redis-cli monitor
+# Development
+NODE_ENV=development
+LOG_LEVEL=debug
+CORS_ORIGIN=http://localhost:3000
 ```
 
-### Performance Monitoring
+## 🚨 **Troubleshooting**
+
+### **Common Issues**
+
+#### **Docker Issues**
 ```bash
-# Check response times
-curl -w "@curl-format.txt" -o /dev/null -s "http://localhost:8000/api/health"
+# Check Docker status
+docker info
 
-# Monitor memory usage
-docker-compose exec backend npm run monitor:memory
+# Clean up Docker resources
+docker system prune -a
+
+# Rebuild containers
+docker-compose build --no-cache
 ```
 
-## 🔒 Security Configuration
-
-### SSL/TLS Setup
+#### **Database Connection Issues**
 ```bash
-# Generate SSL certificates
-openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365 -nodes
+# Check database connectivity
+docker-compose exec postgres-prod pg_isready -U v12nexus
 
-# Configure Nginx SSL
-cp nginx.ssl.conf /etc/nginx/sites-available/v12nexus
-ln -s /etc/nginx/sites-available/v12nexus /etc/nginx/sites-enabled/
-nginx -t && systemctl reload nginx
+# Check Redis connectivity
+docker-compose exec redis-prod redis-cli ping
+
+# Check MongoDB connectivity
+docker-compose exec mongodb-prod mongosh --eval "db.adminCommand('ping')"
 ```
 
-### Firewall Configuration
+#### **Application Issues**
 ```bash
-# Configure UFW firewall
-ufw allow 22/tcp
-ufw allow 80/tcp
-ufw allow 443/tcp
-ufw enable
+# Check application logs
+docker-compose logs v12nexus-app
+
+# Check application health
+curl http://localhost:3000/health
+
+# Restart application
+docker-compose restart v12nexus-app
 ```
 
-### Database Security
+### **Performance Optimization**
+
+#### **Database Optimization**
+```sql
+-- PostgreSQL optimization
+ALTER SYSTEM SET shared_buffers = '256MB';
+ALTER SYSTEM SET effective_cache_size = '1GB';
+ALTER SYSTEM SET maintenance_work_mem = '64MB';
+SELECT pg_reload_conf();
+```
+
+#### **Redis Optimization**
 ```bash
-# Secure PostgreSQL
-docker-compose exec postgres psql -U postgres -c "ALTER USER v12nexus PASSWORD 'secure_password';"
-docker-compose exec postgres psql -U postgres -c "REVOKE ALL ON DATABASE v12nexus FROM PUBLIC;"
+# Redis configuration
+redis-cli CONFIG SET maxmemory 512mb
+redis-cli CONFIG SET maxmemory-policy allkeys-lru
 ```
 
-## 🔄 Backup and Recovery
-
-### Database Backup
+#### **Application Optimization**
 ```bash
-# Create backup
-docker-compose exec postgres pg_dump -U v12nexus v12nexus_prod > backup_$(date +%Y%m%d_%H%M%S).sql
-
-# Restore backup
-docker-compose exec -T postgres psql -U v12nexus v12nexus_prod < backup_20241219_120000.sql
+# Enable production optimizations
+NODE_ENV=production
+NODE_OPTIONS="--max-old-space-size=2048"
 ```
 
-### Application Backup
+## 📈 **Scaling**
+
+### **Horizontal Scaling**
+```bash
+# Scale application instances
+docker-compose up -d --scale v12nexus-app=3
+
+# Use load balancer
+docker-compose up -d nginx-prod
+```
+
+### **Database Scaling**
+```bash
+# Read replicas
+docker-compose up -d postgres-read-replica
+
+# Redis clustering
+docker-compose up -d redis-cluster
+```
+
+## 🔄 **Backup and Recovery**
+
+### **Database Backup**
+```bash
+# PostgreSQL backup
+docker-compose exec postgres-prod pg_dump -U v12nexus v12nexus > backup.sql
+
+# MongoDB backup
+docker-compose exec mongodb-prod mongodump --db v12nexus --out /backup
+
+# Redis backup
+docker-compose exec redis-prod redis-cli BGSAVE
+```
+
+### **Application Backup**
 ```bash
 # Backup application data
-tar -czf v12nexus_backup_$(date +%Y%m%d_%H%M%S).tar.gz \
-  ./uploads \
-  ./logs \
-  ./config
+docker-compose exec v12nexus-app tar -czf /backup/app-data.tar.gz /app/data
+
+# Backup configuration
+cp .env .env.backup
+cp docker-compose.prod.yml docker-compose.prod.yml.backup
 ```
 
-## 🚨 Troubleshooting
+## 📝 **Deployment Checklist**
 
-### Common Issues
+### **Pre-Deployment**
+- [ ] Review and update environment variables
+- [ ] Run all tests locally
+- [ ] Check Docker images are built
+- [ ] Verify database migrations
+- [ ] Review security configuration
 
-#### Container Won't Start
-```bash
-# Check container logs
-docker-compose logs container_name
+### **Deployment**
+- [ ] Deploy to staging environment
+- [ ] Run integration tests
+- [ ] Deploy to production
+- [ ] Verify health checks
+- [ ] Monitor application logs
 
-# Check container status
-docker-compose ps
+### **Post-Deployment**
+- [ ] Check all services are running
+- [ ] Verify monitoring is working
+- [ ] Test critical user flows
+- [ ] Check performance metrics
+- [ ] Update documentation
 
-# Restart container
-docker-compose restart container_name
-```
+## 🆘 **Support**
 
-#### Database Connection Issues
-```bash
-# Test database connection
-docker-compose exec backend npm run test:db
-
-# Check database status
-docker-compose exec postgres pg_isready -U v12nexus
-```
-
-#### Performance Issues
-```bash
-# Monitor resource usage
-docker stats
-
-# Check application performance
-docker-compose exec backend npm run monitor:performance
-```
-
-### Health Checks
-```bash
-# Application health
-curl http://localhost:8000/api/health
-
-# Database health
-curl http://localhost:8000/api/health/db
-
-# Redis health
-curl http://localhost:8000/api/health/redis
-```
-
-## 📈 Scaling
-
-### Horizontal Scaling
-```bash
-# Scale backend services
-docker-compose up -d --scale backend=3
-
-# Scale frontend services
-docker-compose up -d --scale frontend=2
-```
-
-### Load Balancer Configuration
-```nginx
-upstream backend {
-    server backend1:8000;
-    server backend2:8000;
-    server backend3:8000;
-}
-
-upstream frontend {
-    server frontend1:3000;
-    server frontend2:3000;
-}
-```
+For deployment issues:
+1. Check logs: `docker-compose logs -f`
+2. Review this documentation
+3. Check GitHub Issues: https://github.com/v12nexus/v12nexus/issues
+4. Contact support: support@v12nexus.com
 
 ---
 
-**Deployment Owner:** DevOps Team  
-**Last Updated:** 2024-12-19  
-**Review Cycle:** Monthly
+**Last Updated**: October 2025
+**Version**: 1.0.0

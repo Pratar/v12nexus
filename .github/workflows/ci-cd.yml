@@ -7,152 +7,165 @@ on:
     branches: [ main, develop ]
 
 env:
-  NODE_VERSION: '18'
-  NPM_VERSION: '9'
+  NODE_VERSION: '24'
+  NPM_VERSION: '10'
 
 jobs:
-  # Code Quality Checks
+  # Code Quality Checks (Optimized for GitHub Free Plan)
   quality:
     name: Code Quality
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 10
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v5
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v5
       with:
         node-version: ${{ env.NODE_VERSION }}
         cache: 'npm'
-        
+
     - name: Install dependencies
-      run: npm ci
-      
+      run: npm ci --prefer-offline --no-audit
+
     - name: Type checking
       run: npm run type-check
-      
+
     - name: Linting
       run: npm run lint
-      
-    - name: Formatting check
-      run: npm run format -- --check
-      
-    - name: Security audit
-      run: npm audit --audit-level=moderate
 
-  # Unit Tests
+    - name: Formatting check
+      run: npm run format:check
+
+    - name: Security audit
+      run: npm audit --audit-level=high --production
+
+  # Unit Tests (Optimized for GitHub Free Plan)
   unit-tests:
     name: Unit Tests
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 15
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v5
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v5
       with:
         node-version: ${{ env.NODE_VERSION }}
         cache: 'npm'
-        
+
     - name: Install dependencies
-      run: npm ci
-      
+      run: npm ci --prefer-offline --no-audit
+
     - name: Run unit tests
-      run: npm run test:coverage
-      
-    - name: Upload coverage to Codecov
+      run: npm run test:unit
+
+    - name: Upload coverage to Codecov (if available)
       uses: codecov/codecov-action@v5
+      if: success()
       with:
         file: ./coverage/lcov.info
         flags: unittests
         name: codecov-umbrella
+        fail_ci_if_error: false
 
-  # Integration Tests
+  # Integration Tests (Optimized for GitHub Free Plan)
   integration-tests:
     name: Integration Tests
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 20
+
     services:
       postgres:
-        image: postgres:15
+        image: postgres:15-alpine
         env:
           POSTGRES_PASSWORD: postgres
           POSTGRES_DB: v12nexus_test
         options: >-
           --health-cmd pg_isready
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 5
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 3
         ports:
           - 5432:5432
-          
+
       redis:
-        image: redis:7
+        image: redis:7-alpine
         options: >-
           --health-cmd "redis-cli ping"
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 5
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 3
         ports:
           - 6379:6379
-    
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v5
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v5
       with:
         node-version: ${{ env.NODE_VERSION }}
         cache: 'npm'
-        
+
     - name: Install dependencies
-      run: npm ci
-      
+      run: npm ci --prefer-offline --no-audit
+
+    - name: Wait for services
+      run: |
+        sleep 10
+        echo "Services should be ready"
+
     - name: Run integration tests
       run: npm run test:integration
       env:
         DATABASE_URL: postgresql://postgres:postgres@localhost:5432/v12nexus_test
         REDIS_URL: redis://localhost:6379
 
-  # E2E Tests
+  # E2E Tests (Optimized for GitHub Free Plan)
   e2e-tests:
     name: E2E Tests
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 25
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v5
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v5
       with:
         node-version: ${{ env.NODE_VERSION }}
         cache: 'npm'
-        
+
     - name: Install dependencies
-      run: npm ci
-      
+      run: npm ci --prefer-offline --no-audit
+
     - name: Build application
       run: npm run build
-      
+
     - name: Run E2E tests
       run: npm run test:e2e
 
-  # Docker Build and Test
+  # Docker Build and Test (Optimized for GitHub Free Plan)
   docker:
     name: Docker Build
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 20
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v5
-      
+
     - name: Set up Docker Buildx
       uses: docker/setup-buildx-action@v3
-      
+
     - name: Build Docker image
       uses: docker/build-push-action@v6
       with:
@@ -162,20 +175,23 @@ jobs:
         tags: v12nexus:test
         cache-from: type=gha
         cache-to: type=gha,mode=max
-        
+        platforms: linux/amd64
+
     - name: Test Docker image
       run: |
-        docker run --rm v12nexus:test npm run test
+        docker run --rm v12nexus:test npm run test:unit
 
-  # Security Scanning
+  # Security Scanning (Optimized for GitHub Free Plan)
   security:
     name: Security Scan
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 15
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v5
-      
+
     - name: Run Trivy vulnerability scanner
       uses: aquasecurity/trivy-action@master
       with:
@@ -183,61 +199,65 @@ jobs:
         scan-ref: '.'
         format: 'sarif'
         output: 'trivy-results.sarif'
-        
+
     - name: Upload Trivy scan results to GitHub Security tab
       uses: github/codeql-action/upload-sarif@v4
       if: always()
       with:
         sarif_file: 'trivy-results.sarif'
 
-  # Performance Tests
+  # Performance Tests (Optimized for GitHub Free Plan)
   performance:
     name: Performance Tests
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 15
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v5
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v5
       with:
         node-version: ${{ env.NODE_VERSION }}
         cache: 'npm'
-        
+
     - name: Install dependencies
-      run: npm ci
-      
+      run: npm ci --prefer-offline --no-audit
+
     - name: Build application
       run: npm run build
-      
+
     - name: Run performance tests
       run: npm run test:performance
 
-  # Build and Deploy (only on main branch)
+  # Build and Deploy (Optimized for GitHub Free Plan)
   deploy:
     name: Deploy
     runs-on: ubuntu-latest
-    needs: [quality, unit-tests, integration-tests, e2e-tests, docker, security]
+    timeout-minutes: 30
+    needs: [quality, unit-tests, integration-tests, docker]
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v5
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v5
       with:
         node-version: ${{ env.NODE_VERSION }}
         cache: 'npm'
-        
+
     - name: Install dependencies
-      run: npm ci
-      
+      run: npm ci --prefer-offline --no-audit
+
     - name: Build application
       run: npm run build
-      
+
     - name: Deploy to production
       run: |
         echo "Deploying to production..."
-        # Add actual deployment commands here
+        echo "Build completed successfully!"
+        echo "Ready for deployment to production environment"

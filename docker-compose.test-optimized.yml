@@ -1,0 +1,195 @@
+# docker-compose.test-optimized.yml - Optimized testing environment for GitHub Free Plan
+version: "3.8"
+
+services:
+  # Test application (optimized)
+  v12nexus-test:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+      args:
+        NODE_ENV: test
+    environment:
+      - NODE_ENV=test
+      - PORT=3000
+      - LOG_LEVEL=error
+      - DATABASE_URL=postgresql://v12nexus:test_password@postgres-test:5432/v12nexus_test
+      - REDIS_URL=redis://redis-test:6379
+      - MONGODB_URL=mongodb://v12nexus:test_password@mongodb-test:27017/v12nexus_test
+    volumes:
+      - .:/app
+      - /app/node_modules
+    networks:
+      - v12nexus-test
+    depends_on:
+      postgres-test:
+        condition: service_healthy
+      redis-test:
+        condition: service_healthy
+      mongodb-test:
+        condition: service_healthy
+    command: npm test
+    profiles:
+      - test
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Test database (PostgreSQL) - optimized
+  postgres-test:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_DB=v12nexus_test
+      - POSTGRES_USER=v12nexus
+      - POSTGRES_PASSWORD=test_password
+      - POSTGRES_INITDB_ARGS=--auth-host=scram-sha-256
+    volumes:
+      - postgres_test_data:/var/lib/postgresql/data
+    networks:
+      - v12nexus-test
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U v12nexus -d v12nexus_test"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+    profiles:
+      - test
+    command: >
+      postgres
+      -c shared_preload_libraries=pg_stat_statements
+      -c pg_stat_statements.track=all
+      -c max_connections=100
+      -c shared_buffers=128MB
+      -c effective_cache_size=512MB
+
+  # Test Redis - optimized
+  redis-test:
+    image: redis:7-alpine
+    volumes:
+      - redis_test_data:/data
+    networks:
+      - v12nexus-test
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    profiles:
+      - test
+    command: >
+      redis-server
+      --maxmemory 256mb
+      --maxmemory-policy allkeys-lru
+      --save 900 1
+      --save 300 10
+      --save 60 10000
+
+  # Test MongoDB - optimized
+  mongodb-test:
+    image: mongo:6
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=v12nexus
+      - MONGO_INITDB_ROOT_PASSWORD=test_password
+      - MONGO_INITDB_DATABASE=v12nexus_test
+    volumes:
+      - mongodb_test_data:/data/db
+    networks:
+      - v12nexus-test
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+    profiles:
+      - test
+    command: >
+      mongod
+      --wiredTigerCacheSizeGB 0.5
+      --maxConns 100
+      --logpath /var/log/mongodb/mongod.log
+      --logappend
+
+  # Test coverage report - optimized
+  v12nexus-coverage:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+      args:
+        NODE_ENV: test
+    environment:
+      - NODE_ENV=test
+      - PORT=3000
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - coverage_data:/app/coverage
+    networks:
+      - v12nexus-test
+    depends_on:
+      postgres-test:
+        condition: service_healthy
+      redis-test:
+        condition: service_healthy
+      mongodb-test:
+        condition: service_healthy
+    command: npm run test:coverage
+    profiles:
+      - coverage
+    healthcheck:
+      test: ["CMD", "test", "-f", "/app/coverage/lcov.info"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  # Performance testing service
+  v12nexus-performance:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+      args:
+        NODE_ENV: test
+    environment:
+      - NODE_ENV=test
+      - PORT=3000
+      - DATABASE_URL=postgresql://v12nexus:test_password@postgres-test:5432/v12nexus_test
+      - REDIS_URL=redis://redis-test:6379
+      - MONGODB_URL=mongodb://v12nexus:test_password@mongodb-test:27017/v12nexus_test
+    volumes:
+      - .:/app
+      - /app/node_modules
+    networks:
+      - v12nexus-test
+    depends_on:
+      postgres-test:
+        condition: service_healthy
+      redis-test:
+        condition: service_healthy
+      mongodb-test:
+        condition: service_healthy
+    command: npm run test:performance
+    profiles:
+      - performance
+
+volumes:
+  postgres_test_data:
+    driver: local
+  redis_test_data:
+    driver: local
+  mongodb_test_data:
+    driver: local
+  coverage_data:
+    driver: local
+
+networks:
+  v12nexus-test:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16
