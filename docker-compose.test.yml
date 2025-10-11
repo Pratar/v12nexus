@@ -1,0 +1,119 @@
+# docker-compose.test.yml - Testing environment
+version: '3.8'
+
+services:
+  # Test application
+  v12nexus-test:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    environment:
+      - NODE_ENV=test
+      - PORT=3000
+      - LOG_LEVEL=error
+      - DATABASE_URL=postgresql://v12nexus:test_password@postgres-test:5432/v12nexus_test
+      - REDIS_URL=redis://redis-test:6379
+      - MONGODB_URL=mongodb://v12nexus:test_password@mongodb-test:27017/v12nexus_test
+    volumes:
+      - .:/app
+      - /app/node_modules
+    networks:
+      - v12nexus-test
+    depends_on:
+      postgres-test:
+        condition: service_healthy
+      redis-test:
+        condition: service_healthy
+      mongodb-test:
+        condition: service_healthy
+    command: npm test
+    profiles:
+      - test
+
+  # Test database (PostgreSQL)
+  postgres-test:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_DB=v12nexus_test
+      - POSTGRES_USER=v12nexus
+      - POSTGRES_PASSWORD=test_password
+    volumes:
+      - postgres_test_data:/var/lib/postgresql/data
+    networks:
+      - v12nexus-test
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U v12nexus -d v12nexus_test"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    profiles:
+      - test
+
+  # Test Redis
+  redis-test:
+    image: redis:7-alpine
+    volumes:
+      - redis_test_data:/data
+    networks:
+      - v12nexus-test
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    profiles:
+      - test
+
+  # Test MongoDB
+  mongodb-test:
+    image: mongo:6
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=v12nexus
+      - MONGO_INITDB_ROOT_PASSWORD=test_password
+      - MONGO_INITDB_DATABASE=v12nexus_test
+    volumes:
+      - mongodb_test_data:/data/db
+    networks:
+      - v12nexus-test
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    profiles:
+      - test
+
+  # Test coverage report
+  v12nexus-coverage:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    environment:
+      - NODE_ENV=test
+      - PORT=3000
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - coverage_data:/app/coverage
+    networks:
+      - v12nexus-test
+    depends_on:
+      postgres-test:
+        condition: service_healthy
+      redis-test:
+        condition: service_healthy
+      mongodb-test:
+        condition: service_healthy
+    command: npm run test:coverage
+    profiles:
+      - coverage
+
+volumes:
+  postgres_test_data:
+  redis_test_data:
+  mongodb_test_data:
+  coverage_data:
+
+networks:
+  v12nexus-test:
+    driver: bridge

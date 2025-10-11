@@ -1,49 +1,172 @@
-# docker-compose.yml
+# docker-compose.yml - Main compose file
 version: '3.8'
 
+# This is the main docker-compose file that includes other compose files
+# Use profiles to run different environments:
+
+# Development:
+# docker-compose --profile dev up -d
+
+# Testing:
+# docker-compose --profile test up -d
+
+# Production:
+# docker-compose --profile prod up -d
+
 services:
-  v12nexus-app:
-    build: .
-    ports:
-      - "3000:3000"
-    environment:
-      - NODE_ENV=production
-      - PORT=3000
-    volumes:
-      - ./logs:/app/logs
-    restart: unless-stopped
-    healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
-      interval: 30s
-      timeout: 10s
-      retries: 3
-      start_period: 40s
-
+  # Development services
   v12nexus-dev:
-    build: .
-    ports:
-      - "3001:3000"
-    environment:
-      - NODE_ENV=development
-      - PORT=3000
-    volumes:
-      - .:/app
-      - /app/node_modules
-    command: npm run dev
-    restart: unless-stopped
+    extends:
+      file: docker-compose.dev.yml
+      service: v12nexus-dev
+    profiles:
+      - dev
 
+  postgres-dev:
+    extends:
+      file: docker-compose.dev.yml
+      service: postgres-dev
+    profiles:
+      - dev
+
+  redis-dev:
+    extends:
+      file: docker-compose.dev.yml
+      service: redis-dev
+    profiles:
+      - dev
+
+  mongodb-dev:
+    extends:
+      file: docker-compose.dev.yml
+      service: mongodb-dev
+    profiles:
+      - dev
+
+  elasticsearch-dev:
+    extends:
+      file: docker-compose.dev.yml
+      service: elasticsearch-dev
+    profiles:
+      - dev
+
+  minio-dev:
+    extends:
+      file: docker-compose.dev.yml
+      service: minio-dev
+    profiles:
+      - dev
+
+  mailhog-dev:
+    extends:
+      file: docker-compose.dev.yml
+      service: mailhog-dev
+    profiles:
+      - dev
+
+  jaeger-dev:
+    extends:
+      file: docker-compose.dev.yml
+      service: jaeger-dev
+    profiles:
+      - dev
+
+  prometheus-dev:
+    extends:
+      file: docker-compose.dev.yml
+      service: prometheus-dev
+    profiles:
+      - dev
+
+  grafana-dev:
+    extends:
+      file: docker-compose.dev.yml
+      service: grafana-dev
+    profiles:
+      - dev
+
+  # Test services
   v12nexus-test:
-    build: .
-    environment:
-      - NODE_ENV=test
-      - PORT=3000
-    volumes:
-      - .:/app
-      - /app/node_modules
-    command: npm test
+    extends:
+      file: docker-compose.test.yml
+      service: v12nexus-test
     profiles:
       - test
 
-networks:
-  default:
-    name: v12nexus-network
+  postgres-test:
+    extends:
+      file: docker-compose.test.yml
+      service: postgres-test
+    profiles:
+      - test
+
+  redis-test:
+    extends:
+      file: docker-compose.test.yml
+      service: redis-test
+    profiles:
+      - test
+
+  mongodb-test:
+    extends:
+      file: docker-compose.test.yml
+      service: mongodb-test
+    profiles:
+      - test
+
+  v12nexus-coverage:
+    extends:
+      file: docker-compose.test.yml
+      service: v12nexus-coverage
+    profiles:
+      - coverage
+
+  # Production services
+  v12nexus-app:
+    extends:
+      file: docker-compose.prod.yml
+      service: v12nexus-app
+    profiles:
+      - prod
+
+  postgres-prod:
+    extends:
+      file: docker-compose.prod.yml
+      service: postgres-prod
+    profiles:
+      - prod
+
+  redis-prod:
+    extends:
+      file: docker-compose.prod.yml
+      service: redis-prod
+    profiles:
+      - prod
+
+  mongodb-prod:
+    extends:
+      file: docker-compose.prod.yml
+      service: mongodb-prod
+    profiles:
+      - prod
+
+  nginx-prod:
+    extends:
+      file: docker-compose.prod.yml
+      service: nginx-prod
+    profiles:
+      - prod
+
+  prometheus-prod:
+    extends:
+      file: docker-compose.prod.yml
+      service: prometheus-prod
+    profiles:
+      - prod
+
+  grafana-prod:
+    extends:
+      file: docker-compose.prod.yml
+      service: grafana-prod
+    profiles:
+      - prod
