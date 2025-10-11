@@ -1,0 +1,350 @@
+0f8809dc781f8400aea502d1635d9524
+"use strict";
+
+/* istanbul ignore next */
+function cov_29ygxf1q4k() {
+  var path = "/app/src/shared/types/common.ts";
+  var hash = "3319475526c984880f33239e57b3ca0c38508703";
+  var global = new Function("return this")();
+  var gcv = "__coverage__";
+  var coverageData = {
+    path: "/app/src/shared/types/common.ts",
+    statementMap: {
+      "0": {
+        start: {
+          line: 2,
+          column: 0
+        },
+        end: {
+          line: 2,
+          column: 62
+        }
+      },
+      "1": {
+        start: {
+          line: 3,
+          column: 0
+        },
+        end: {
+          line: 3,
+          column: 43
+        }
+      },
+      "2": {
+        start: {
+          line: 5,
+          column: 0
+        },
+        end: {
+          line: 10,
+          column: 45
+        }
+      },
+      "3": {
+        start: {
+          line: 6,
+          column: 4
+        },
+        end: {
+          line: 6,
+          column: 34
+        }
+      },
+      "4": {
+        start: {
+          line: 7,
+          column: 4
+        },
+        end: {
+          line: 7,
+          column: 36
+        }
+      },
+      "5": {
+        start: {
+          line: 8,
+          column: 4
+        },
+        end: {
+          line: 8,
+          column: 36
+        }
+      },
+      "6": {
+        start: {
+          line: 9,
+          column: 4
+        },
+        end: {
+          line: 9,
+          column: 38
+        }
+      },
+      "7": {
+        start: {
+          line: 12,
+          column: 0
+        },
+        end: {
+          line: 17,
+          column: 51
+        }
+      },
+      "8": {
+        start: {
+          line: 13,
+          column: 4
+        },
+        end: {
+          line: 13,
+          column: 28
+        }
+      },
+      "9": {
+        start: {
+          line: 14,
+          column: 4
+        },
+        end: {
+          line: 14,
+          column: 34
+        }
+      },
+      "10": {
+        start: {
+          line: 15,
+          column: 4
+        },
+        end: {
+          line: 15,
+          column: 30
+        }
+      },
+      "11": {
+        start: {
+          line: 16,
+          column: 4
+        },
+        end: {
+          line: 16,
+          column: 38
+        }
+      }
+    },
+    fnMap: {
+      "0": {
+        name: "(anonymous_0)",
+        decl: {
+          start: {
+            line: 5,
+            column: 1
+          },
+          end: {
+            line: 5,
+            column: 2
+          }
+        },
+        loc: {
+          start: {
+            line: 5,
+            column: 19
+          },
+          end: {
+            line: 10,
+            column: 1
+          }
+        },
+        line: 5
+      },
+      "1": {
+        name: "(anonymous_1)",
+        decl: {
+          start: {
+            line: 12,
+            column: 1
+          },
+          end: {
+            line: 12,
+            column: 2
+          }
+        },
+        loc: {
+          start: {
+            line: 12,
+            column: 21
+          },
+          end: {
+            line: 17,
+            column: 1
+          }
+        },
+        line: 12
+      }
+    },
+    branchMap: {
+      "0": {
+        loc: {
+          start: {
+            line: 10,
+            column: 3
+          },
+          end: {
+            line: 10,
+            column: 43
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 10,
+            column: 3
+          },
+          end: {
+            line: 10,
+            column: 9
+          }
+        }, {
+          start: {
+            line: 10,
+            column: 14
+          },
+          end: {
+            line: 10,
+            column: 42
+          }
+        }],
+        line: 10
+      },
+      "1": {
+        loc: {
+          start: {
+            line: 17,
+            column: 3
+          },
+          end: {
+            line: 17,
+            column: 49
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 17,
+            column: 3
+          },
+          end: {
+            line: 17,
+            column: 11
+          }
+        }, {
+          start: {
+            line: 17,
+            column: 16
+          },
+          end: {
+            line: 17,
+            column: 48
+          }
+        }],
+        line: 17
+      }
+    },
+    s: {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    f: {
+      "0": 0,
+      "1": 0
+    },
+    b: {
+      "0": [0, 0],
+      "1": [0, 0]
+    },
+    inputSourceMap: {
+      file: "/app/src/shared/types/common.ts",
+      mappings: ";;;AAmDA,IAAY,MAKX;AALD,WAAY,MAAM;IAChB,6BAAmB,CAAA;IACnB,+BAAqB,CAAA;IACrB,+BAAqB,CAAA;IACrB,iCAAuB,CAAA;AACzB,CAAC,EALW,MAAM,sBAAN,MAAM,QAKjB;AAED,IAAY,QAKX;AALD,WAAY,QAAQ;IAClB,uBAAW,CAAA;IACX,6BAAiB,CAAA;IACjB,yBAAa,CAAA;IACb,iCAAqB,CAAA;AACvB,CAAC,EALW,QAAQ,wBAAR,QAAQ,QAKnB",
+      names: [],
+      sources: ["/app/src/shared/types/common.ts"],
+      sourcesContent: ["// src/shared/types/common.ts\nexport interface BaseEntity {\n  id: string;\n  createdAt: Date;\n  updatedAt: Date;\n}\n\nexport interface User extends BaseEntity {\n  name: string;\n  email: string;\n  walletAddress: string;\n  isActive: boolean;\n  lastLoginAt?: Date;\n}\n\nexport interface ApiResponse<T = any> {\n  success: boolean;\n  data?: T;\n  error?: string;\n  message?: string;\n  timestamp: Date;\n}\n\nexport interface PaginatedResponse<T> extends ApiResponse<T[]> {\n  pagination: {\n    page: number;\n    limit: number;\n    total: number;\n    totalPages: number;\n  };\n}\n\nexport interface EventPayload {\n  eventType: string;\n  data: any;\n  timestamp: Date;\n  source: string;\n}\n\nexport interface ValidationError {\n  field: string;\n  message: string;\n  code: string;\n}\n\nexport interface ServiceError extends Error {\n  code: string;\n  statusCode: number;\n  details?: any;\n}\n\nexport enum Status {\n  PENDING = 'pending',\n  APPROVED = 'approved',\n  REJECTED = 'rejected',\n  CANCELLED = 'cancelled'\n}\n\nexport enum Priority {\n  LOW = 'low',\n  MEDIUM = 'medium',\n  HIGH = 'high',\n  CRITICAL = 'critical'\n}\n"],
+      version: 3
+    },
+    _coverageSchema: "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    hash: "3319475526c984880f33239e57b3ca0c38508703"
+  };
+  var coverage = global[gcv] || (global[gcv] = {});
+  if (!coverage[path] || coverage[path].hash !== hash) {
+    coverage[path] = coverageData;
+  }
+  var actualCoverage = coverage[path];
+  {
+    // @ts-ignore
+    cov_29ygxf1q4k = function () {
+      return actualCoverage;
+    };
+  }
+  return actualCoverage;
+}
+cov_29ygxf1q4k();
+cov_29ygxf1q4k().s[0]++;
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+/* istanbul ignore next */
+cov_29ygxf1q4k().s[1]++;
+exports.Priority = exports.Status = void 0;
+var Status;
+/* istanbul ignore next */
+cov_29ygxf1q4k().s[2]++;
+(function (Status) {
+  /* istanbul ignore next */
+  cov_29ygxf1q4k().f[0]++;
+  cov_29ygxf1q4k().s[3]++;
+  Status["PENDING"] = "pending";
+  /* istanbul ignore next */
+  cov_29ygxf1q4k().s[4]++;
+  Status["APPROVED"] = "approved";
+  /* istanbul ignore next */
+  cov_29ygxf1q4k().s[5]++;
+  Status["REJECTED"] = "rejected";
+  /* istanbul ignore next */
+  cov_29ygxf1q4k().s[6]++;
+  Status["CANCELLED"] = "cancelled";
+})(
+/* istanbul ignore next */
+(cov_29ygxf1q4k().b[0][0]++, Status) ||
+/* istanbul ignore next */
+(cov_29ygxf1q4k().b[0][1]++, exports.Status = Status = {}));
+var Priority;
+/* istanbul ignore next */
+cov_29ygxf1q4k().s[7]++;
+(function (Priority) {
+  /* istanbul ignore next */
+  cov_29ygxf1q4k().f[1]++;
+  cov_29ygxf1q4k().s[8]++;
+  Priority["LOW"] = "low";
+  /* istanbul ignore next */
+  cov_29ygxf1q4k().s[9]++;
+  Priority["MEDIUM"] = "medium";
+  /* istanbul ignore next */
+  cov_29ygxf1q4k().s[10]++;
+  Priority["HIGH"] = "high";
+  /* istanbul ignore next */
+  cov_29ygxf1q4k().s[11]++;
+  Priority["CRITICAL"] = "critical";
+})(
+/* istanbul ignore next */
+(cov_29ygxf1q4k().b[1][0]++, Priority) ||
+/* istanbul ignore next */
+(cov_29ygxf1q4k().b[1][1]++, exports.Priority = Priority = {}));
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJjb3ZfMjl5Z3hmMXE0ayIsImFjdHVhbENvdmVyYWdlIiwicyIsIlN0YXR1cyIsImYiLCJiIiwiZXhwb3J0cyIsIlByaW9yaXR5Il0sInNvdXJjZXMiOlsiL2FwcC9zcmMvc2hhcmVkL3R5cGVzL2NvbW1vbi50cyJdLCJzb3VyY2VzQ29udGVudCI6WyIvLyBzcmMvc2hhcmVkL3R5cGVzL2NvbW1vbi50c1xuZXhwb3J0IGludGVyZmFjZSBCYXNlRW50aXR5IHtcbiAgaWQ6IHN0cmluZztcbiAgY3JlYXRlZEF0OiBEYXRlO1xuICB1cGRhdGVkQXQ6IERhdGU7XG59XG5cbmV4cG9ydCBpbnRlcmZhY2UgVXNlciBleHRlbmRzIEJhc2VFbnRpdHkge1xuICBuYW1lOiBzdHJpbmc7XG4gIGVtYWlsOiBzdHJpbmc7XG4gIHdhbGxldEFkZHJlc3M6IHN0cmluZztcbiAgaXNBY3RpdmU6IGJvb2xlYW47XG4gIGxhc3RMb2dpbkF0PzogRGF0ZTtcbn1cblxuZXhwb3J0IGludGVyZmFjZSBBcGlSZXNwb25zZTxUID0gYW55PiB7XG4gIHN1Y2Nlc3M6IGJvb2xlYW47XG4gIGRhdGE/OiBUO1xuICBlcnJvcj86IHN0cmluZztcbiAgbWVzc2FnZT86IHN0cmluZztcbiAgdGltZXN0YW1wOiBEYXRlO1xufVxuXG5leHBvcnQgaW50ZXJmYWNlIFBhZ2luYXRlZFJlc3BvbnNlPFQ+IGV4dGVuZHMgQXBpUmVzcG9uc2U8VFtdPiB7XG4gIHBhZ2luYXRpb246IHtcbiAgICBwYWdlOiBudW1iZXI7XG4gICAgbGltaXQ6IG51bWJlcjtcbiAgICB0b3RhbDogbnVtYmVyO1xuICAgIHRvdGFsUGFnZXM6IG51bWJlcjtcbiAgfTtcbn1cblxuZXhwb3J0IGludGVyZmFjZSBFdmVudFBheWxvYWQge1xuICBldmVudFR5cGU6IHN0cmluZztcbiAgZGF0YTogYW55O1xuICB0aW1lc3RhbXA6IERhdGU7XG4gIHNvdXJjZTogc3RyaW5nO1xufVxuXG5leHBvcnQgaW50ZXJmYWNlIFZhbGlkYXRpb25FcnJvciB7XG4gIGZpZWxkOiBzdHJpbmc7XG4gIG1lc3NhZ2U6IHN0cmluZztcbiAgY29kZTogc3RyaW5nO1xufVxuXG5leHBvcnQgaW50ZXJmYWNlIFNlcnZpY2VFcnJvciBleHRlbmRzIEVycm9yIHtcbiAgY29kZTogc3RyaW5nO1xuICBzdGF0dXNDb2RlOiBudW1iZXI7XG4gIGRldGFpbHM/OiBhbnk7XG59XG5cbmV4cG9ydCBlbnVtIFN0YXR1cyB7XG4gIFBFTkRJTkcgPSAncGVuZGluZycsXG4gIEFQUFJPVkVEID0gJ2FwcHJvdmVkJyxcbiAgUkVKRUNURUQgPSAncmVqZWN0ZWQnLFxuICBDQU5DRUxMRUQgPSAnY2FuY2VsbGVkJ1xufVxuXG5leHBvcnQgZW51bSBQcmlvcml0eSB7XG4gIExPVyA9ICdsb3cnLFxuICBNRURJVU0gPSAnbWVkaXVtJyxcbiAgSElHSCA9ICdoaWdoJyxcbiAgQ1JJVElDQUwgPSAnY3JpdGljYWwnXG59XG4iXSwibWFwcGluZ3MiOiI7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7SUE4REU7SUFBQUEsY0FBQSxZQUFBQSxDQUFBO01BQUEsT0FBQUMsY0FBQTtJQUFBO0VBQUE7RUFBQSxPQUFBQSxjQUFBO0FBQUE7QUFBQUQsY0FBQTtBQUFBQSxjQUFBLEdBQUFFLENBQUE7Ozs7Ozs7QUFYRixJQUFZQyxNQUtYO0FBQUE7QUFBQUgsY0FBQSxHQUFBRSxDQUFBO0FBTEQsV0FBWUMsTUFBTTtFQUFBO0VBQUFILGNBQUEsR0FBQUksQ0FBQTtFQUFBSixjQUFBLEdBQUFFLENBQUE7RUFDaEJDLE1BQUEsdUJBQW1CO0VBQUE7RUFBQUgsY0FBQSxHQUFBRSxDQUFBO0VBQ25CQyxNQUFBLHlCQUFxQjtFQUFBO0VBQUFILGNBQUEsR0FBQUUsQ0FBQTtFQUNyQkMsTUFBQSx5QkFBcUI7RUFBQTtFQUFBSCxjQUFBLEdBQUFFLENBQUE7RUFDckJDLE1BQUEsMkJBQXVCO0FBQ3pCLENBQUM7QUFMVztBQUFBLENBQUFILGNBQUEsR0FBQUssQ0FBQSxVQUFBRixNQUFNO0FBQUE7QUFBQSxDQUFBSCxjQUFBLEdBQUFLLENBQUEsVUFBQUMsT0FBQSxDQUFBSCxNQUFBLEdBQU5BLE1BQU07QUFPbEIsSUFBWUksUUFLWDtBQUFBO0FBQUFQLGNBQUEsR0FBQUUsQ0FBQTtBQUxELFdBQVlLLFFBQVE7RUFBQTtFQUFBUCxjQUFBLEdBQUFJLENBQUE7RUFBQUosY0FBQSxHQUFBRSxDQUFBO0VBQ2xCSyxRQUFBLGVBQVc7RUFBQTtFQUFBUCxjQUFBLEdBQUFFLENBQUE7RUFDWEssUUFBQSxxQkFBaUI7RUFBQTtFQUFBUCxjQUFBLEdBQUFFLENBQUE7RUFDakJLLFFBQUEsaUJBQWE7RUFBQTtFQUFBUCxjQUFBLEdBQUFFLENBQUE7RUFDYkssUUFBQSx5QkFBcUI7QUFDdkIsQ0FBQztBQUxXO0FBQUEsQ0FBQVAsY0FBQSxHQUFBSyxDQUFBLFVBQUFFLFFBQVE7QUFBQTtBQUFBLENBQUFQLGNBQUEsR0FBQUssQ0FBQSxVQUFBQyxPQUFBLENBQUFDLFFBQUEsR0FBUkEsUUFBUSIsImlnbm9yZUxpc3QiOltdfQ==

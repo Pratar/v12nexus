@@ -1,0 +1,1643 @@
+31d20ed2a5689c0c6cc1b4357e3dea1d
+"use strict";
+
+/* istanbul ignore next */
+function cov_1teixwwbwg() {
+  var path = "/app/src/core/reputation/calculators/ReputationCalculator.ts";
+  var hash = "3b71ad8c4310aa5df1f89c089288b9ba3b130caa";
+  var global = new Function("return this")();
+  var gcv = "__coverage__";
+  var coverageData = {
+    path: "/app/src/core/reputation/calculators/ReputationCalculator.ts",
+    statementMap: {
+      "0": {
+        start: {
+          line: 2,
+          column: 0
+        },
+        end: {
+          line: 2,
+          column: 62
+        }
+      },
+      "1": {
+        start: {
+          line: 3,
+          column: 0
+        },
+        end: {
+          line: 3,
+          column: 38
+        }
+      },
+      "2": {
+        start: {
+          line: 5,
+          column: 16
+        },
+        end: {
+          line: 5,
+          column: 38
+        }
+      },
+      "3": {
+        start: {
+          line: 6,
+          column: 18
+        },
+        end: {
+          line: 6,
+          column: 49
+        }
+      },
+      "4": {
+        start: {
+          line: 22,
+          column: 8
+        },
+        end: {
+          line: 22,
+          column: 73
+        }
+      },
+      "5": {
+        start: {
+          line: 29,
+          column: 38
+        },
+        end: {
+          line: 29,
+          column: 75
+        }
+      },
+      "6": {
+        start: {
+          line: 29,
+          column: 64
+        },
+        end: {
+          line: 29,
+          column: 74
+        }
+      },
+      "7": {
+        start: {
+          line: 30,
+          column: 26
+        },
+        end: {
+          line: 33,
+          column: 13
+        }
+      },
+      "8": {
+        start: {
+          line: 31,
+          column: 31
+        },
+        end: {
+          line: 31,
+          column: 66
+        }
+      },
+      "9": {
+        start: {
+          line: 32,
+          column: 12
+        },
+        end: {
+          line: 32,
+          column: 92
+        }
+      },
+      "10": {
+        start: {
+          line: 34,
+          column: 24
+        },
+        end: {
+          line: 34,
+          column: 68
+        }
+      },
+      "11": {
+        start: {
+          line: 35,
+          column: 27
+        },
+        end: {
+          line: 35,
+          column: 64
+        }
+      },
+      "12": {
+        start: {
+          line: 36,
+          column: 8
+        },
+        end: {
+          line: 45,
+          column: 10
+        }
+      },
+      "13": {
+        start: {
+          line: 52,
+          column: 28
+        },
+        end: {
+          line: 52,
+          column: 73
+        }
+      },
+      "14": {
+        start: {
+          line: 53,
+          column: 24
+        },
+        end: {
+          line: 53,
+          column: 65
+        }
+      },
+      "15": {
+        start: {
+          line: 54,
+          column: 26
+        },
+        end: {
+          line: 54,
+          column: 69
+        }
+      },
+      "16": {
+        start: {
+          line: 55,
+          column: 8
+        },
+        end: {
+          line: 60,
+          column: 10
+        }
+      },
+      "17": {
+        start: {
+          line: 67,
+          column: 8
+        },
+        end: {
+          line: 68,
+          column: 21
+        }
+      },
+      "18": {
+        start: {
+          line: 68,
+          column: 12
+        },
+        end: {
+          line: 68,
+          column: 21
+        }
+      },
+      "19": {
+        start: {
+          line: 69,
+          column: 20
+        },
+        end: {
+          line: 69,
+          column: 30
+        }
+      },
+      "20": {
+        start: {
+          line: 70,
+          column: 30
+        },
+        end: {
+          line: 70,
+          column: 80
+        }
+      },
+      "21": {
+        start: {
+          line: 71,
+          column: 36
+        },
+        end: {
+          line: 71,
+          column: 90
+        }
+      },
+      "22": {
+        start: {
+          line: 71,
+          column: 62
+        },
+        end: {
+          line: 71,
+          column: 89
+        }
+      },
+      "23": {
+        start: {
+          line: 72,
+          column: 8
+        },
+        end: {
+          line: 72,
+          column: 96
+        }
+      },
+      "24": {
+        start: {
+          line: 79,
+          column: 39
+        },
+        end: {
+          line: 79,
+          column: 79
+        }
+      },
+      "25": {
+        start: {
+          line: 79,
+          column: 65
+        },
+        end: {
+          line: 79,
+          column: 78
+        }
+      },
+      "26": {
+        start: {
+          line: 80,
+          column: 8
+        },
+        end: {
+          line: 80,
+          column: 95
+        }
+      },
+      "27": {
+        start: {
+          line: 87,
+          column: 39
+        },
+        end: {
+          line: 87,
+          column: 121
+        }
+      },
+      "28": {
+        start: {
+          line: 87,
+          column: 65
+        },
+        end: {
+          line: 87,
+          column: 120
+        }
+      },
+      "29": {
+        start: {
+          line: 88,
+          column: 8
+        },
+        end: {
+          line: 88,
+          column: 97
+        }
+      },
+      "30": {
+        start: {
+          line: 95,
+          column: 8
+        },
+        end: {
+          line: 96,
+          column: 50
+        }
+      },
+      "31": {
+        start: {
+          line: 96,
+          column: 12
+        },
+        end: {
+          line: 96,
+          column: 50
+        }
+      },
+      "32": {
+        start: {
+          line: 97,
+          column: 8
+        },
+        end: {
+          line: 98,
+          column: 48
+        }
+      },
+      "33": {
+        start: {
+          line: 98,
+          column: 12
+        },
+        end: {
+          line: 98,
+          column: 48
+        }
+      },
+      "34": {
+        start: {
+          line: 99,
+          column: 8
+        },
+        end: {
+          line: 100,
+          column: 50
+        }
+      },
+      "35": {
+        start: {
+          line: 100,
+          column: 12
+        },
+        end: {
+          line: 100,
+          column: 50
+        }
+      },
+      "36": {
+        start: {
+          line: 101,
+          column: 8
+        },
+        end: {
+          line: 101,
+          column: 48
+        }
+      },
+      "37": {
+        start: {
+          line: 108,
+          column: 38
+        },
+        end: {
+          line: 108,
+          column: 75
+        }
+      },
+      "38": {
+        start: {
+          line: 108,
+          column: 64
+        },
+        end: {
+          line: 108,
+          column: 74
+        }
+      },
+      "39": {
+        start: {
+          line: 109,
+          column: 26
+        },
+        end: {
+          line: 112,
+          column: 13
+        }
+      },
+      "40": {
+        start: {
+          line: 110,
+          column: 31
+        },
+        end: {
+          line: 110,
+          column: 66
+        }
+      },
+      "41": {
+        start: {
+          line: 111,
+          column: 12
+        },
+        end: {
+          line: 111,
+          column: 92
+        }
+      },
+      "42": {
+        start: {
+          line: 113,
+          column: 24
+        },
+        end: {
+          line: 113,
+          column: 68
+        }
+      },
+      "43": {
+        start: {
+          line: 114,
+          column: 8
+        },
+        end: {
+          line: 123,
+          column: 10
+        }
+      },
+      "44": {
+        start: {
+          line: 130,
+          column: 8
+        },
+        end: {
+          line: 134,
+          column: 11
+        }
+      },
+      "45": {
+        start: {
+          line: 131,
+          column: 12
+        },
+        end: {
+          line: 133,
+          column: 13
+        }
+      },
+      "46": {
+        start: {
+          line: 132,
+          column: 16
+        },
+        end: {
+          line: 132,
+          column: 68
+        }
+      },
+      "47": {
+        start: {
+          line: 135,
+          column: 8
+        },
+        end: {
+          line: 135,
+          column: 66
+        }
+      },
+      "48": {
+        start: {
+          line: 141,
+          column: 8
+        },
+        end: {
+          line: 141,
+          column: 39
+        }
+      },
+      "49": {
+        start: {
+          line: 144,
+          column: 0
+        },
+        end: {
+          line: 144,
+          column: 52
+        }
+      }
+    },
+    fnMap: {
+      "0": {
+        name: "(anonymous_0)",
+        decl: {
+          start: {
+            line: 21,
+            column: 4
+          },
+          end: {
+            line: 21,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 21,
+            column: 29
+          },
+          end: {
+            line: 23,
+            column: 5
+          }
+        },
+        line: 21
+      },
+      "1": {
+        name: "(anonymous_1)",
+        decl: {
+          start: {
+            line: 28,
+            column: 4
+          },
+          end: {
+            line: 28,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 28,
+            column: 39
+          },
+          end: {
+            line: 46,
+            column: 5
+          }
+        },
+        line: 28
+      },
+      "2": {
+        name: "(anonymous_2)",
+        decl: {
+          start: {
+            line: 29,
+            column: 59
+          },
+          end: {
+            line: 29,
+            column: 60
+          }
+        },
+        loc: {
+          start: {
+            line: 29,
+            column: 64
+          },
+          end: {
+            line: 29,
+            column: 74
+          }
+        },
+        line: 29
+      },
+      "3": {
+        name: "(anonymous_3)",
+        decl: {
+          start: {
+            line: 30,
+            column: 55
+          },
+          end: {
+            line: 30,
+            column: 56
+          }
+        },
+        loc: {
+          start: {
+            line: 30,
+            column: 80
+          },
+          end: {
+            line: 33,
+            column: 9
+          }
+        },
+        line: 30
+      },
+      "4": {
+        name: "(anonymous_4)",
+        decl: {
+          start: {
+            line: 51,
+            column: 4
+          },
+          end: {
+            line: 51,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 51,
+            column: 36
+          },
+          end: {
+            line: 61,
+            column: 5
+          }
+        },
+        line: 51
+      },
+      "5": {
+        name: "(anonymous_5)",
+        decl: {
+          start: {
+            line: 66,
+            column: 4
+          },
+          end: {
+            line: 66,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 66,
+            column: 45
+          },
+          end: {
+            line: 73,
+            column: 5
+          }
+        },
+        line: 66
+      },
+      "6": {
+        name: "(anonymous_6)",
+        decl: {
+          start: {
+            line: 71,
+            column: 57
+          },
+          end: {
+            line: 71,
+            column: 58
+          }
+        },
+        loc: {
+          start: {
+            line: 71,
+            column: 62
+          },
+          end: {
+            line: 71,
+            column: 89
+          }
+        },
+        line: 71
+      },
+      "7": {
+        name: "(anonymous_7)",
+        decl: {
+          start: {
+            line: 78,
+            column: 4
+          },
+          end: {
+            line: 78,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 78,
+            column: 41
+          },
+          end: {
+            line: 81,
+            column: 5
+          }
+        },
+        line: 78
+      },
+      "8": {
+        name: "(anonymous_8)",
+        decl: {
+          start: {
+            line: 79,
+            column: 60
+          },
+          end: {
+            line: 79,
+            column: 61
+          }
+        },
+        loc: {
+          start: {
+            line: 79,
+            column: 65
+          },
+          end: {
+            line: 79,
+            column: 78
+          }
+        },
+        line: 79
+      },
+      "9": {
+        name: "(anonymous_9)",
+        decl: {
+          start: {
+            line: 86,
+            column: 4
+          },
+          end: {
+            line: 86,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 86,
+            column: 43
+          },
+          end: {
+            line: 89,
+            column: 5
+          }
+        },
+        line: 86
+      },
+      "10": {
+        name: "(anonymous_10)",
+        decl: {
+          start: {
+            line: 87,
+            column: 60
+          },
+          end: {
+            line: 87,
+            column: 61
+          }
+        },
+        loc: {
+          start: {
+            line: 87,
+            column: 65
+          },
+          end: {
+            line: 87,
+            column: 120
+          }
+        },
+        line: 87
+      },
+      "11": {
+        name: "(anonymous_11)",
+        decl: {
+          start: {
+            line: 94,
+            column: 4
+          },
+          end: {
+            line: 94,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 94,
+            column: 26
+          },
+          end: {
+            line: 102,
+            column: 5
+          }
+        },
+        line: 94
+      },
+      "12": {
+        name: "(anonymous_12)",
+        decl: {
+          start: {
+            line: 107,
+            column: 4
+          },
+          end: {
+            line: 107,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 107,
+            column: 41
+          },
+          end: {
+            line: 124,
+            column: 5
+          }
+        },
+        line: 107
+      },
+      "13": {
+        name: "(anonymous_13)",
+        decl: {
+          start: {
+            line: 108,
+            column: 59
+          },
+          end: {
+            line: 108,
+            column: 60
+          }
+        },
+        loc: {
+          start: {
+            line: 108,
+            column: 64
+          },
+          end: {
+            line: 108,
+            column: 74
+          }
+        },
+        line: 108
+      },
+      "14": {
+        name: "(anonymous_14)",
+        decl: {
+          start: {
+            line: 109,
+            column: 55
+          },
+          end: {
+            line: 109,
+            column: 56
+          }
+        },
+        loc: {
+          start: {
+            line: 109,
+            column: 80
+          },
+          end: {
+            line: 112,
+            column: 9
+          }
+        },
+        line: 109
+      },
+      "15": {
+        name: "(anonymous_15)",
+        decl: {
+          start: {
+            line: 128,
+            column: 4
+          },
+          end: {
+            line: 128,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 128,
+            column: 30
+          },
+          end: {
+            line: 136,
+            column: 5
+          }
+        },
+        line: 128
+      },
+      "16": {
+        name: "(anonymous_16)",
+        decl: {
+          start: {
+            line: 130,
+            column: 42
+          },
+          end: {
+            line: 130,
+            column: 43
+          }
+        },
+        loc: {
+          start: {
+            line: 130,
+            column: 52
+          },
+          end: {
+            line: 134,
+            column: 9
+          }
+        },
+        line: 130
+      },
+      "17": {
+        name: "(anonymous_17)",
+        decl: {
+          start: {
+            line: 140,
+            column: 4
+          },
+          end: {
+            line: 140,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 140,
+            column: 17
+          },
+          end: {
+            line: 142,
+            column: 5
+          }
+        },
+        line: 140
+      }
+    },
+    branchMap: {
+      "0": {
+        loc: {
+          start: {
+            line: 22,
+            column: 27
+          },
+          end: {
+            line: 22,
+            column: 72
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 22,
+            column: 27
+          },
+          end: {
+            line: 22,
+            column: 38
+          }
+        }, {
+          start: {
+            line: 22,
+            column: 42
+          },
+          end: {
+            line: 22,
+            column: 72
+          }
+        }],
+        line: 22
+      },
+      "1": {
+        loc: {
+          start: {
+            line: 37,
+            column: 20
+          },
+          end: {
+            line: 37,
+            column: 58
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 37,
+            column: 20
+          },
+          end: {
+            line: 37,
+            column: 52
+          }
+        }, {
+          start: {
+            line: 37,
+            column: 56
+          },
+          end: {
+            line: 37,
+            column: 58
+          }
+        }],
+        line: 37
+      },
+      "2": {
+        loc: {
+          start: {
+            line: 67,
+            column: 8
+          },
+          end: {
+            line: 68,
+            column: 21
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 67,
+            column: 8
+          },
+          end: {
+            line: 68,
+            column: 21
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 67
+      },
+      "3": {
+        loc: {
+          start: {
+            line: 95,
+            column: 8
+          },
+          end: {
+            line: 96,
+            column: 50
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 95,
+            column: 8
+          },
+          end: {
+            line: 96,
+            column: 50
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 95
+      },
+      "4": {
+        loc: {
+          start: {
+            line: 97,
+            column: 8
+          },
+          end: {
+            line: 98,
+            column: 48
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 97,
+            column: 8
+          },
+          end: {
+            line: 98,
+            column: 48
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 97
+      },
+      "5": {
+        loc: {
+          start: {
+            line: 99,
+            column: 8
+          },
+          end: {
+            line: 100,
+            column: 50
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 99,
+            column: 8
+          },
+          end: {
+            line: 100,
+            column: 50
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 99
+      },
+      "6": {
+        loc: {
+          start: {
+            line: 131,
+            column: 12
+          },
+          end: {
+            line: 133,
+            column: 13
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 131,
+            column: 12
+          },
+          end: {
+            line: 133,
+            column: 13
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 131
+      },
+      "7": {
+        loc: {
+          start: {
+            line: 131,
+            column: 16
+          },
+          end: {
+            line: 131,
+            column: 42
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 131,
+            column: 16
+          },
+          end: {
+            line: 131,
+            column: 26
+          }
+        }, {
+          start: {
+            line: 131,
+            column: 30
+          },
+          end: {
+            line: 131,
+            column: 42
+          }
+        }],
+        line: 131
+      }
+    },
+    s: {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0,
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "35": 0,
+      "36": 0,
+      "37": 0,
+      "38": 0,
+      "39": 0,
+      "40": 0,
+      "41": 0,
+      "42": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0,
+      "48": 0,
+      "49": 0
+    },
+    f: {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0
+    },
+    b: {
+      "0": [0, 0],
+      "1": [0, 0],
+      "2": [0, 0],
+      "3": [0, 0],
+      "4": [0, 0],
+      "5": [0, 0],
+      "6": [0, 0],
+      "7": [0, 0]
+    },
+    inputSourceMap: {
+      file: "/app/src/core/reputation/calculators/ReputationCalculator.ts",
+      mappings: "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",
+      names: [],
+      sources: ["/app/src/core/reputation/calculators/ReputationCalculator.ts"],
+      sourcesContent: ["// src/core/reputation/calculators/ReputationCalculator.ts\nimport { \n  Contribution, \n  ReputationScore, \n  ReputationLevel, \n  ContributionType,\n  ReputationCalculation \n} from '../../types';\nimport { CONTRIBUTION_WEIGHTS, BONUS_LIMITS, COMMUNITY_CONTRIBUTION_TYPES } from '../constants/weights';\n\n/**\n * Core reputation calculation engine implementing mathematical model from v12.tex\n * \n * Formula: R_u(t) = \u03A3[i=1 to n] w_i \xB7 C_i(t) \xB7 V_i(t) \xB7 B_i(t)\n * \n * Where:\n * - R_u(t): Reputation score of user u at time t\n * - w_i: Weight for contribution type i\n * - C_i(t): Contribution value of type i\n * - V_i(t): Validation score for contribution i (0-1)\n * - B_i(t): Bonus multiplier for contribution i\n */\nexport class ReputationCalculator {\n  private readonly multipliers: Record<ContributionType, number>;\n\n  constructor(multipliers?: Record<ContributionType, number>) {\n    this.multipliers = multipliers || CONTRIBUTION_WEIGHTS;\n  }\n\n  /**\n   * Calculate reputation score based on contributions\n   * Implements the core mathematical model from v12.tex\n   */\n  public calculateReputation(contributions: Contribution[]): ReputationScore {\n    const verifiedContributions = contributions.filter(c => c.verified);\n    \n    const baseScore = verifiedContributions.reduce((total, contribution) => {\n      const multiplier = this.multipliers[contribution.type];\n      return total + (contribution.value * multiplier * contribution.validationScore);\n    }, 0);\n\n    const bonuses = this.calculateBonuses(verifiedContributions);\n    const finalScore = Math.round(baseScore + bonuses.total);\n\n    return {\n      userId: verifiedContributions[0]?.userId || '',\n      score: finalScore,\n      level: this.determineLevel(finalScore),\n      contributions: verifiedContributions,\n      lastUpdated: new Date(),\n      id: '',\n      createdAt: new Date(),\n      updatedAt: new Date()\n    };\n  }\n\n  /**\n   * Calculate bonus points for consistency, quality, and community impact\n   * Based on mathematical model from v12.tex\n   */\n  private calculateBonuses(contributions: Contribution[]): {\n    consistency: number;\n    quality: number;\n    community: number;\n    total: number;\n  } {\n    const consistency = this.calculateConsistencyBonus(contributions);\n    const quality = this.calculateQualityBonus(contributions);\n    const community = this.calculateCommunityBonus(contributions);\n\n    return {\n      consistency,\n      quality,\n      community,\n      total: consistency + quality + community\n    };\n  }\n\n  /**\n   * Bonus for consistent contributions over time\n   * B_consistency(t) = min(C_recent / C_threshold, B_max)\n   */\n  private calculateConsistencyBonus(contributions: Contribution[]): number {\n    if (contributions.length < 10) return 0;\n    \n    const now = new Date();\n    const thirtyDaysAgo = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);\n    \n    const recentContributions = contributions.filter(\n      c => c.createdAt > thirtyDaysAgo\n    );\n    \n    return Math.min(recentContributions.length * 2, BONUS_LIMITS.CONSISTENCY_MAX);\n  }\n\n  /**\n   * Bonus for high-quality contributions (verified by community)\n   * B_quality(t) = min(Q_high / Q_threshold, B_max)\n   */\n  private calculateQualityBonus(contributions: Contribution[]): number {\n    const highValueContributions = contributions.filter(c => c.value >= 10);\n    return Math.min(highValueContributions.length * 3, BONUS_LIMITS.QUALITY_MAX);\n  }\n\n  /**\n   * Bonus for community-focused contributions\n   * B_community(t) = min(C_community / C_threshold, B_max)\n   */\n  private calculateCommunityBonus(contributions: Contribution[]): number {\n    const communityContributions = contributions.filter(c => \n      COMMUNITY_CONTRIBUTION_TYPES.includes(c.type as any)\n    );\n    \n    return Math.min(communityContributions.length * 2, BONUS_LIMITS.COMMUNITY_MAX);\n  }\n\n  /**\n   * Determine reputation level based on score\n   * Based on thresholds defined in constants\n   */\n  private determineLevel(score: number): ReputationLevel {\n    if (score >= 501) return ReputationLevel.FOREST;\n    if (score >= 151) return ReputationLevel.TREE;\n    if (score >= 51) return ReputationLevel.SPROUT;\n    return ReputationLevel.SEEDLING;\n  }\n\n  /**\n   * Get reputation calculation details for transparency\n   * Returns detailed breakdown of the calculation process\n   */\n  public getCalculationDetails(contributions: Contribution[]): ReputationCalculation {\n    const verifiedContributions = contributions.filter(c => c.verified);\n    \n    const baseScore = verifiedContributions.reduce((total, contribution) => {\n      const multiplier = this.multipliers[contribution.type];\n      return total + (contribution.value * multiplier * contribution.validationScore);\n    }, 0);\n\n    const bonuses = this.calculateBonuses(verifiedContributions);\n\n    return {\n      baseScore,\n      multipliers: this.multipliers,\n      bonuses: {\n        consistency: bonuses.consistency,\n        quality: bonuses.quality,\n        community: bonuses.community\n      },\n      finalScore: baseScore + bonuses.total\n    };\n  }\n\n  /**\n   * Update contribution weights (requires governance approval)\n   */\n  public updateWeights(newWeights: Record<ContributionType, number>): void {\n    // Validate weights are within acceptable range\n    Object.values(newWeights).forEach(weight => {\n      if (weight < 0 || weight > 2.0) {\n        throw new Error('Weight must be between 0 and 2.0');\n      }\n    });\n\n    this.multipliers = { ...this.multipliers, ...newWeights };\n  }\n\n  /**\n   * Get current contribution weights\n   */\n  public getWeights(): Record<ContributionType, number> {\n    return { ...this.multipliers };\n  }\n}\n"],
+      version: 3
+    },
+    _coverageSchema: "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    hash: "3b71ad8c4310aa5df1f89c089288b9ba3b130caa"
+  };
+  var coverage = global[gcv] || (global[gcv] = {});
+  if (!coverage[path] || coverage[path].hash !== hash) {
+    coverage[path] = coverageData;
+  }
+  var actualCoverage = coverage[path];
+  {
+    // @ts-ignore
+    cov_1teixwwbwg = function () {
+      return actualCoverage;
+    };
+  }
+  return actualCoverage;
+}
+cov_1teixwwbwg();
+cov_1teixwwbwg().s[0]++;
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+/* istanbul ignore next */
+cov_1teixwwbwg().s[1]++;
+exports.ReputationCalculator = void 0;
+// src/core/reputation/calculators/ReputationCalculator.ts
+const types_1 =
+/* istanbul ignore next */
+(cov_1teixwwbwg().s[2]++, require("../../types"));
+const weights_1 =
+/* istanbul ignore next */
+(cov_1teixwwbwg().s[3]++, require("../constants/weights"));
+/**
+ * Core reputation calculation engine implementing mathematical model from v12.tex
+ *
+ * Formula: R_u(t) = Σ[i=1 to n] w_i · C_i(t) · V_i(t) · B_i(t)
+ *
+ * Where:
+ * - R_u(t): Reputation score of user u at time t
+ * - w_i: Weight for contribution type i
+ * - C_i(t): Contribution value of type i
+ * - V_i(t): Validation score for contribution i (0-1)
+ * - B_i(t): Bonus multiplier for contribution i
+ */
+class ReputationCalculator {
+  multipliers;
+  constructor(multipliers) {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[0]++;
+    cov_1teixwwbwg().s[4]++;
+    this.multipliers =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().b[0][0]++, multipliers) ||
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().b[0][1]++, weights_1.CONTRIBUTION_WEIGHTS);
+  }
+  /**
+   * Calculate reputation score based on contributions
+   * Implements the core mathematical model from v12.tex
+   */
+  calculateReputation(contributions) {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[1]++;
+    const verifiedContributions =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[5]++, contributions.filter(c => {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().f[2]++;
+      cov_1teixwwbwg().s[6]++;
+      return c.verified;
+    }));
+    const baseScore =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[7]++, verifiedContributions.reduce((total, contribution) => {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().f[3]++;
+      const multiplier =
+      /* istanbul ignore next */
+      (cov_1teixwwbwg().s[8]++, this.multipliers[contribution.type]);
+      /* istanbul ignore next */
+      cov_1teixwwbwg().s[9]++;
+      return total + contribution.value * multiplier * contribution.validationScore;
+    }, 0));
+    const bonuses =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[10]++, this.calculateBonuses(verifiedContributions));
+    const finalScore =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[11]++, Math.round(baseScore + bonuses.total));
+    /* istanbul ignore next */
+    cov_1teixwwbwg().s[12]++;
+    return {
+      userId:
+      /* istanbul ignore next */
+      (cov_1teixwwbwg().b[1][0]++, verifiedContributions[0]?.userId) ||
+      /* istanbul ignore next */
+      (cov_1teixwwbwg().b[1][1]++, ''),
+      score: finalScore,
+      level: this.determineLevel(finalScore),
+      contributions: verifiedContributions,
+      lastUpdated: new Date(),
+      id: '',
+      createdAt: new Date(),
+      updatedAt: new Date()
+    };
+  }
+  /**
+   * Calculate bonus points for consistency, quality, and community impact
+   * Based on mathematical model from v12.tex
+   */
+  calculateBonuses(contributions) {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[4]++;
+    const consistency =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[13]++, this.calculateConsistencyBonus(contributions));
+    const quality =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[14]++, this.calculateQualityBonus(contributions));
+    const community =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[15]++, this.calculateCommunityBonus(contributions));
+    /* istanbul ignore next */
+    cov_1teixwwbwg().s[16]++;
+    return {
+      consistency,
+      quality,
+      community,
+      total: consistency + quality + community
+    };
+  }
+  /**
+   * Bonus for consistent contributions over time
+   * B_consistency(t) = min(C_recent / C_threshold, B_max)
+   */
+  calculateConsistencyBonus(contributions) {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[5]++;
+    cov_1teixwwbwg().s[17]++;
+    if (contributions.length < 10) {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().b[2][0]++;
+      cov_1teixwwbwg().s[18]++;
+      return 0;
+    } else
+    /* istanbul ignore next */
+    {
+      cov_1teixwwbwg().b[2][1]++;
+    }
+    const now =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[19]++, new Date());
+    const thirtyDaysAgo =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[20]++, new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000));
+    const recentContributions =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[21]++, contributions.filter(c => {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().f[6]++;
+      cov_1teixwwbwg().s[22]++;
+      return c.createdAt > thirtyDaysAgo;
+    }));
+    /* istanbul ignore next */
+    cov_1teixwwbwg().s[23]++;
+    return Math.min(recentContributions.length * 2, weights_1.BONUS_LIMITS.CONSISTENCY_MAX);
+  }
+  /**
+   * Bonus for high-quality contributions (verified by community)
+   * B_quality(t) = min(Q_high / Q_threshold, B_max)
+   */
+  calculateQualityBonus(contributions) {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[7]++;
+    const highValueContributions =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[24]++, contributions.filter(c => {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().f[8]++;
+      cov_1teixwwbwg().s[25]++;
+      return c.value >= 10;
+    }));
+    /* istanbul ignore next */
+    cov_1teixwwbwg().s[26]++;
+    return Math.min(highValueContributions.length * 3, weights_1.BONUS_LIMITS.QUALITY_MAX);
+  }
+  /**
+   * Bonus for community-focused contributions
+   * B_community(t) = min(C_community / C_threshold, B_max)
+   */
+  calculateCommunityBonus(contributions) {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[9]++;
+    const communityContributions =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[27]++, contributions.filter(c => {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().f[10]++;
+      cov_1teixwwbwg().s[28]++;
+      return weights_1.COMMUNITY_CONTRIBUTION_TYPES.includes(c.type);
+    }));
+    /* istanbul ignore next */
+    cov_1teixwwbwg().s[29]++;
+    return Math.min(communityContributions.length * 2, weights_1.BONUS_LIMITS.COMMUNITY_MAX);
+  }
+  /**
+   * Determine reputation level based on score
+   * Based on thresholds defined in constants
+   */
+  determineLevel(score) {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[11]++;
+    cov_1teixwwbwg().s[30]++;
+    if (score >= 501) {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().b[3][0]++;
+      cov_1teixwwbwg().s[31]++;
+      return types_1.ReputationLevel.FOREST;
+    } else
+    /* istanbul ignore next */
+    {
+      cov_1teixwwbwg().b[3][1]++;
+    }
+    cov_1teixwwbwg().s[32]++;
+    if (score >= 151) {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().b[4][0]++;
+      cov_1teixwwbwg().s[33]++;
+      return types_1.ReputationLevel.TREE;
+    } else
+    /* istanbul ignore next */
+    {
+      cov_1teixwwbwg().b[4][1]++;
+    }
+    cov_1teixwwbwg().s[34]++;
+    if (score >= 51) {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().b[5][0]++;
+      cov_1teixwwbwg().s[35]++;
+      return types_1.ReputationLevel.SPROUT;
+    } else
+    /* istanbul ignore next */
+    {
+      cov_1teixwwbwg().b[5][1]++;
+    }
+    cov_1teixwwbwg().s[36]++;
+    return types_1.ReputationLevel.SEEDLING;
+  }
+  /**
+   * Get reputation calculation details for transparency
+   * Returns detailed breakdown of the calculation process
+   */
+  getCalculationDetails(contributions) {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[12]++;
+    const verifiedContributions =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[37]++, contributions.filter(c => {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().f[13]++;
+      cov_1teixwwbwg().s[38]++;
+      return c.verified;
+    }));
+    const baseScore =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[39]++, verifiedContributions.reduce((total, contribution) => {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().f[14]++;
+      const multiplier =
+      /* istanbul ignore next */
+      (cov_1teixwwbwg().s[40]++, this.multipliers[contribution.type]);
+      /* istanbul ignore next */
+      cov_1teixwwbwg().s[41]++;
+      return total + contribution.value * multiplier * contribution.validationScore;
+    }, 0));
+    const bonuses =
+    /* istanbul ignore next */
+    (cov_1teixwwbwg().s[42]++, this.calculateBonuses(verifiedContributions));
+    /* istanbul ignore next */
+    cov_1teixwwbwg().s[43]++;
+    return {
+      baseScore,
+      multipliers: this.multipliers,
+      bonuses: {
+        consistency: bonuses.consistency,
+        quality: bonuses.quality,
+        community: bonuses.community
+      },
+      finalScore: baseScore + bonuses.total
+    };
+  }
+  /**
+   * Update contribution weights (requires governance approval)
+   */
+  updateWeights(newWeights) {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[15]++;
+    cov_1teixwwbwg().s[44]++;
+    // Validate weights are within acceptable range
+    Object.values(newWeights).forEach(weight => {
+      /* istanbul ignore next */
+      cov_1teixwwbwg().f[16]++;
+      cov_1teixwwbwg().s[45]++;
+      if (
+      /* istanbul ignore next */
+      (cov_1teixwwbwg().b[7][0]++, weight < 0) ||
+      /* istanbul ignore next */
+      (cov_1teixwwbwg().b[7][1]++, weight > 2.0)) {
+        /* istanbul ignore next */
+        cov_1teixwwbwg().b[6][0]++;
+        cov_1teixwwbwg().s[46]++;
+        throw new Error('Weight must be between 0 and 2.0');
+      } else
+      /* istanbul ignore next */
+      {
+        cov_1teixwwbwg().b[6][1]++;
+      }
+    });
+    /* istanbul ignore next */
+    cov_1teixwwbwg().s[47]++;
+    this.multipliers = {
+      ...this.multipliers,
+      ...newWeights
+    };
+  }
+  /**
+   * Get current contribution weights
+   */
+  getWeights() {
+    /* istanbul ignore next */
+    cov_1teixwwbwg().f[17]++;
+    cov_1teixwwbwg().s[48]++;
+    return {
+      ...this.multipliers
+    };
+  }
+}
+/* istanbul ignore next */
+cov_1teixwwbwg().s[49]++;
+exports.ReputationCalculator = ReputationCalculator;
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJ0eXBlc18xIiwiY292XzF0ZWl4d3did2ciLCJzIiwicmVxdWlyZSIsIndlaWdodHNfMSIsIlJlcHV0YXRpb25DYWxjdWxhdG9yIiwibXVsdGlwbGllcnMiLCJjb25zdHJ1Y3RvciIsImYiLCJiIiwiQ09OVFJJQlVUSU9OX1dFSUdIVFMiLCJjYWxjdWxhdGVSZXB1dGF0aW9uIiwiY29udHJpYnV0aW9ucyIsInZlcmlmaWVkQ29udHJpYnV0aW9ucyIsImZpbHRlciIsImMiLCJ2ZXJpZmllZCIsImJhc2VTY29yZSIsInJlZHVjZSIsInRvdGFsIiwiY29udHJpYnV0aW9uIiwibXVsdGlwbGllciIsInR5cGUiLCJ2YWx1ZSIsInZhbGlkYXRpb25TY29yZSIsImJvbnVzZXMiLCJjYWxjdWxhdGVCb251c2VzIiwiZmluYWxTY29yZSIsIk1hdGgiLCJyb3VuZCIsInVzZXJJZCIsInNjb3JlIiwibGV2ZWwiLCJkZXRlcm1pbmVMZXZlbCIsImxhc3RVcGRhdGVkIiwiRGF0ZSIsImlkIiwiY3JlYXRlZEF0IiwidXBkYXRlZEF0IiwiY29uc2lzdGVuY3kiLCJjYWxjdWxhdGVDb25zaXN0ZW5jeUJvbnVzIiwicXVhbGl0eSIsImNhbGN1bGF0ZVF1YWxpdHlCb251cyIsImNvbW11bml0eSIsImNhbGN1bGF0ZUNvbW11bml0eUJvbnVzIiwibGVuZ3RoIiwibm93IiwidGhpcnR5RGF5c0FnbyIsImdldFRpbWUiLCJyZWNlbnRDb250cmlidXRpb25zIiwibWluIiwiQk9OVVNfTElNSVRTIiwiQ09OU0lTVEVOQ1lfTUFYIiwiaGlnaFZhbHVlQ29udHJpYnV0aW9ucyIsIlFVQUxJVFlfTUFYIiwiY29tbXVuaXR5Q29udHJpYnV0aW9ucyIsIkNPTU1VTklUWV9DT05UUklCVVRJT05fVFlQRVMiLCJpbmNsdWRlcyIsIkNPTU1VTklUWV9NQVgiLCJSZXB1dGF0aW9uTGV2ZWwiLCJGT1JFU1QiLCJUUkVFIiwiU1BST1VUIiwiU0VFRExJTkciLCJnZXRDYWxjdWxhdGlvbkRldGFpbHMiLCJ1cGRhdGVXZWlnaHRzIiwibmV3V2VpZ2h0cyIsIk9iamVjdCIsInZhbHVlcyIsImZvckVhY2giLCJ3ZWlnaHQiLCJFcnJvciIsImdldFdlaWdodHMiLCJleHBvcnRzIl0sInNvdXJjZXMiOlsiL2FwcC9zcmMvY29yZS9yZXB1dGF0aW9uL2NhbGN1bGF0b3JzL1JlcHV0YXRpb25DYWxjdWxhdG9yLnRzIl0sInNvdXJjZXNDb250ZW50IjpbIi8vIHNyYy9jb3JlL3JlcHV0YXRpb24vY2FsY3VsYXRvcnMvUmVwdXRhdGlvbkNhbGN1bGF0b3IudHNcbmltcG9ydCB7IFxuICBDb250cmlidXRpb24sIFxuICBSZXB1dGF0aW9uU2NvcmUsIFxuICBSZXB1dGF0aW9uTGV2ZWwsIFxuICBDb250cmlidXRpb25UeXBlLFxuICBSZXB1dGF0aW9uQ2FsY3VsYXRpb24gXG59IGZyb20gJy4uLy4uL3R5cGVzJztcbmltcG9ydCB7IENPTlRSSUJVVElPTl9XRUlHSFRTLCBCT05VU19MSU1JVFMsIENPTU1VTklUWV9DT05UUklCVVRJT05fVFlQRVMgfSBmcm9tICcuLi9jb25zdGFudHMvd2VpZ2h0cyc7XG5cbi8qKlxuICogQ29yZSByZXB1dGF0aW9uIGNhbGN1bGF0aW9uIGVuZ2luZSBpbXBsZW1lbnRpbmcgbWF0aGVtYXRpY2FsIG1vZGVsIGZyb20gdjEyLnRleFxuICogXG4gKiBGb3JtdWxhOiBSX3UodCkgPSDOo1tpPTEgdG8gbl0gd19pIMK3IENfaSh0KSDCtyBWX2kodCkgwrcgQl9pKHQpXG4gKiBcbiAqIFdoZXJlOlxuICogLSBSX3UodCk6IFJlcHV0YXRpb24gc2NvcmUgb2YgdXNlciB1IGF0IHRpbWUgdFxuICogLSB3X2k6IFdlaWdodCBmb3IgY29udHJpYnV0aW9uIHR5cGUgaVxuICogLSBDX2kodCk6IENvbnRyaWJ1dGlvbiB2YWx1ZSBvZiB0eXBlIGlcbiAqIC0gVl9pKHQpOiBWYWxpZGF0aW9uIHNjb3JlIGZvciBjb250cmlidXRpb24gaSAoMC0xKVxuICogLSBCX2kodCk6IEJvbnVzIG11bHRpcGxpZXIgZm9yIGNvbnRyaWJ1dGlvbiBpXG4gKi9cbmV4cG9ydCBjbGFzcyBSZXB1dGF0aW9uQ2FsY3VsYXRvciB7XG4gIHByaXZhdGUgcmVhZG9ubHkgbXVsdGlwbGllcnM6IFJlY29yZDxDb250cmlidXRpb25UeXBlLCBudW1iZXI+O1xuXG4gIGNvbnN0cnVjdG9yKG11bHRpcGxpZXJzPzogUmVjb3JkPENvbnRyaWJ1dGlvblR5cGUsIG51bWJlcj4pIHtcbiAgICB0aGlzLm11bHRpcGxpZXJzID0gbXVsdGlwbGllcnMgfHwgQ09OVFJJQlVUSU9OX1dFSUdIVFM7XG4gIH1cblxuICAvKipcbiAgICogQ2FsY3VsYXRlIHJlcHV0YXRpb24gc2NvcmUgYmFzZWQgb24gY29udHJpYnV0aW9uc1xuICAgKiBJbXBsZW1lbnRzIHRoZSBjb3JlIG1hdGhlbWF0aWNhbCBtb2RlbCBmcm9tIHYxMi50ZXhcbiAgICovXG4gIHB1YmxpYyBjYWxjdWxhdGVSZXB1dGF0aW9uKGNvbnRyaWJ1dGlvbnM6IENvbnRyaWJ1dGlvbltdKTogUmVwdXRhdGlvblNjb3JlIHtcbiAgICBjb25zdCB2ZXJpZmllZENvbnRyaWJ1dGlvbnMgPSBjb250cmlidXRpb25zLmZpbHRlcihjID0+IGMudmVyaWZpZWQpO1xuICAgIFxuICAgIGNvbnN0IGJhc2VTY29yZSA9IHZlcmlmaWVkQ29udHJpYnV0aW9ucy5yZWR1Y2UoKHRvdGFsLCBjb250cmlidXRpb24pID0+IHtcbiAgICAgIGNvbnN0IG11bHRpcGxpZXIgPSB0aGlzLm11bHRpcGxpZXJzW2NvbnRyaWJ1dGlvbi50eXBlXTtcbiAgICAgIHJldHVybiB0b3RhbCArIChjb250cmlidXRpb24udmFsdWUgKiBtdWx0aXBsaWVyICogY29udHJpYnV0aW9uLnZhbGlkYXRpb25TY29yZSk7XG4gICAgfSwgMCk7XG5cbiAgICBjb25zdCBib251c2VzID0gdGhpcy5jYWxjdWxhdGVCb251c2VzKHZlcmlmaWVkQ29udHJpYnV0aW9ucyk7XG4gICAgY29uc3QgZmluYWxTY29yZSA9IE1hdGgucm91bmQoYmFzZVNjb3JlICsgYm9udXNlcy50b3RhbCk7XG5cbiAgICByZXR1cm4ge1xuICAgICAgdXNlcklkOiB2ZXJpZmllZENvbnRyaWJ1dGlvbnNbMF0/LnVzZXJJZCB8fCAnJyxcbiAgICAgIHNjb3JlOiBmaW5hbFNjb3JlLFxuICAgICAgbGV2ZWw6IHRoaXMuZGV0ZXJtaW5lTGV2ZWwoZmluYWxTY29yZSksXG4gICAgICBjb250cmlidXRpb25zOiB2ZXJpZmllZENvbnRyaWJ1dGlvbnMsXG4gICAgICBsYXN0VXBkYXRlZDogbmV3IERhdGUoKSxcbiAgICAgIGlkOiAnJyxcbiAgICAgIGNyZWF0ZWRBdDogbmV3IERhdGUoKSxcbiAgICAgIHVwZGF0ZWRBdDogbmV3IERhdGUoKVxuICAgIH07XG4gIH1cblxuICAvKipcbiAgICogQ2FsY3VsYXRlIGJvbnVzIHBvaW50cyBmb3IgY29uc2lzdGVuY3ksIHF1YWxpdHksIGFuZCBjb21tdW5pdHkgaW1wYWN0XG4gICAqIEJhc2VkIG9uIG1hdGhlbWF0aWNhbCBtb2RlbCBmcm9tIHYxMi50ZXhcbiAgICovXG4gIHByaXZhdGUgY2FsY3VsYXRlQm9udXNlcyhjb250cmlidXRpb25zOiBDb250cmlidXRpb25bXSk6IHtcbiAgICBjb25zaXN0ZW5jeTogbnVtYmVyO1xuICAgIHF1YWxpdHk6IG51bWJlcjtcbiAgICBjb21tdW5pdHk6IG51bWJlcjtcbiAgICB0b3RhbDogbnVtYmVyO1xuICB9IHtcbiAgICBjb25zdCBjb25zaXN0ZW5jeSA9IHRoaXMuY2FsY3VsYXRlQ29uc2lzdGVuY3lCb251cyhjb250cmlidXRpb25zKTtcbiAgICBjb25zdCBxdWFsaXR5ID0gdGhpcy5jYWxjdWxhdGVRdWFsaXR5Qm9udXMoY29udHJpYnV0aW9ucyk7XG4gICAgY29uc3QgY29tbXVuaXR5ID0gdGhpcy5jYWxjdWxhdGVDb21tdW5pdHlCb251cyhjb250cmlidXRpb25zKTtcblxuICAgIHJldHVybiB7XG4gICAgICBjb25zaXN0ZW5jeSxcbiAgICAgIHF1YWxpdHksXG4gICAgICBjb21tdW5pdHksXG4gICAgICB0b3RhbDogY29uc2lzdGVuY3kgKyBxdWFsaXR5ICsgY29tbXVuaXR5XG4gICAgfTtcbiAgfVxuXG4gIC8qKlxuICAgKiBCb251cyBmb3IgY29uc2lzdGVudCBjb250cmlidXRpb25zIG92ZXIgdGltZVxuICAgKiBCX2NvbnNpc3RlbmN5KHQpID0gbWluKENfcmVjZW50IC8gQ190aHJlc2hvbGQsIEJfbWF4KVxuICAgKi9cbiAgcHJpdmF0ZSBjYWxjdWxhdGVDb25zaXN0ZW5jeUJvbnVzKGNvbnRyaWJ1dGlvbnM6IENvbnRyaWJ1dGlvbltdKTogbnVtYmVyIHtcbiAgICBpZiAoY29udHJpYnV0aW9ucy5sZW5ndGggPCAxMCkgcmV0dXJuIDA7XG4gICAgXG4gICAgY29uc3Qgbm93ID0gbmV3IERhdGUoKTtcbiAgICBjb25zdCB0aGlydHlEYXlzQWdvID0gbmV3IERhdGUobm93LmdldFRpbWUoKSAtIDMwICogMjQgKiA2MCAqIDYwICogMTAwMCk7XG4gICAgXG4gICAgY29uc3QgcmVjZW50Q29udHJpYnV0aW9ucyA9IGNvbnRyaWJ1dGlvbnMuZmlsdGVyKFxuICAgICAgYyA9PiBjLmNyZWF0ZWRBdCA+IHRoaXJ0eURheXNBZ29cbiAgICApO1xuICAgIFxuICAgIHJldHVybiBNYXRoLm1pbihyZWNlbnRDb250cmlidXRpb25zLmxlbmd0aCAqIDIsIEJPTlVTX0xJTUlUUy5DT05TSVNURU5DWV9NQVgpO1xuICB9XG5cbiAgLyoqXG4gICAqIEJvbnVzIGZvciBoaWdoLXF1YWxpdHkgY29udHJpYnV0aW9ucyAodmVyaWZpZWQgYnkgY29tbXVuaXR5KVxuICAgKiBCX3F1YWxpdHkodCkgPSBtaW4oUV9oaWdoIC8gUV90aHJlc2hvbGQsIEJfbWF4KVxuICAgKi9cbiAgcHJpdmF0ZSBjYWxjdWxhdGVRdWFsaXR5Qm9udXMoY29udHJpYnV0aW9uczogQ29udHJpYnV0aW9uW10pOiBudW1iZXIge1xuICAgIGNvbnN0IGhpZ2hWYWx1ZUNvbnRyaWJ1dGlvbnMgPSBjb250cmlidXRpb25zLmZpbHRlcihjID0+IGMudmFsdWUgPj0gMTApO1xuICAgIHJldHVybiBNYXRoLm1pbihoaWdoVmFsdWVDb250cmlidXRpb25zLmxlbmd0aCAqIDMsIEJPTlVTX0xJTUlUUy5RVUFMSVRZX01BWCk7XG4gIH1cblxuICAvKipcbiAgICogQm9udXMgZm9yIGNvbW11bml0eS1mb2N1c2VkIGNvbnRyaWJ1dGlvbnNcbiAgICogQl9jb21tdW5pdHkodCkgPSBtaW4oQ19jb21tdW5pdHkgLyBDX3RocmVzaG9sZCwgQl9tYXgpXG4gICAqL1xuICBwcml2YXRlIGNhbGN1bGF0ZUNvbW11bml0eUJvbnVzKGNvbnRyaWJ1dGlvbnM6IENvbnRyaWJ1dGlvbltdKTogbnVtYmVyIHtcbiAgICBjb25zdCBjb21tdW5pdHlDb250cmlidXRpb25zID0gY29udHJpYnV0aW9ucy5maWx0ZXIoYyA9PiBcbiAgICAgIENPTU1VTklUWV9DT05UUklCVVRJT05fVFlQRVMuaW5jbHVkZXMoYy50eXBlIGFzIGFueSlcbiAgICApO1xuICAgIFxuICAgIHJldHVybiBNYXRoLm1pbihjb21tdW5pdHlDb250cmlidXRpb25zLmxlbmd0aCAqIDIsIEJPTlVTX0xJTUlUUy5DT01NVU5JVFlfTUFYKTtcbiAgfVxuXG4gIC8qKlxuICAgKiBEZXRlcm1pbmUgcmVwdXRhdGlvbiBsZXZlbCBiYXNlZCBvbiBzY29yZVxuICAgKiBCYXNlZCBvbiB0aHJlc2hvbGRzIGRlZmluZWQgaW4gY29uc3RhbnRzXG4gICAqL1xuICBwcml2YXRlIGRldGVybWluZUxldmVsKHNjb3JlOiBudW1iZXIpOiBSZXB1dGF0aW9uTGV2ZWwge1xuICAgIGlmIChzY29yZSA+PSA1MDEpIHJldHVybiBSZXB1dGF0aW9uTGV2ZWwuRk9SRVNUO1xuICAgIGlmIChzY29yZSA+PSAxNTEpIHJldHVybiBSZXB1dGF0aW9uTGV2ZWwuVFJFRTtcbiAgICBpZiAoc2NvcmUgPj0gNTEpIHJldHVybiBSZXB1dGF0aW9uTGV2ZWwuU1BST1VUO1xuICAgIHJldHVybiBSZXB1dGF0aW9uTGV2ZWwuU0VFRExJTkc7XG4gIH1cblxuICAvKipcbiAgICogR2V0IHJlcHV0YXRpb24gY2FsY3VsYXRpb24gZGV0YWlscyBmb3IgdHJhbnNwYXJlbmN5XG4gICAqIFJldHVybnMgZGV0YWlsZWQgYnJlYWtkb3duIG9mIHRoZSBjYWxjdWxhdGlvbiBwcm9jZXNzXG4gICAqL1xuICBwdWJsaWMgZ2V0Q2FsY3VsYXRpb25EZXRhaWxzKGNvbnRyaWJ1dGlvbnM6IENvbnRyaWJ1dGlvbltdKTogUmVwdXRhdGlvbkNhbGN1bGF0aW9uIHtcbiAgICBjb25zdCB2ZXJpZmllZENvbnRyaWJ1dGlvbnMgPSBjb250cmlidXRpb25zLmZpbHRlcihjID0+IGMudmVyaWZpZWQpO1xuICAgIFxuICAgIGNvbnN0IGJhc2VTY29yZSA9IHZlcmlmaWVkQ29udHJpYnV0aW9ucy5yZWR1Y2UoKHRvdGFsLCBjb250cmlidXRpb24pID0+IHtcbiAgICAgIGNvbnN0IG11bHRpcGxpZXIgPSB0aGlzLm11bHRpcGxpZXJzW2NvbnRyaWJ1dGlvbi50eXBlXTtcbiAgICAgIHJldHVybiB0b3RhbCArIChjb250cmlidXRpb24udmFsdWUgKiBtdWx0aXBsaWVyICogY29udHJpYnV0aW9uLnZhbGlkYXRpb25TY29yZSk7XG4gICAgfSwgMCk7XG5cbiAgICBjb25zdCBib251c2VzID0gdGhpcy5jYWxjdWxhdGVCb251c2VzKHZlcmlmaWVkQ29udHJpYnV0aW9ucyk7XG5cbiAgICByZXR1cm4ge1xuICAgICAgYmFzZVNjb3JlLFxuICAgICAgbXVsdGlwbGllcnM6IHRoaXMubXVsdGlwbGllcnMsXG4gICAgICBib251c2VzOiB7XG4gICAgICAgIGNvbnNpc3RlbmN5OiBib251c2VzLmNvbnNpc3RlbmN5LFxuICAgICAgICBxdWFsaXR5OiBib251c2VzLnF1YWxpdHksXG4gICAgICAgIGNvbW11bml0eTogYm9udXNlcy5jb21tdW5pdHlcbiAgICAgIH0sXG4gICAgICBmaW5hbFNjb3JlOiBiYXNlU2NvcmUgKyBib251c2VzLnRvdGFsXG4gICAgfTtcbiAgfVxuXG4gIC8qKlxuICAgKiBVcGRhdGUgY29udHJpYnV0aW9uIHdlaWdodHMgKHJlcXVpcmVzIGdvdmVybmFuY2UgYXBwcm92YWwpXG4gICAqL1xuICBwdWJsaWMgdXBkYXRlV2VpZ2h0cyhuZXdXZWlnaHRzOiBSZWNvcmQ8Q29udHJpYnV0aW9uVHlwZSwgbnVtYmVyPik6IHZvaWQge1xuICAgIC8vIFZhbGlkYXRlIHdlaWdodHMgYXJlIHdpdGhpbiBhY2NlcHRhYmxlIHJhbmdlXG4gICAgT2JqZWN0LnZhbHVlcyhuZXdXZWlnaHRzKS5mb3JFYWNoKHdlaWdodCA9PiB7XG4gICAgICBpZiAod2VpZ2h0IDwgMCB8fCB3ZWlnaHQgPiAyLjApIHtcbiAgICAgICAgdGhyb3cgbmV3IEVycm9yKCdXZWlnaHQgbXVzdCBiZSBiZXR3ZWVuIDAgYW5kIDIuMCcpO1xuICAgICAgfVxuICAgIH0pO1xuXG4gICAgdGhpcy5tdWx0aXBsaWVycyA9IHsgLi4udGhpcy5tdWx0aXBsaWVycywgLi4ubmV3V2VpZ2h0cyB9O1xuICB9XG5cbiAgLyoqXG4gICAqIEdldCBjdXJyZW50IGNvbnRyaWJ1dGlvbiB3ZWlnaHRzXG4gICAqL1xuICBwdWJsaWMgZ2V0V2VpZ2h0cygpOiBSZWNvcmQ8Q29udHJpYnV0aW9uVHlwZSwgbnVtYmVyPiB7XG4gICAgcmV0dXJuIHsgLi4udGhpcy5tdWx0aXBsaWVycyB9O1xuICB9XG59XG4iXSwibWFwcGluZ3MiOiI7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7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

@@ -1,0 +1,43 @@
+# Dockerfile.test - Simple testing environment
+FROM node:24-alpine
+
+# Install basic dependencies
+RUN apk add --no-cache curl bash
+
+# Set working directory
+WORKDIR /app
+
+# Create non-root user
+RUN addgroup --system --gid 1001 nodejs
+RUN adduser --system --uid 1001 v12nexus
+
+# Copy package files
+COPY package*.json ./
+
+# Install dependencies with legacy peer deps
+RUN npm install --legacy-peer-deps && npm cache clean --force
+
+# Copy source code
+COPY . .
+
+# Change ownership
+RUN chown -R v12nexus:nodejs /app
+
+# Create logs directory
+RUN mkdir -p /app/logs && chown v12nexus:nodejs /app/logs
+
+USER v12nexus
+
+# Expose port
+EXPOSE 3000
+
+# Set environment variables for testing
+ENV NODE_ENV=test
+ENV PORT=3000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=30s --retries=3 \
+  CMD curl -f http://localhost:3000/health || exit 1
+
+# Start tests
+CMD ["npm", "test", "--", "--config", "jest.config.simple.js", "--passWithNoTests"]

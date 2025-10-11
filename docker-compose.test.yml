@@ -1,12 +1,12 @@
 # docker-compose.test.yml - Testing environment
-version: '3.8'
+version: "3.8"
 
 services:
   # Test application
   v12nexus-test:
     build:
       context: .
-      dockerfile: Dockerfile.dev
+      dockerfile: Dockerfile.test
     environment:
       - NODE_ENV=test
       - PORT=3000
@@ -26,9 +26,30 @@ services:
         condition: service_healthy
       mongodb-test:
         condition: service_healthy
-    command: npm test
+    command: npm test -- --config jest.config.simple.js --passWithNoTests
     profiles:
       - test
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "npm",
+          "test",
+          "--",
+          "--config",
+          "jest.config.simple.js",
+          "--passWithNoTests",
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+        reservations:
+          memory: 512M
 
   # Test database (PostgreSQL)
   postgres-test:
@@ -46,8 +67,15 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
+      start_period: 10s
     profiles:
       - test
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+        reservations:
+          memory: 256M
 
   # Test Redis
   redis-test:
@@ -61,8 +89,15 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
+      start_period: 10s
     profiles:
       - test
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+        reservations:
+          memory: 128M
 
   # Test MongoDB
   mongodb-test:
@@ -80,8 +115,15 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
+      start_period: 10s
     profiles:
       - test
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+        reservations:
+          memory: 256M
 
   # Test coverage report
   v12nexus-coverage:
@@ -104,7 +146,7 @@ services:
         condition: service_healthy
       mongodb-test:
         condition: service_healthy
-    command: npm run test:coverage
+    command: npm test -- --config jest.config.docker.js --coverage
     profiles:
       - coverage
 

@@ -1,0 +1,4005 @@
+69d307519596ab7d27044a7dce8d32e7
+"use strict";
+
+/* istanbul ignore next */
+function cov_e32evwky3() {
+  var path = "/app/src/core/auth/services/AuthService.ts";
+  var hash = "2a98689714e4665672c6cd863f1efcf086154228";
+  var global = new Function("return this")();
+  var gcv = "__coverage__";
+  var coverageData = {
+    path: "/app/src/core/auth/services/AuthService.ts",
+    statementMap: {
+      "0": {
+        start: {
+          line: 2,
+          column: 0
+        },
+        end: {
+          line: 2,
+          column: 62
+        }
+      },
+      "1": {
+        start: {
+          line: 3,
+          column: 0
+        },
+        end: {
+          line: 3,
+          column: 29
+        }
+      },
+      "2": {
+        start: {
+          line: 5,
+          column: 16
+        },
+        end: {
+          line: 5,
+          column: 38
+        }
+      },
+      "3": {
+        start: {
+          line: 16,
+          column: 12
+        },
+        end: {
+          line: 16,
+          column: 21
+        }
+      },
+      "4": {
+        start: {
+          line: 17,
+          column: 15
+        },
+        end: {
+          line: 17,
+          column: 24
+        }
+      },
+      "5": {
+        start: {
+          line: 18,
+          column: 23
+        },
+        end: {
+          line: 18,
+          column: 32
+        }
+      },
+      "6": {
+        start: {
+          line: 19,
+          column: 22
+        },
+        end: {
+          line: 19,
+          column: 31
+        }
+      },
+      "7": {
+        start: {
+          line: 21,
+          column: 8
+        },
+        end: {
+          line: 21,
+          column: 38
+        }
+      },
+      "8": {
+        start: {
+          line: 28,
+          column: 8
+        },
+        end: {
+          line: 36,
+          column: 9
+        }
+      },
+      "9": {
+        start: {
+          line: 29,
+          column: 12
+        },
+        end: {
+          line: 29,
+          column: 93
+        }
+      },
+      "10": {
+        start: {
+          line: 31,
+          column: 13
+        },
+        end: {
+          line: 36,
+          column: 9
+        }
+      },
+      "11": {
+        start: {
+          line: 32,
+          column: 12
+        },
+        end: {
+          line: 32,
+          column: 80
+        }
+      },
+      "12": {
+        start: {
+          line: 34,
+          column: 13
+        },
+        end: {
+          line: 36,
+          column: 9
+        }
+      },
+      "13": {
+        start: {
+          line: 35,
+          column: 12
+        },
+        end: {
+          line: 35,
+          column: 101
+        }
+      },
+      "14": {
+        start: {
+          line: 37,
+          column: 8
+        },
+        end: {
+          line: 39,
+          column: 9
+        }
+      },
+      "15": {
+        start: {
+          line: 38,
+          column: 12
+        },
+        end: {
+          line: 38,
+          column: 51
+        }
+      },
+      "16": {
+        start: {
+          line: 40,
+          column: 8
+        },
+        end: {
+          line: 42,
+          column: 9
+        }
+      },
+      "17": {
+        start: {
+          line: 41,
+          column: 12
+        },
+        end: {
+          line: 41,
+          column: 59
+        }
+      },
+      "18": {
+        start: {
+          line: 43,
+          column: 8
+        },
+        end: {
+          line: 43,
+          column: 40
+        }
+      },
+      "19": {
+        start: {
+          line: 49,
+          column: 21
+        },
+        end: {
+          line: 49,
+          column: 43
+        }
+      },
+      "20": {
+        start: {
+          line: 50,
+          column: 8
+        },
+        end: {
+          line: 52,
+          column: 9
+        }
+      },
+      "21": {
+        start: {
+          line: 51,
+          column: 12
+        },
+        end: {
+          line: 51,
+          column: 25
+        }
+      },
+      "22": {
+        start: {
+          line: 53,
+          column: 28
+        },
+        end: {
+          line: 53,
+          column: 59
+        }
+      },
+      "23": {
+        start: {
+          line: 54,
+          column: 8
+        },
+        end: {
+          line: 54,
+          column: 112
+        }
+      },
+      "24": {
+        start: {
+          line: 54,
+          column: 46
+        },
+        end: {
+          line: 54,
+          column: 110
+        }
+      },
+      "25": {
+        start: {
+          line: 60,
+          column: 24
+        },
+        end: {
+          line: 61,
+          column: 69
+        }
+      },
+      "26": {
+        start: {
+          line: 61,
+          column: 23
+        },
+        end: {
+          line: 61,
+          column: 68
+        }
+      },
+      "27": {
+        start: {
+          line: 62,
+          column: 8
+        },
+        end: {
+          line: 64,
+          column: 9
+        }
+      },
+      "28": {
+        start: {
+          line: 63,
+          column: 12
+        },
+        end: {
+          line: 63,
+          column: 53
+        }
+      },
+      "29": {
+        start: {
+          line: 65,
+          column: 21
+        },
+        end: {
+          line: 65,
+          column: 51
+        }
+      },
+      "30": {
+        start: {
+          line: 66,
+          column: 8
+        },
+        end: {
+          line: 68,
+          column: 9
+        }
+      },
+      "31": {
+        start: {
+          line: 67,
+          column: 12
+        },
+        end: {
+          line: 67,
+          column: 58
+        }
+      },
+      "32": {
+        start: {
+          line: 70,
+          column: 27
+        },
+        end: {
+          line: 70,
+          column: 51
+        }
+      },
+      "33": {
+        start: {
+          line: 72,
+          column: 8
+        },
+        end: {
+          line: 72,
+          column: 33
+        }
+      },
+      "34": {
+        start: {
+          line: 73,
+          column: 8
+        },
+        end: {
+          line: 73,
+          column: 47
+        }
+      },
+      "35": {
+        start: {
+          line: 74,
+          column: 8
+        },
+        end: {
+          line: 74,
+          column: 26
+        }
+      },
+      "36": {
+        start: {
+          line: 81,
+          column: 29
+        },
+        end: {
+          line: 83,
+          column: 83
+        }
+      },
+      "37": {
+        start: {
+          line: 82,
+          column: 23
+        },
+        end: {
+          line: 83,
+          column: 82
+        }
+      },
+      "38": {
+        start: {
+          line: 84,
+          column: 8
+        },
+        end: {
+          line: 86,
+          column: 9
+        }
+      },
+      "39": {
+        start: {
+          line: 85,
+          column: 12
+        },
+        end: {
+          line: 85,
+          column: 51
+        }
+      },
+      "40": {
+        start: {
+          line: 87,
+          column: 21
+        },
+        end: {
+          line: 97,
+          column: 9
+        }
+      },
+      "41": {
+        start: {
+          line: 98,
+          column: 8
+        },
+        end: {
+          line: 98,
+          column: 38
+        }
+      },
+      "42": {
+        start: {
+          line: 99,
+          column: 8
+        },
+        end: {
+          line: 99,
+          column: 20
+        }
+      },
+      "43": {
+        start: {
+          line: 105,
+          column: 21
+        },
+        end: {
+          line: 105,
+          column: 43
+        }
+      },
+      "44": {
+        start: {
+          line: 106,
+          column: 8
+        },
+        end: {
+          line: 108,
+          column: 9
+        }
+      },
+      "45": {
+        start: {
+          line: 107,
+          column: 12
+        },
+        end: {
+          line: 107,
+          column: 46
+        }
+      },
+      "46": {
+        start: {
+          line: 109,
+          column: 28
+        },
+        end: {
+          line: 113,
+          column: 9
+        }
+      },
+      "47": {
+        start: {
+          line: 114,
+          column: 8
+        },
+        end: {
+          line: 114,
+          column: 44
+        }
+      },
+      "48": {
+        start: {
+          line: 115,
+          column: 8
+        },
+        end: {
+          line: 115,
+          column: 27
+        }
+      },
+      "49": {
+        start: {
+          line: 121,
+          column: 24
+        },
+        end: {
+          line: 130,
+          column: 9
+        }
+      },
+      "50": {
+        start: {
+          line: 131,
+          column: 25
+        },
+        end: {
+          line: 131,
+          column: 64
+        }
+      },
+      "51": {
+        start: {
+          line: 132,
+          column: 8
+        },
+        end: {
+          line: 132,
+          column: 31
+        }
+      },
+      "52": {
+        start: {
+          line: 133,
+          column: 8
+        },
+        end: {
+          line: 133,
+          column: 52
+        }
+      },
+      "53": {
+        start: {
+          line: 134,
+          column: 8
+        },
+        end: {
+          line: 134,
+          column: 23
+        }
+      },
+      "54": {
+        start: {
+          line: 140,
+          column: 8
+        },
+        end: {
+          line: 140,
+          column: 46
+        }
+      },
+      "55": {
+        start: {
+          line: 146,
+          column: 8
+        },
+        end: {
+          line: 146,
+          column: 84
+        }
+      },
+      "56": {
+        start: {
+          line: 146,
+          column: 57
+        },
+        end: {
+          line: 146,
+          column: 74
+        }
+      },
+      "57": {
+        start: {
+          line: 152,
+          column: 8
+        },
+        end: {
+          line: 152,
+          column: 100
+        }
+      },
+      "58": {
+        start: {
+          line: 152,
+          column: 57
+        },
+        end: {
+          line: 152,
+          column: 90
+        }
+      },
+      "59": {
+        start: {
+          line: 158,
+          column: 8
+        },
+        end: {
+          line: 159,
+          column: 92
+        }
+      },
+      "60": {
+        start: {
+          line: 159,
+          column: 23
+        },
+        end: {
+          line: 159,
+          column: 82
+        }
+      },
+      "61": {
+        start: {
+          line: 165,
+          column: 24
+        },
+        end: {
+          line: 166,
+          column: 41
+        }
+      },
+      "62": {
+        start: {
+          line: 166,
+          column: 23
+        },
+        end: {
+          line: 166,
+          column: 40
+        }
+      },
+      "63": {
+        start: {
+          line: 167,
+          column: 8
+        },
+        end: {
+          line: 170,
+          column: 9
+        }
+      },
+      "64": {
+        start: {
+          line: 168,
+          column: 12
+        },
+        end: {
+          line: 168,
+          column: 37
+        }
+      },
+      "65": {
+        start: {
+          line: 169,
+          column: 12
+        },
+        end: {
+          line: 169,
+          column: 51
+        }
+      },
+      "66": {
+        start: {
+          line: 176,
+          column: 22
+        },
+        end: {
+          line: 176,
+          column: 53
+        }
+      },
+      "67": {
+        start: {
+          line: 177,
+          column: 28
+        },
+        end: {
+          line: 177,
+          column: 64
+        }
+      },
+      "68": {
+        start: {
+          line: 177,
+          column: 46
+        },
+        end: {
+          line: 177,
+          column: 56
+        }
+      },
+      "69": {
+        start: {
+          line: 178,
+          column: 30
+        },
+        end: {
+          line: 178,
+          column: 68
+        }
+      },
+      "70": {
+        start: {
+          line: 178,
+          column: 48
+        },
+        end: {
+          line: 178,
+          column: 60
+        }
+      },
+      "71": {
+        start: {
+          line: 179,
+          column: 20
+        },
+        end: {
+          line: 179,
+          column: 30
+        }
+      },
+      "72": {
+        start: {
+          line: 180,
+          column: 22
+        },
+        end: {
+          line: 180,
+          column: 80
+        }
+      },
+      "73": {
+        start: {
+          line: 181,
+          column: 30
+        },
+        end: {
+          line: 181,
+          column: 76
+        }
+      },
+      "74": {
+        start: {
+          line: 181,
+          column: 48
+        },
+        end: {
+          line: 181,
+          column: 68
+        }
+      },
+      "75": {
+        start: {
+          line: 182,
+          column: 25
+        },
+        end: {
+          line: 182,
+          column: 59
+        }
+      },
+      "76": {
+        start: {
+          line: 183,
+          column: 31
+        },
+        end: {
+          line: 183,
+          column: 70
+        }
+      },
+      "77": {
+        start: {
+          line: 183,
+          column: 52
+        },
+        end: {
+          line: 183,
+          column: 62
+        }
+      },
+      "78": {
+        start: {
+          line: 184,
+          column: 26
+        },
+        end: {
+          line: 184,
+          column: 78
+        }
+      },
+      "79": {
+        start: {
+          line: 185,
+          column: 37
+        },
+        end: {
+          line: 191,
+          column: 14
+        }
+      },
+      "80": {
+        start: {
+          line: 186,
+          column: 29
+        },
+        end: {
+          line: 186,
+          column: 69
+        }
+      },
+      "81": {
+        start: {
+          line: 187,
+          column: 12
+        },
+        end: {
+          line: 189,
+          column: 15
+        }
+      },
+      "82": {
+        start: {
+          line: 188,
+          column: 16
+        },
+        end: {
+          line: 188,
+          column: 75
+        }
+      },
+      "83": {
+        start: {
+          line: 190,
+          column: 12
+        },
+        end: {
+          line: 190,
+          column: 24
+        }
+      },
+      "84": {
+        start: {
+          line: 192,
+          column: 8
+        },
+        end: {
+          line: 199,
+          column: 10
+        }
+      },
+      "85": {
+        start: {
+          line: 205,
+          column: 21
+        },
+        end: {
+          line: 205,
+          column: 53
+        }
+      },
+      "86": {
+        start: {
+          line: 206,
+          column: 8
+        },
+        end: {
+          line: 208,
+          column: 9
+        }
+      },
+      "87": {
+        start: {
+          line: 207,
+          column: 12
+        },
+        end: {
+          line: 207,
+          column: 29
+        }
+      },
+      "88": {
+        start: {
+          line: 211,
+          column: 8
+        },
+        end: {
+          line: 211,
+          column: 20
+        }
+      },
+      "89": {
+        start: {
+          line: 217,
+          column: 8
+        },
+        end: {
+          line: 217,
+          column: 64
+        }
+      },
+      "90": {
+        start: {
+          line: 223,
+          column: 24
+        },
+        end: {
+          line: 225,
+          column: 78
+        }
+      },
+      "91": {
+        start: {
+          line: 225,
+          column: 23
+        },
+        end: {
+          line: 225,
+          column: 77
+        }
+      },
+      "92": {
+        start: {
+          line: 226,
+          column: 8
+        },
+        end: {
+          line: 228,
+          column: 9
+        }
+      },
+      "93": {
+        start: {
+          line: 227,
+          column: 12
+        },
+        end: {
+          line: 227,
+          column: 29
+        }
+      },
+      "94": {
+        start: {
+          line: 229,
+          column: 8
+        },
+        end: {
+          line: 229,
+          column: 46
+        }
+      },
+      "95": {
+        start: {
+          line: 235,
+          column: 22
+        },
+        end: {
+          line: 235,
+          column: 42
+        }
+      },
+      "96": {
+        start: {
+          line: 236,
+          column: 29
+        },
+        end: {
+          line: 236,
+          column: 49
+        }
+      },
+      "97": {
+        start: {
+          line: 237,
+          column: 26
+        },
+        end: {
+          line: 237,
+          column: 72
+        }
+      },
+      "98": {
+        start: {
+          line: 238,
+          column: 24
+        },
+        end: {
+          line: 247,
+          column: 9
+        }
+      },
+      "99": {
+        start: {
+          line: 248,
+          column: 8
+        },
+        end: {
+          line: 248,
+          column: 47
+        }
+      },
+      "100": {
+        start: {
+          line: 250,
+          column: 8
+        },
+        end: {
+          line: 250,
+          column: 38
+        }
+      },
+      "101": {
+        start: {
+          line: 251,
+          column: 8
+        },
+        end: {
+          line: 251,
+          column: 38
+        }
+      },
+      "102": {
+        start: {
+          line: 252,
+          column: 8
+        },
+        end: {
+          line: 252,
+          column: 23
+        }
+      },
+      "103": {
+        start: {
+          line: 258,
+          column: 21
+        },
+        end: {
+          line: 258,
+          column: 43
+        }
+      },
+      "104": {
+        start: {
+          line: 259,
+          column: 8
+        },
+        end: {
+          line: 261,
+          column: 9
+        }
+      },
+      "105": {
+        start: {
+          line: 260,
+          column: 12
+        },
+        end: {
+          line: 260,
+          column: 22
+        }
+      },
+      "106": {
+        start: {
+          line: 262,
+          column: 32
+        },
+        end: {
+          line: 262,
+          column: 70
+        }
+      },
+      "107": {
+        start: {
+          line: 263,
+          column: 8
+        },
+        end: {
+          line: 271,
+          column: 12
+        }
+      },
+      "108": {
+        start: {
+          line: 263,
+          column: 42
+        },
+        end: {
+          line: 271,
+          column: 9
+        }
+      },
+      "109": {
+        start: {
+          line: 278,
+          column: 8
+        },
+        end: {
+          line: 278,
+          column: 66
+        }
+      },
+      "110": {
+        start: {
+          line: 284,
+          column: 8
+        },
+        end: {
+          line: 284,
+          column: 91
+        }
+      },
+      "111": {
+        start: {
+          line: 290,
+          column: 8
+        },
+        end: {
+          line: 290,
+          column: 55
+        }
+      },
+      "112": {
+        start: {
+          line: 293,
+          column: 0
+        },
+        end: {
+          line: 293,
+          column: 34
+        }
+      }
+    },
+    fnMap: {
+      "0": {
+        name: "(anonymous_0)",
+        decl: {
+          start: {
+            line: 20,
+            column: 4
+          },
+          end: {
+            line: 20,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 20,
+            column: 18
+          },
+          end: {
+            line: 22,
+            column: 5
+          }
+        },
+        line: 20
+      },
+      "1": {
+        name: "(anonymous_1)",
+        decl: {
+          start: {
+            line: 26,
+            column: 4
+          },
+          end: {
+            line: 26,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 26,
+            column: 36
+          },
+          end: {
+            line: 44,
+            column: 5
+          }
+        },
+        line: 26
+      },
+      "2": {
+        name: "(anonymous_2)",
+        decl: {
+          start: {
+            line: 48,
+            column: 4
+          },
+          end: {
+            line: 48,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 48,
+            column: 46
+          },
+          end: {
+            line: 55,
+            column: 5
+          }
+        },
+        line: 48
+      },
+      "3": {
+        name: "(anonymous_3)",
+        decl: {
+          start: {
+            line: 54,
+            column: 32
+          },
+          end: {
+            line: 54,
+            column: 33
+          }
+        },
+        loc: {
+          start: {
+            line: 54,
+            column: 46
+          },
+          end: {
+            line: 54,
+            column: 110
+          }
+        },
+        line: 54
+      },
+      "4": {
+        name: "(anonymous_4)",
+        decl: {
+          start: {
+            line: 59,
+            column: 4
+          },
+          end: {
+            line: 59,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 59,
+            column: 37
+          },
+          end: {
+            line: 75,
+            column: 5
+          }
+        },
+        line: 59
+      },
+      "5": {
+        name: "(anonymous_5)",
+        decl: {
+          start: {
+            line: 61,
+            column: 18
+          },
+          end: {
+            line: 61,
+            column: 19
+          }
+        },
+        loc: {
+          start: {
+            line: 61,
+            column: 23
+          },
+          end: {
+            line: 61,
+            column: 68
+          }
+        },
+        line: 61
+      },
+      "6": {
+        name: "(anonymous_6)",
+        decl: {
+          start: {
+            line: 79,
+            column: 4
+          },
+          end: {
+            line: 79,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 79,
+            column: 31
+          },
+          end: {
+            line: 100,
+            column: 5
+          }
+        },
+        line: 79
+      },
+      "7": {
+        name: "(anonymous_7)",
+        decl: {
+          start: {
+            line: 82,
+            column: 18
+          },
+          end: {
+            line: 82,
+            column: 19
+          }
+        },
+        loc: {
+          start: {
+            line: 82,
+            column: 23
+          },
+          end: {
+            line: 83,
+            column: 82
+          }
+        },
+        line: 82
+      },
+      "8": {
+        name: "(anonymous_8)",
+        decl: {
+          start: {
+            line: 104,
+            column: 4
+          },
+          end: {
+            line: 104,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 104,
+            column: 38
+          },
+          end: {
+            line: 116,
+            column: 5
+          }
+        },
+        line: 104
+      },
+      "9": {
+        name: "(anonymous_9)",
+        decl: {
+          start: {
+            line: 120,
+            column: 4
+          },
+          end: {
+            line: 120,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 120,
+            column: 74
+          },
+          end: {
+            line: 135,
+            column: 5
+          }
+        },
+        line: 120
+      },
+      "10": {
+        name: "(anonymous_10)",
+        decl: {
+          start: {
+            line: 139,
+            column: 4
+          },
+          end: {
+            line: 139,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 139,
+            column: 30
+          },
+          end: {
+            line: 141,
+            column: 5
+          }
+        },
+        line: 139
+      },
+      "11": {
+        name: "(anonymous_11)",
+        decl: {
+          start: {
+            line: 145,
+            column: 4
+          },
+          end: {
+            line: 145,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 145,
+            column: 32
+          },
+          end: {
+            line: 147,
+            column: 5
+          }
+        },
+        line: 145
+      },
+      "12": {
+        name: "(anonymous_12)",
+        decl: {
+          start: {
+            line: 146,
+            column: 52
+          },
+          end: {
+            line: 146,
+            column: 53
+          }
+        },
+        loc: {
+          start: {
+            line: 146,
+            column: 57
+          },
+          end: {
+            line: 146,
+            column: 74
+          }
+        },
+        line: 146
+      },
+      "13": {
+        name: "(anonymous_13)",
+        decl: {
+          start: {
+            line: 151,
+            column: 4
+          },
+          end: {
+            line: 151,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 151,
+            column: 48
+          },
+          end: {
+            line: 153,
+            column: 5
+          }
+        },
+        line: 151
+      },
+      "14": {
+        name: "(anonymous_14)",
+        decl: {
+          start: {
+            line: 152,
+            column: 52
+          },
+          end: {
+            line: 152,
+            column: 53
+          }
+        },
+        loc: {
+          start: {
+            line: 152,
+            column: 57
+          },
+          end: {
+            line: 152,
+            column: 90
+          }
+        },
+        line: 152
+      },
+      "15": {
+        name: "(anonymous_15)",
+        decl: {
+          start: {
+            line: 157,
+            column: 4
+          },
+          end: {
+            line: 157,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 157,
+            column: 34
+          },
+          end: {
+            line: 160,
+            column: 5
+          }
+        },
+        line: 157
+      },
+      "16": {
+        name: "(anonymous_16)",
+        decl: {
+          start: {
+            line: 159,
+            column: 18
+          },
+          end: {
+            line: 159,
+            column: 19
+          }
+        },
+        loc: {
+          start: {
+            line: 159,
+            column: 23
+          },
+          end: {
+            line: 159,
+            column: 82
+          }
+        },
+        line: 159
+      },
+      "17": {
+        name: "(anonymous_17)",
+        decl: {
+          start: {
+            line: 164,
+            column: 4
+          },
+          end: {
+            line: 164,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 164,
+            column: 24
+          },
+          end: {
+            line: 171,
+            column: 5
+          }
+        },
+        line: 164
+      },
+      "18": {
+        name: "(anonymous_18)",
+        decl: {
+          start: {
+            line: 166,
+            column: 18
+          },
+          end: {
+            line: 166,
+            column: 19
+          }
+        },
+        loc: {
+          start: {
+            line: 166,
+            column: 23
+          },
+          end: {
+            line: 166,
+            column: 40
+          }
+        },
+        line: 166
+      },
+      "19": {
+        name: "(anonymous_19)",
+        decl: {
+          start: {
+            line: 175,
+            column: 4
+          },
+          end: {
+            line: 175,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 175,
+            column: 17
+          },
+          end: {
+            line: 200,
+            column: 5
+          }
+        },
+        line: 175
+      },
+      "20": {
+        name: "(anonymous_20)",
+        decl: {
+          start: {
+            line: 177,
+            column: 41
+          },
+          end: {
+            line: 177,
+            column: 42
+          }
+        },
+        loc: {
+          start: {
+            line: 177,
+            column: 46
+          },
+          end: {
+            line: 177,
+            column: 56
+          }
+        },
+        line: 177
+      },
+      "21": {
+        name: "(anonymous_21)",
+        decl: {
+          start: {
+            line: 178,
+            column: 43
+          },
+          end: {
+            line: 178,
+            column: 44
+          }
+        },
+        loc: {
+          start: {
+            line: 178,
+            column: 48
+          },
+          end: {
+            line: 178,
+            column: 60
+          }
+        },
+        line: 178
+      },
+      "22": {
+        name: "(anonymous_22)",
+        decl: {
+          start: {
+            line: 181,
+            column: 43
+          },
+          end: {
+            line: 181,
+            column: 44
+          }
+        },
+        loc: {
+          start: {
+            line: 181,
+            column: 48
+          },
+          end: {
+            line: 181,
+            column: 68
+          }
+        },
+        line: 181
+      },
+      "23": {
+        name: "(anonymous_23)",
+        decl: {
+          start: {
+            line: 183,
+            column: 47
+          },
+          end: {
+            line: 183,
+            column: 48
+          }
+        },
+        loc: {
+          start: {
+            line: 183,
+            column: 52
+          },
+          end: {
+            line: 183,
+            column: 62
+          }
+        },
+        line: 183
+      },
+      "24": {
+        name: "(anonymous_24)",
+        decl: {
+          start: {
+            line: 185,
+            column: 50
+          },
+          end: {
+            line: 185,
+            column: 51
+          }
+        },
+        loc: {
+          start: {
+            line: 185,
+            column: 66
+          },
+          end: {
+            line: 191,
+            column: 9
+          }
+        },
+        line: 185
+      },
+      "25": {
+        name: "(anonymous_25)",
+        decl: {
+          start: {
+            line: 187,
+            column: 29
+          },
+          end: {
+            line: 187,
+            column: 30
+          }
+        },
+        loc: {
+          start: {
+            line: 187,
+            column: 40
+          },
+          end: {
+            line: 189,
+            column: 13
+          }
+        },
+        line: 187
+      },
+      "26": {
+        name: "(anonymous_26)",
+        decl: {
+          start: {
+            line: 204,
+            column: 4
+          },
+          end: {
+            line: 204,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 204,
+            column: 49
+          },
+          end: {
+            line: 212,
+            column: 5
+          }
+        },
+        line: 204
+      },
+      "27": {
+        name: "(anonymous_27)",
+        decl: {
+          start: {
+            line: 216,
+            column: 4
+          },
+          end: {
+            line: 216,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 216,
+            column: 48
+          },
+          end: {
+            line: 218,
+            column: 5
+          }
+        },
+        line: 216
+      },
+      "28": {
+        name: "(anonymous_28)",
+        decl: {
+          start: {
+            line: 222,
+            column: 4
+          },
+          end: {
+            line: 222,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 222,
+            column: 57
+          },
+          end: {
+            line: 230,
+            column: 5
+          }
+        },
+        line: 222
+      },
+      "29": {
+        name: "(anonymous_29)",
+        decl: {
+          start: {
+            line: 225,
+            column: 18
+          },
+          end: {
+            line: 225,
+            column: 19
+          }
+        },
+        loc: {
+          start: {
+            line: 225,
+            column: 23
+          },
+          end: {
+            line: 225,
+            column: 77
+          }
+        },
+        line: 225
+      },
+      "30": {
+        name: "(anonymous_30)",
+        decl: {
+          start: {
+            line: 234,
+            column: 4
+          },
+          end: {
+            line: 234,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 234,
+            column: 24
+          },
+          end: {
+            line: 253,
+            column: 5
+          }
+        },
+        line: 234
+      },
+      "31": {
+        name: "(anonymous_31)",
+        decl: {
+          start: {
+            line: 257,
+            column: 4
+          },
+          end: {
+            line: 257,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 257,
+            column: 31
+          },
+          end: {
+            line: 272,
+            column: 5
+          }
+        },
+        line: 257
+      },
+      "32": {
+        name: "(anonymous_32)",
+        decl: {
+          start: {
+            line: 263,
+            column: 35
+          },
+          end: {
+            line: 263,
+            column: 36
+          }
+        },
+        loc: {
+          start: {
+            line: 263,
+            column: 42
+          },
+          end: {
+            line: 271,
+            column: 9
+          }
+        },
+        line: 263
+      },
+      "33": {
+        name: "(anonymous_33)",
+        decl: {
+          start: {
+            line: 276,
+            column: 4
+          },
+          end: {
+            line: 276,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 276,
+            column: 29
+          },
+          end: {
+            line: 279,
+            column: 5
+          }
+        },
+        line: 276
+      },
+      "34": {
+        name: "(anonymous_34)",
+        decl: {
+          start: {
+            line: 283,
+            column: 4
+          },
+          end: {
+            line: 283,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 283,
+            column: 20
+          },
+          end: {
+            line: 285,
+            column: 5
+          }
+        },
+        line: 283
+      },
+      "35": {
+        name: "(anonymous_35)",
+        decl: {
+          start: {
+            line: 289,
+            column: 4
+          },
+          end: {
+            line: 289,
+            column: 5
+          }
+        },
+        loc: {
+          start: {
+            line: 289,
+            column: 17
+          },
+          end: {
+            line: 291,
+            column: 5
+          }
+        },
+        line: 289
+      }
+    },
+    branchMap: {
+      "0": {
+        loc: {
+          start: {
+            line: 28,
+            column: 8
+          },
+          end: {
+            line: 36,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 28,
+            column: 8
+          },
+          end: {
+            line: 36,
+            column: 9
+          }
+        }, {
+          start: {
+            line: 31,
+            column: 13
+          },
+          end: {
+            line: 36,
+            column: 9
+          }
+        }],
+        line: 28
+      },
+      "1": {
+        loc: {
+          start: {
+            line: 28,
+            column: 12
+          },
+          end: {
+            line: 28,
+            column: 53
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 28,
+            column: 12
+          },
+          end: {
+            line: 28,
+            column: 29
+          }
+        }, {
+          start: {
+            line: 28,
+            column: 33
+          },
+          end: {
+            line: 28,
+            column: 53
+          }
+        }],
+        line: 28
+      },
+      "2": {
+        loc: {
+          start: {
+            line: 31,
+            column: 13
+          },
+          end: {
+            line: 36,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 31,
+            column: 13
+          },
+          end: {
+            line: 36,
+            column: 9
+          }
+        }, {
+          start: {
+            line: 34,
+            column: 13
+          },
+          end: {
+            line: 36,
+            column: 9
+          }
+        }],
+        line: 31
+      },
+      "3": {
+        loc: {
+          start: {
+            line: 34,
+            column: 13
+          },
+          end: {
+            line: 36,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 34,
+            column: 13
+          },
+          end: {
+            line: 36,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 34
+      },
+      "4": {
+        loc: {
+          start: {
+            line: 34,
+            column: 17
+          },
+          end: {
+            line: 34,
+            column: 63
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 34,
+            column: 17
+          },
+          end: {
+            line: 34,
+            column: 37
+          }
+        }, {
+          start: {
+            line: 34,
+            column: 41
+          },
+          end: {
+            line: 34,
+            column: 63
+          }
+        }],
+        line: 34
+      },
+      "5": {
+        loc: {
+          start: {
+            line: 37,
+            column: 8
+          },
+          end: {
+            line: 39,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 37,
+            column: 8
+          },
+          end: {
+            line: 39,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 37
+      },
+      "6": {
+        loc: {
+          start: {
+            line: 40,
+            column: 8
+          },
+          end: {
+            line: 42,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 40,
+            column: 8
+          },
+          end: {
+            line: 42,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 40
+      },
+      "7": {
+        loc: {
+          start: {
+            line: 50,
+            column: 8
+          },
+          end: {
+            line: 52,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 50,
+            column: 8
+          },
+          end: {
+            line: 52,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 50
+      },
+      "8": {
+        loc: {
+          start: {
+            line: 54,
+            column: 46
+          },
+          end: {
+            line: 54,
+            column: 110
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 54,
+            column: 46
+          },
+          end: {
+            line: 54,
+            column: 78
+          }
+        }, {
+          start: {
+            line: 54,
+            column: 82
+          },
+          end: {
+            line: 54,
+            column: 110
+          }
+        }],
+        line: 54
+      },
+      "9": {
+        loc: {
+          start: {
+            line: 61,
+            column: 23
+          },
+          end: {
+            line: 61,
+            column: 68
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 61,
+            column: 23
+          },
+          end: {
+            line: 61,
+            column: 54
+          }
+        }, {
+          start: {
+            line: 61,
+            column: 58
+          },
+          end: {
+            line: 61,
+            column: 68
+          }
+        }],
+        line: 61
+      },
+      "10": {
+        loc: {
+          start: {
+            line: 62,
+            column: 8
+          },
+          end: {
+            line: 64,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 62,
+            column: 8
+          },
+          end: {
+            line: 64,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 62
+      },
+      "11": {
+        loc: {
+          start: {
+            line: 66,
+            column: 8
+          },
+          end: {
+            line: 68,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 66,
+            column: 8
+          },
+          end: {
+            line: 68,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 66
+      },
+      "12": {
+        loc: {
+          start: {
+            line: 66,
+            column: 12
+          },
+          end: {
+            line: 66,
+            column: 35
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 66,
+            column: 12
+          },
+          end: {
+            line: 66,
+            column: 17
+          }
+        }, {
+          start: {
+            line: 66,
+            column: 21
+          },
+          end: {
+            line: 66,
+            column: 35
+          }
+        }],
+        line: 66
+      },
+      "13": {
+        loc: {
+          start: {
+            line: 82,
+            column: 23
+          },
+          end: {
+            line: 83,
+            column: 82
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 82,
+            column: 23
+          },
+          end: {
+            line: 82,
+            column: 49
+          }
+        }, {
+          start: {
+            line: 83,
+            column: 13
+          },
+          end: {
+            line: 83,
+            column: 35
+          }
+        }, {
+          start: {
+            line: 83,
+            column: 39
+          },
+          end: {
+            line: 83,
+            column: 81
+          }
+        }],
+        line: 82
+      },
+      "14": {
+        loc: {
+          start: {
+            line: 84,
+            column: 8
+          },
+          end: {
+            line: 86,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 84,
+            column: 8
+          },
+          end: {
+            line: 86,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 84
+      },
+      "15": {
+        loc: {
+          start: {
+            line: 92,
+            column: 18
+          },
+          end: {
+            line: 92,
+            column: 56
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 92,
+            column: 18
+          },
+          end: {
+            line: 92,
+            column: 31
+          }
+        }, {
+          start: {
+            line: 92,
+            column: 35
+          },
+          end: {
+            line: 92,
+            column: 56
+          }
+        }],
+        line: 92
+      },
+      "16": {
+        loc: {
+          start: {
+            line: 106,
+            column: 8
+          },
+          end: {
+            line: 108,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 106,
+            column: 8
+          },
+          end: {
+            line: 108,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 106
+      },
+      "17": {
+        loc: {
+          start: {
+            line: 131,
+            column: 25
+          },
+          end: {
+            line: 131,
+            column: 64
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 131,
+            column: 25
+          },
+          end: {
+            line: 131,
+            column: 58
+          }
+        }, {
+          start: {
+            line: 131,
+            column: 62
+          },
+          end: {
+            line: 131,
+            column: 64
+          }
+        }],
+        line: 131
+      },
+      "18": {
+        loc: {
+          start: {
+            line: 140,
+            column: 15
+          },
+          end: {
+            line: 140,
+            column: 45
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 140,
+            column: 15
+          },
+          end: {
+            line: 140,
+            column: 37
+          }
+        }, {
+          start: {
+            line: 140,
+            column: 41
+          },
+          end: {
+            line: 140,
+            column: 45
+          }
+        }],
+        line: 140
+      },
+      "19": {
+        loc: {
+          start: {
+            line: 146,
+            column: 15
+          },
+          end: {
+            line: 146,
+            column: 83
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 146,
+            column: 15
+          },
+          end: {
+            line: 146,
+            column: 75
+          }
+        }, {
+          start: {
+            line: 146,
+            column: 79
+          },
+          end: {
+            line: 146,
+            column: 83
+          }
+        }],
+        line: 146
+      },
+      "20": {
+        loc: {
+          start: {
+            line: 152,
+            column: 15
+          },
+          end: {
+            line: 152,
+            column: 99
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 152,
+            column: 15
+          },
+          end: {
+            line: 152,
+            column: 91
+          }
+        }, {
+          start: {
+            line: 152,
+            column: 95
+          },
+          end: {
+            line: 152,
+            column: 99
+          }
+        }],
+        line: 152
+      },
+      "21": {
+        loc: {
+          start: {
+            line: 158,
+            column: 15
+          },
+          end: {
+            line: 159,
+            column: 91
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 158,
+            column: 15
+          },
+          end: {
+            line: 159,
+            column: 83
+          }
+        }, {
+          start: {
+            line: 159,
+            column: 87
+          },
+          end: {
+            line: 159,
+            column: 91
+          }
+        }],
+        line: 158
+      },
+      "22": {
+        loc: {
+          start: {
+            line: 159,
+            column: 23
+          },
+          end: {
+            line: 159,
+            column: 82
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 159,
+            column: 23
+          },
+          end: {
+            line: 159,
+            column: 40
+          }
+        }, {
+          start: {
+            line: 159,
+            column: 44
+          },
+          end: {
+            line: 159,
+            column: 54
+          }
+        }, {
+          start: {
+            line: 159,
+            column: 58
+          },
+          end: {
+            line: 159,
+            column: 82
+          }
+        }],
+        line: 159
+      },
+      "23": {
+        loc: {
+          start: {
+            line: 167,
+            column: 8
+          },
+          end: {
+            line: 170,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 167,
+            column: 8
+          },
+          end: {
+            line: 170,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 167
+      },
+      "24": {
+        loc: {
+          start: {
+            line: 184,
+            column: 26
+          },
+          end: {
+            line: 184,
+            column: 78
+          }
+        },
+        type: "cond-expr",
+        locations: [{
+          start: {
+            line: 184,
+            column: 45
+          },
+          end: {
+            line: 184,
+            column: 74
+          }
+        }, {
+          start: {
+            line: 184,
+            column: 77
+          },
+          end: {
+            line: 184,
+            column: 78
+          }
+        }],
+        line: 184
+      },
+      "25": {
+        loc: {
+          start: {
+            line: 186,
+            column: 29
+          },
+          end: {
+            line: 186,
+            column: 69
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 186,
+            column: 29
+          },
+          end: {
+            line: 186,
+            column: 63
+          }
+        }, {
+          start: {
+            line: 186,
+            column: 67
+          },
+          end: {
+            line: 186,
+            column: 69
+          }
+        }],
+        line: 186
+      },
+      "26": {
+        loc: {
+          start: {
+            line: 188,
+            column: 42
+          },
+          end: {
+            line: 188,
+            column: 69
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 188,
+            column: 42
+          },
+          end: {
+            line: 188,
+            column: 64
+          }
+        }, {
+          start: {
+            line: 188,
+            column: 68
+          },
+          end: {
+            line: 188,
+            column: 69
+          }
+        }],
+        line: 188
+      },
+      "27": {
+        loc: {
+          start: {
+            line: 206,
+            column: 8
+          },
+          end: {
+            line: 208,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 206,
+            column: 8
+          },
+          end: {
+            line: 208,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 206
+      },
+      "28": {
+        loc: {
+          start: {
+            line: 225,
+            column: 23
+          },
+          end: {
+            line: 225,
+            column: 77
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 225,
+            column: 23
+          },
+          end: {
+            line: 225,
+            column: 46
+          }
+        }, {
+          start: {
+            line: 225,
+            column: 50
+          },
+          end: {
+            line: 225,
+            column: 77
+          }
+        }],
+        line: 225
+      },
+      "29": {
+        loc: {
+          start: {
+            line: 226,
+            column: 8
+          },
+          end: {
+            line: 228,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 226,
+            column: 8
+          },
+          end: {
+            line: 228,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 226
+      },
+      "30": {
+        loc: {
+          start: {
+            line: 259,
+            column: 8
+          },
+          end: {
+            line: 261,
+            column: 9
+          }
+        },
+        type: "if",
+        locations: [{
+          start: {
+            line: 259,
+            column: 8
+          },
+          end: {
+            line: 261,
+            column: 9
+          }
+        }, {
+          start: {
+            line: undefined,
+            column: undefined
+          },
+          end: {
+            line: undefined,
+            column: undefined
+          }
+        }],
+        line: 259
+      },
+      "31": {
+        loc: {
+          start: {
+            line: 262,
+            column: 32
+          },
+          end: {
+            line: 262,
+            column: 70
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 262,
+            column: 32
+          },
+          end: {
+            line: 262,
+            column: 64
+          }
+        }, {
+          start: {
+            line: 262,
+            column: 68
+          },
+          end: {
+            line: 262,
+            column: 70
+          }
+        }],
+        line: 262
+      }
+    },
+    s: {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0,
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "35": 0,
+      "36": 0,
+      "37": 0,
+      "38": 0,
+      "39": 0,
+      "40": 0,
+      "41": 0,
+      "42": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0,
+      "46": 0,
+      "47": 0,
+      "48": 0,
+      "49": 0,
+      "50": 0,
+      "51": 0,
+      "52": 0,
+      "53": 0,
+      "54": 0,
+      "55": 0,
+      "56": 0,
+      "57": 0,
+      "58": 0,
+      "59": 0,
+      "60": 0,
+      "61": 0,
+      "62": 0,
+      "63": 0,
+      "64": 0,
+      "65": 0,
+      "66": 0,
+      "67": 0,
+      "68": 0,
+      "69": 0,
+      "70": 0,
+      "71": 0,
+      "72": 0,
+      "73": 0,
+      "74": 0,
+      "75": 0,
+      "76": 0,
+      "77": 0,
+      "78": 0,
+      "79": 0,
+      "80": 0,
+      "81": 0,
+      "82": 0,
+      "83": 0,
+      "84": 0,
+      "85": 0,
+      "86": 0,
+      "87": 0,
+      "88": 0,
+      "89": 0,
+      "90": 0,
+      "91": 0,
+      "92": 0,
+      "93": 0,
+      "94": 0,
+      "95": 0,
+      "96": 0,
+      "97": 0,
+      "98": 0,
+      "99": 0,
+      "100": 0,
+      "101": 0,
+      "102": 0,
+      "103": 0,
+      "104": 0,
+      "105": 0,
+      "106": 0,
+      "107": 0,
+      "108": 0,
+      "109": 0,
+      "110": 0,
+      "111": 0,
+      "112": 0
+    },
+    f: {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0,
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "35": 0
+    },
+    b: {
+      "0": [0, 0],
+      "1": [0, 0],
+      "2": [0, 0],
+      "3": [0, 0],
+      "4": [0, 0],
+      "5": [0, 0],
+      "6": [0, 0],
+      "7": [0, 0],
+      "8": [0, 0],
+      "9": [0, 0],
+      "10": [0, 0],
+      "11": [0, 0],
+      "12": [0, 0],
+      "13": [0, 0, 0],
+      "14": [0, 0],
+      "15": [0, 0],
+      "16": [0, 0],
+      "17": [0, 0],
+      "18": [0, 0],
+      "19": [0, 0],
+      "20": [0, 0],
+      "21": [0, 0],
+      "22": [0, 0, 0],
+      "23": [0, 0],
+      "24": [0, 0],
+      "25": [0, 0],
+      "26": [0, 0],
+      "27": [0, 0],
+      "28": [0, 0],
+      "29": [0, 0],
+      "30": [0, 0],
+      "31": [0, 0]
+    },
+    inputSourceMap: {
+      file: "/app/src/core/auth/services/AuthService.ts",
+      mappings: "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",
+      names: [],
+      sources: ["/app/src/core/auth/services/AuthService.ts"],
+      sourcesContent: ["// src/core/auth/services/AuthService.ts\nimport { \n  User, \n  AuthSession, \n  AuthProviderAccount, \n  AuthProvider,\n  UserRole,\n  Permission,\n  RolePermission,\n  AuthMetrics\n} from '../../types';\n\n/**\n * Authentication Service implementing user management from v12.tex\n * \n * Features:\n * - JWT-based authentication\n * - Role-based access control\n * - Session management\n * - Web3 wallet integration\n */\nexport class AuthService {\n  private users: Map<string, User> = new Map();\n  private sessions: Map<string, AuthSession> = new Map();\n  private providerAccounts: Map<string, AuthProviderAccount[]> = new Map();\n  private rolePermissions: Map<string, RolePermission[]> = new Map();\n\n  constructor() {\n    this.initializeDefaultRoles();\n  }\n\n  /**\n   * Authenticate user with credentials\n   */\n  public async authenticate(credentials: {\n    email?: string;\n    password?: string;\n    walletAddress?: string;\n    provider?: AuthProvider;\n    providerId?: string;\n  }): Promise<AuthSession> {\n    let user: User | undefined;\n\n    if (credentials.email && credentials.password) {\n      user = await this.authenticateWithEmail(credentials.email, credentials.password);\n    } else if (credentials.walletAddress) {\n      user = await this.authenticateWithWallet(credentials.walletAddress);\n    } else if (credentials.provider && credentials.providerId) {\n      user = await this.authenticateWithProvider(credentials.provider, credentials.providerId);\n    }\n\n    if (!user) {\n      throw new Error('Invalid credentials');\n    }\n\n    if (!user.isActive) {\n      throw new Error('User account is deactivated');\n    }\n\n    return this.createSession(user);\n  }\n\n  /**\n   * Authorize user access to resource\n   */\n  public async authorize(userId: string, resource: string, action: string): Promise<boolean> {\n    const user = this.users.get(userId);\n    if (!user) {\n      return false;\n    }\n\n    const permissions = this.getUserPermissions(userId);\n    return permissions.some(permission => \n      permission.resource === resource && permission.action === action\n    );\n  }\n\n  /**\n   * Refresh authentication token\n   */\n  public async refreshToken(refreshToken: string): Promise<AuthSession> {\n    const session = Array.from(this.sessions.values())\n      .find(s => s.refreshToken === refreshToken && s.isActive);\n\n    if (!session) {\n      throw new Error('Invalid refresh token');\n    }\n\n    const user = this.users.get(session.userId);\n    if (!user || !user.isActive) {\n      throw new Error('User not found or inactive');\n    }\n\n    // Create new session\n    const newSession = this.createSession(user);\n    \n    // Deactivate old session\n    session.isActive = false;\n    this.sessions.set(session.id, session);\n\n    return newSession;\n  }\n\n  /**\n   * Create new user account\n   */\n  public async createUser(userData: {\n    email: string;\n    name: string;\n    walletAddress?: string;\n    role?: UserRole;\n  }): Promise<User> {\n    // Check if user already exists\n    const existingUser = Array.from(this.users.values())\n      .find(u => u.email === userData.email || \n        (userData.walletAddress && u.walletAddress === userData.walletAddress));\n\n    if (existingUser) {\n      throw new Error('User already exists');\n    }\n\n    const user: User = {\n      id: this.generateId(),\n      email: userData.email,\n      name: userData.name,\n      walletAddress: userData.walletAddress,\n      role: userData.role || UserRole.USER,\n      isActive: true,\n      isVerified: false,\n      createdAt: new Date(),\n      updatedAt: new Date()\n    };\n\n    this.users.set(user.id, user);\n    return user;\n  }\n\n  /**\n   * Update user profile\n   */\n  public async updateUser(userId: string, updates: Partial<User>): Promise<User> {\n    const user = this.users.get(userId);\n    if (!user) {\n      throw new Error('User not found');\n    }\n\n    const updatedUser = {\n      ...user,\n      ...updates,\n      updatedAt: new Date()\n    };\n\n    this.users.set(userId, updatedUser);\n    return updatedUser;\n  }\n\n  /**\n   * Link provider account to user\n   */\n  public async linkProviderAccount(\n    userId: string,\n    provider: AuthProvider,\n    providerId: string,\n    providerData?: Record<string, any>\n  ): Promise<AuthProviderAccount> {\n    const account: AuthProviderAccount = {\n      id: this.generateId(),\n      userId,\n      provider,\n      providerId,\n      providerData,\n      isVerified: true,\n      createdAt: new Date(),\n      updatedAt: new Date()\n    };\n\n    const accounts = this.providerAccounts.get(userId) || [];\n    accounts.push(account);\n    this.providerAccounts.set(userId, accounts);\n\n    return account;\n  }\n\n  /**\n   * Get user by ID\n   */\n  public async getUserById(userId: string): Promise<User | null> {\n    return this.users.get(userId) || null;\n  }\n\n  /**\n   * Get user by email\n   */\n  public async getUserByEmail(email: string): Promise<User | null> {\n    return Array.from(this.users.values()).find(u => u.email === email) || null;\n  }\n\n  /**\n   * Get user by wallet address\n   */\n  public async getUserByWalletAddress(walletAddress: string): Promise<User | null> {\n    return Array.from(this.users.values()).find(u => u.walletAddress === walletAddress) || null;\n  }\n\n  /**\n   * Get active session\n   */\n  public async getActiveSession(token: string): Promise<AuthSession | null> {\n    return Array.from(this.sessions.values())\n      .find(s => s.token === token && s.isActive && s.expiresAt > new Date()) || null;\n  }\n\n  /**\n   * Logout user\n   */\n  public async logout(token: string): Promise<void> {\n    const session = Array.from(this.sessions.values())\n      .find(s => s.token === token);\n\n    if (session) {\n      session.isActive = false;\n      this.sessions.set(session.id, session);\n    }\n  }\n\n  /**\n   * Get authentication metrics\n   */\n  public getMetrics(): AuthMetrics {\n    const users = Array.from(this.users.values());\n    const activeUsers = users.filter(u => u.isActive).length;\n    const verifiedUsers = users.filter(u => u.isVerified).length;\n    \n    const now = new Date();\n    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());\n    const newUsersToday = users.filter(u => u.createdAt >= today).length;\n\n    const sessions = Array.from(this.sessions.values());\n    const activeSessions = sessions.filter(s => s.isActive).length;\n    const loginRate = users.length > 0 ? activeSessions / users.length : 0;\n\n    const providerDistribution = users.reduce((dist, user) => {\n      const accounts = this.providerAccounts.get(user.id) || [];\n      accounts.forEach(account => {\n        dist[account.provider] = (dist[account.provider] || 0) + 1;\n      });\n      return dist;\n    }, {} as Record<AuthProvider, number>);\n\n    return {\n      totalUsers: users.length,\n      activeUsers,\n      verifiedUsers,\n      newUsersToday,\n      loginRate,\n      providerDistribution\n    };\n  }\n\n  /**\n   * Authenticate with email and password\n   */\n  private async authenticateWithEmail(email: string, password: string): Promise<User | undefined> {\n    const user = await this.getUserByEmail(email);\n    if (!user) {\n      return undefined;\n    }\n\n    // In real implementation, verify password hash\n    // For now, just return user if found\n    return user;\n  }\n\n  /**\n   * Authenticate with wallet address\n   */\n  private async authenticateWithWallet(walletAddress: string): Promise<User | undefined> {\n    return await this.getUserByWalletAddress(walletAddress);\n  }\n\n  /**\n   * Authenticate with provider\n   */\n  private async authenticateWithProvider(provider: AuthProvider, providerId: string): Promise<User | undefined> {\n    const account = Array.from(this.providerAccounts.values())\n      .flat()\n      .find(a => a.provider === provider && a.providerId === providerId);\n\n    if (!account) {\n      return undefined;\n    }\n\n    return this.users.get(account.userId);\n  }\n\n  /**\n   * Create authentication session\n   */\n  private createSession(user: User): AuthSession {\n    const token = this.generateToken();\n    const refreshToken = this.generateToken();\n    const expiresAt = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000); // 7 days\n\n    const session: AuthSession = {\n      id: this.generateId(),\n      userId: user.id,\n      token,\n      refreshToken,\n      expiresAt,\n      isActive: true,\n      createdAt: new Date(),\n      updatedAt: new Date()\n    };\n\n    this.sessions.set(session.id, session);\n\n    // Update user last login\n    user.lastLoginAt = new Date();\n    this.users.set(user.id, user);\n\n    return session;\n  }\n\n  /**\n   * Get user permissions\n   */\n  private getUserPermissions(userId: string): Permission[] {\n    const user = this.users.get(userId);\n    if (!user) {\n      return [];\n    }\n\n    const rolePermissions = this.rolePermissions.get(userId) || [];\n    return rolePermissions.map(rp => ({\n      id: rp.id,\n      name: `permission_${rp.permissionId}`,\n      description: `Permission for ${rp.permissionId}`,\n      resource: 'system',\n      action: 'access',\n      createdAt: new Date(),\n      updatedAt: new Date()\n    }));\n  }\n\n  /**\n   * Initialize default roles and permissions\n   */\n  private initializeDefaultRoles(): void {\n    // This would typically load from database\n    console.log('Initializing default roles and permissions');\n  }\n\n  /**\n   * Generate authentication token\n   */\n  private generateToken(): string {\n    return Math.random().toString(36).substr(2) + Math.random().toString(36).substr(2);\n  }\n\n  /**\n   * Generate unique ID\n   */\n  private generateId(): string {\n    return Math.random().toString(36).substr(2, 9);\n  }\n}\n"],
+      version: 3
+    },
+    _coverageSchema: "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    hash: "2a98689714e4665672c6cd863f1efcf086154228"
+  };
+  var coverage = global[gcv] || (global[gcv] = {});
+  if (!coverage[path] || coverage[path].hash !== hash) {
+    coverage[path] = coverageData;
+  }
+  var actualCoverage = coverage[path];
+  {
+    // @ts-ignore
+    cov_e32evwky3 = function () {
+      return actualCoverage;
+    };
+  }
+  return actualCoverage;
+}
+cov_e32evwky3();
+cov_e32evwky3().s[0]++;
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+/* istanbul ignore next */
+cov_e32evwky3().s[1]++;
+exports.AuthService = void 0;
+// src/core/auth/services/AuthService.ts
+const types_1 =
+/* istanbul ignore next */
+(cov_e32evwky3().s[2]++, require("../../types"));
+/**
+ * Authentication Service implementing user management from v12.tex
+ *
+ * Features:
+ * - JWT-based authentication
+ * - Role-based access control
+ * - Session management
+ * - Web3 wallet integration
+ */
+class AuthService {
+  users =
+  /* istanbul ignore next */
+  (cov_e32evwky3().s[3]++, new Map());
+  sessions =
+  /* istanbul ignore next */
+  (cov_e32evwky3().s[4]++, new Map());
+  providerAccounts =
+  /* istanbul ignore next */
+  (cov_e32evwky3().s[5]++, new Map());
+  rolePermissions =
+  /* istanbul ignore next */
+  (cov_e32evwky3().s[6]++, new Map());
+  constructor() {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[0]++;
+    cov_e32evwky3().s[7]++;
+    this.initializeDefaultRoles();
+  }
+  /**
+   * Authenticate user with credentials
+   */
+  async authenticate(credentials) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[1]++;
+    let user;
+    /* istanbul ignore next */
+    cov_e32evwky3().s[8]++;
+    if (
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[1][0]++, credentials.email) &&
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[1][1]++, credentials.password)) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[0][0]++;
+      cov_e32evwky3().s[9]++;
+      user = await this.authenticateWithEmail(credentials.email, credentials.password);
+    } else {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[0][1]++;
+      cov_e32evwky3().s[10]++;
+      if (credentials.walletAddress) {
+        /* istanbul ignore next */
+        cov_e32evwky3().b[2][0]++;
+        cov_e32evwky3().s[11]++;
+        user = await this.authenticateWithWallet(credentials.walletAddress);
+      } else {
+        /* istanbul ignore next */
+        cov_e32evwky3().b[2][1]++;
+        cov_e32evwky3().s[12]++;
+        if (
+        /* istanbul ignore next */
+        (cov_e32evwky3().b[4][0]++, credentials.provider) &&
+        /* istanbul ignore next */
+        (cov_e32evwky3().b[4][1]++, credentials.providerId)) {
+          /* istanbul ignore next */
+          cov_e32evwky3().b[3][0]++;
+          cov_e32evwky3().s[13]++;
+          user = await this.authenticateWithProvider(credentials.provider, credentials.providerId);
+        } else
+        /* istanbul ignore next */
+        {
+          cov_e32evwky3().b[3][1]++;
+        }
+      }
+    }
+    /* istanbul ignore next */
+    cov_e32evwky3().s[14]++;
+    if (!user) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[5][0]++;
+      cov_e32evwky3().s[15]++;
+      throw new Error('Invalid credentials');
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[5][1]++;
+    }
+    cov_e32evwky3().s[16]++;
+    if (!user.isActive) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[6][0]++;
+      cov_e32evwky3().s[17]++;
+      throw new Error('User account is deactivated');
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[6][1]++;
+    }
+    cov_e32evwky3().s[18]++;
+    return this.createSession(user);
+  }
+  /**
+   * Authorize user access to resource
+   */
+  async authorize(userId, resource, action) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[2]++;
+    const user =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[19]++, this.users.get(userId));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[20]++;
+    if (!user) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[7][0]++;
+      cov_e32evwky3().s[21]++;
+      return false;
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[7][1]++;
+    }
+    const permissions =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[22]++, this.getUserPermissions(userId));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[23]++;
+    return permissions.some(permission => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[3]++;
+      cov_e32evwky3().s[24]++;
+      return /* istanbul ignore next */(cov_e32evwky3().b[8][0]++, permission.resource === resource) &&
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[8][1]++, permission.action === action);
+    });
+  }
+  /**
+   * Refresh authentication token
+   */
+  async refreshToken(refreshToken) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[4]++;
+    const session =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[25]++, Array.from(this.sessions.values()).find(s => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[5]++;
+      cov_e32evwky3().s[26]++;
+      return /* istanbul ignore next */(cov_e32evwky3().b[9][0]++, s.refreshToken === refreshToken) &&
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[9][1]++, s.isActive);
+    }));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[27]++;
+    if (!session) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[10][0]++;
+      cov_e32evwky3().s[28]++;
+      throw new Error('Invalid refresh token');
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[10][1]++;
+    }
+    const user =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[29]++, this.users.get(session.userId));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[30]++;
+    if (
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[12][0]++, !user) ||
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[12][1]++, !user.isActive)) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[11][0]++;
+      cov_e32evwky3().s[31]++;
+      throw new Error('User not found or inactive');
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[11][1]++;
+    }
+    // Create new session
+    const newSession =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[32]++, this.createSession(user));
+    // Deactivate old session
+    /* istanbul ignore next */
+    cov_e32evwky3().s[33]++;
+    session.isActive = false;
+    /* istanbul ignore next */
+    cov_e32evwky3().s[34]++;
+    this.sessions.set(session.id, session);
+    /* istanbul ignore next */
+    cov_e32evwky3().s[35]++;
+    return newSession;
+  }
+  /**
+   * Create new user account
+   */
+  async createUser(userData) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[6]++;
+    // Check if user already exists
+    const existingUser =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[36]++, Array.from(this.users.values()).find(u => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[7]++;
+      cov_e32evwky3().s[37]++;
+      return /* istanbul ignore next */(cov_e32evwky3().b[13][0]++, u.email === userData.email) ||
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[13][1]++, userData.walletAddress) &&
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[13][2]++, u.walletAddress === userData.walletAddress);
+    }));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[38]++;
+    if (existingUser) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[14][0]++;
+      cov_e32evwky3().s[39]++;
+      throw new Error('User already exists');
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[14][1]++;
+    }
+    const user =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[40]++, {
+      id: this.generateId(),
+      email: userData.email,
+      name: userData.name,
+      walletAddress: userData.walletAddress,
+      role:
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[15][0]++, userData.role) ||
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[15][1]++, types_1.UserRole.USER),
+      isActive: true,
+      isVerified: false,
+      createdAt: new Date(),
+      updatedAt: new Date()
+    });
+    /* istanbul ignore next */
+    cov_e32evwky3().s[41]++;
+    this.users.set(user.id, user);
+    /* istanbul ignore next */
+    cov_e32evwky3().s[42]++;
+    return user;
+  }
+  /**
+   * Update user profile
+   */
+  async updateUser(userId, updates) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[8]++;
+    const user =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[43]++, this.users.get(userId));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[44]++;
+    if (!user) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[16][0]++;
+      cov_e32evwky3().s[45]++;
+      throw new Error('User not found');
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[16][1]++;
+    }
+    const updatedUser =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[46]++, {
+      ...user,
+      ...updates,
+      updatedAt: new Date()
+    });
+    /* istanbul ignore next */
+    cov_e32evwky3().s[47]++;
+    this.users.set(userId, updatedUser);
+    /* istanbul ignore next */
+    cov_e32evwky3().s[48]++;
+    return updatedUser;
+  }
+  /**
+   * Link provider account to user
+   */
+  async linkProviderAccount(userId, provider, providerId, providerData) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[9]++;
+    const account =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[49]++, {
+      id: this.generateId(),
+      userId,
+      provider,
+      providerId,
+      providerData,
+      isVerified: true,
+      createdAt: new Date(),
+      updatedAt: new Date()
+    });
+    const accounts =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[50]++,
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[17][0]++, this.providerAccounts.get(userId)) ||
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[17][1]++, []));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[51]++;
+    accounts.push(account);
+    /* istanbul ignore next */
+    cov_e32evwky3().s[52]++;
+    this.providerAccounts.set(userId, accounts);
+    /* istanbul ignore next */
+    cov_e32evwky3().s[53]++;
+    return account;
+  }
+  /**
+   * Get user by ID
+   */
+  async getUserById(userId) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[10]++;
+    cov_e32evwky3().s[54]++;
+    return /* istanbul ignore next */(cov_e32evwky3().b[18][0]++, this.users.get(userId)) ||
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[18][1]++, null);
+  }
+  /**
+   * Get user by email
+   */
+  async getUserByEmail(email) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[11]++;
+    cov_e32evwky3().s[55]++;
+    return /* istanbul ignore next */(cov_e32evwky3().b[19][0]++, Array.from(this.users.values()).find(u => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[12]++;
+      cov_e32evwky3().s[56]++;
+      return u.email === email;
+    })) ||
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[19][1]++, null);
+  }
+  /**
+   * Get user by wallet address
+   */
+  async getUserByWalletAddress(walletAddress) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[13]++;
+    cov_e32evwky3().s[57]++;
+    return /* istanbul ignore next */(cov_e32evwky3().b[20][0]++, Array.from(this.users.values()).find(u => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[14]++;
+      cov_e32evwky3().s[58]++;
+      return u.walletAddress === walletAddress;
+    })) ||
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[20][1]++, null);
+  }
+  /**
+   * Get active session
+   */
+  async getActiveSession(token) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[15]++;
+    cov_e32evwky3().s[59]++;
+    return /* istanbul ignore next */(cov_e32evwky3().b[21][0]++, Array.from(this.sessions.values()).find(s => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[16]++;
+      cov_e32evwky3().s[60]++;
+      return /* istanbul ignore next */(cov_e32evwky3().b[22][0]++, s.token === token) &&
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[22][1]++, s.isActive) &&
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[22][2]++, s.expiresAt > new Date());
+    })) ||
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[21][1]++, null);
+  }
+  /**
+   * Logout user
+   */
+  async logout(token) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[17]++;
+    const session =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[61]++, Array.from(this.sessions.values()).find(s => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[18]++;
+      cov_e32evwky3().s[62]++;
+      return s.token === token;
+    }));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[63]++;
+    if (session) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[23][0]++;
+      cov_e32evwky3().s[64]++;
+      session.isActive = false;
+      /* istanbul ignore next */
+      cov_e32evwky3().s[65]++;
+      this.sessions.set(session.id, session);
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[23][1]++;
+    }
+  }
+  /**
+   * Get authentication metrics
+   */
+  getMetrics() {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[19]++;
+    const users =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[66]++, Array.from(this.users.values()));
+    const activeUsers =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[67]++, users.filter(u => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[20]++;
+      cov_e32evwky3().s[68]++;
+      return u.isActive;
+    }).length);
+    const verifiedUsers =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[69]++, users.filter(u => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[21]++;
+      cov_e32evwky3().s[70]++;
+      return u.isVerified;
+    }).length);
+    const now =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[71]++, new Date());
+    const today =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[72]++, new Date(now.getFullYear(), now.getMonth(), now.getDate()));
+    const newUsersToday =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[73]++, users.filter(u => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[22]++;
+      cov_e32evwky3().s[74]++;
+      return u.createdAt >= today;
+    }).length);
+    const sessions =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[75]++, Array.from(this.sessions.values()));
+    const activeSessions =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[76]++, sessions.filter(s => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[23]++;
+      cov_e32evwky3().s[77]++;
+      return s.isActive;
+    }).length);
+    const loginRate =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[78]++, users.length > 0 ?
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[24][0]++, activeSessions / users.length) :
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[24][1]++, 0));
+    const providerDistribution =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[79]++, users.reduce((dist, user) => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[24]++;
+      const accounts =
+      /* istanbul ignore next */
+      (cov_e32evwky3().s[80]++,
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[25][0]++, this.providerAccounts.get(user.id)) ||
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[25][1]++, []));
+      /* istanbul ignore next */
+      cov_e32evwky3().s[81]++;
+      accounts.forEach(account => {
+        /* istanbul ignore next */
+        cov_e32evwky3().f[25]++;
+        cov_e32evwky3().s[82]++;
+        dist[account.provider] = (
+        /* istanbul ignore next */
+        (cov_e32evwky3().b[26][0]++, dist[account.provider]) ||
+        /* istanbul ignore next */
+        (cov_e32evwky3().b[26][1]++, 0)) + 1;
+      });
+      /* istanbul ignore next */
+      cov_e32evwky3().s[83]++;
+      return dist;
+    }, {}));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[84]++;
+    return {
+      totalUsers: users.length,
+      activeUsers,
+      verifiedUsers,
+      newUsersToday,
+      loginRate,
+      providerDistribution
+    };
+  }
+  /**
+   * Authenticate with email and password
+   */
+  async authenticateWithEmail(email, password) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[26]++;
+    const user =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[85]++, await this.getUserByEmail(email));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[86]++;
+    if (!user) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[27][0]++;
+      cov_e32evwky3().s[87]++;
+      return undefined;
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[27][1]++;
+    }
+    // In real implementation, verify password hash
+    // For now, just return user if found
+    cov_e32evwky3().s[88]++;
+    return user;
+  }
+  /**
+   * Authenticate with wallet address
+   */
+  async authenticateWithWallet(walletAddress) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[27]++;
+    cov_e32evwky3().s[89]++;
+    return await this.getUserByWalletAddress(walletAddress);
+  }
+  /**
+   * Authenticate with provider
+   */
+  async authenticateWithProvider(provider, providerId) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[28]++;
+    const account =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[90]++, Array.from(this.providerAccounts.values()).flat().find(a => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[29]++;
+      cov_e32evwky3().s[91]++;
+      return /* istanbul ignore next */(cov_e32evwky3().b[28][0]++, a.provider === provider) &&
+      /* istanbul ignore next */
+      (cov_e32evwky3().b[28][1]++, a.providerId === providerId);
+    }));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[92]++;
+    if (!account) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[29][0]++;
+      cov_e32evwky3().s[93]++;
+      return undefined;
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[29][1]++;
+    }
+    cov_e32evwky3().s[94]++;
+    return this.users.get(account.userId);
+  }
+  /**
+   * Create authentication session
+   */
+  createSession(user) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[30]++;
+    const token =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[95]++, this.generateToken());
+    const refreshToken =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[96]++, this.generateToken());
+    const expiresAt =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[97]++, new Date(Date.now() + 7 * 24 * 60 * 60 * 1000)); // 7 days
+    const session =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[98]++, {
+      id: this.generateId(),
+      userId: user.id,
+      token,
+      refreshToken,
+      expiresAt,
+      isActive: true,
+      createdAt: new Date(),
+      updatedAt: new Date()
+    });
+    /* istanbul ignore next */
+    cov_e32evwky3().s[99]++;
+    this.sessions.set(session.id, session);
+    // Update user last login
+    /* istanbul ignore next */
+    cov_e32evwky3().s[100]++;
+    user.lastLoginAt = new Date();
+    /* istanbul ignore next */
+    cov_e32evwky3().s[101]++;
+    this.users.set(user.id, user);
+    /* istanbul ignore next */
+    cov_e32evwky3().s[102]++;
+    return session;
+  }
+  /**
+   * Get user permissions
+   */
+  getUserPermissions(userId) {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[31]++;
+    const user =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[103]++, this.users.get(userId));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[104]++;
+    if (!user) {
+      /* istanbul ignore next */
+      cov_e32evwky3().b[30][0]++;
+      cov_e32evwky3().s[105]++;
+      return [];
+    } else
+    /* istanbul ignore next */
+    {
+      cov_e32evwky3().b[30][1]++;
+    }
+    const rolePermissions =
+    /* istanbul ignore next */
+    (cov_e32evwky3().s[106]++,
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[31][0]++, this.rolePermissions.get(userId)) ||
+    /* istanbul ignore next */
+    (cov_e32evwky3().b[31][1]++, []));
+    /* istanbul ignore next */
+    cov_e32evwky3().s[107]++;
+    return rolePermissions.map(rp => {
+      /* istanbul ignore next */
+      cov_e32evwky3().f[32]++;
+      cov_e32evwky3().s[108]++;
+      return {
+        id: rp.id,
+        name: `permission_${rp.permissionId}`,
+        description: `Permission for ${rp.permissionId}`,
+        resource: 'system',
+        action: 'access',
+        createdAt: new Date(),
+        updatedAt: new Date()
+      };
+    });
+  }
+  /**
+   * Initialize default roles and permissions
+   */
+  initializeDefaultRoles() {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[33]++;
+    cov_e32evwky3().s[109]++;
+    // This would typically load from database
+    console.log('Initializing default roles and permissions');
+  }
+  /**
+   * Generate authentication token
+   */
+  generateToken() {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[34]++;
+    cov_e32evwky3().s[110]++;
+    return Math.random().toString(36).substr(2) + Math.random().toString(36).substr(2);
+  }
+  /**
+   * Generate unique ID
+   */
+  generateId() {
+    /* istanbul ignore next */
+    cov_e32evwky3().f[35]++;
+    cov_e32evwky3().s[111]++;
+    return Math.random().toString(36).substr(2, 9);
+  }
+}
+/* istanbul ignore next */
+cov_e32evwky3().s[112]++;
+exports.AuthService = AuthService;
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJjb3ZfZTMyZXZ3a3kzIiwiYWN0dWFsQ292ZXJhZ2UiLCJzIiwidHlwZXNfMSIsInJlcXVpcmUiLCJBdXRoU2VydmljZSIsInVzZXJzIiwiTWFwIiwic2Vzc2lvbnMiLCJwcm92aWRlckFjY291bnRzIiwicm9sZVBlcm1pc3Npb25zIiwiY29uc3RydWN0b3IiLCJmIiwiaW5pdGlhbGl6ZURlZmF1bHRSb2xlcyIsImF1dGhlbnRpY2F0ZSIsImNyZWRlbnRpYWxzIiwidXNlciIsImIiLCJlbWFpbCIsInBhc3N3b3JkIiwiYXV0aGVudGljYXRlV2l0aEVtYWlsIiwid2FsbGV0QWRkcmVzcyIsImF1dGhlbnRpY2F0ZVdpdGhXYWxsZXQiLCJwcm92aWRlciIsInByb3ZpZGVySWQiLCJhdXRoZW50aWNhdGVXaXRoUHJvdmlkZXIiLCJFcnJvciIsImlzQWN0aXZlIiwiY3JlYXRlU2Vzc2lvbiIsImF1dGhvcml6ZSIsInVzZXJJZCIsInJlc291cmNlIiwiYWN0aW9uIiwiZ2V0IiwicGVybWlzc2lvbnMiLCJnZXRVc2VyUGVybWlzc2lvbnMiLCJzb21lIiwicGVybWlzc2lvbiIsInJlZnJlc2hUb2tlbiIsInNlc3Npb24iLCJBcnJheSIsImZyb20iLCJ2YWx1ZXMiLCJmaW5kIiwibmV3U2Vzc2lvbiIsInNldCIsImlkIiwiY3JlYXRlVXNlciIsInVzZXJEYXRhIiwiZXhpc3RpbmdVc2VyIiwidSIsImdlbmVyYXRlSWQiLCJuYW1lIiwicm9sZSIsIlVzZXJSb2xlIiwiVVNFUiIsImlzVmVyaWZpZWQiLCJjcmVhdGVkQXQiLCJEYXRlIiwidXBkYXRlZEF0IiwidXBkYXRlVXNlciIsInVwZGF0ZXMiLCJ1cGRhdGVkVXNlciIsImxpbmtQcm92aWRlckFjY291bnQiLCJwcm92aWRlckRhdGEiLCJhY2NvdW50IiwiYWNjb3VudHMiLCJwdXNoIiwiZ2V0VXNlckJ5SWQiLCJnZXRVc2VyQnlFbWFpbCIsImdldFVzZXJCeVdhbGxldEFkZHJlc3MiLCJnZXRBY3RpdmVTZXNzaW9uIiwidG9rZW4iLCJleHBpcmVzQXQiLCJsb2dvdXQiLCJnZXRNZXRyaWNzIiwiYWN0aXZlVXNlcnMiLCJmaWx0ZXIiLCJsZW5ndGgiLCJ2ZXJpZmllZFVzZXJzIiwibm93IiwidG9kYXkiLCJnZXRGdWxsWWVhciIsImdldE1vbnRoIiwiZ2V0RGF0ZSIsIm5ld1VzZXJzVG9kYXkiLCJhY3RpdmVTZXNzaW9ucyIsImxvZ2luUmF0ZSIsInByb3ZpZGVyRGlzdHJpYnV0aW9uIiwicmVkdWNlIiwiZGlzdCIsImZvckVhY2giLCJ0b3RhbFVzZXJzIiwidW5kZWZpbmVkIiwiZmxhdCIsImEiLCJnZW5lcmF0ZVRva2VuIiwibGFzdExvZ2luQXQiLCJtYXAiLCJycCIsInBlcm1pc3Npb25JZCIsImRlc2NyaXB0aW9uIiwiY29uc29sZSIsImxvZyIsIk1hdGgiLCJyYW5kb20iLCJ0b1N0cmluZyIsInN1YnN0ciIsImV4cG9ydHMiXSwic291cmNlcyI6WyIvYXBwL3NyYy9jb3JlL2F1dGgvc2VydmljZXMvQXV0aFNlcnZpY2UudHMiXSwic291cmNlc0NvbnRlbnQiOlsiLy8gc3JjL2NvcmUvYXV0aC9zZXJ2aWNlcy9BdXRoU2VydmljZS50c1xuaW1wb3J0IHsgXG4gIFVzZXIsIFxuICBBdXRoU2Vzc2lvbiwgXG4gIEF1dGhQcm92aWRlckFjY291bnQsIFxuICBBdXRoUHJvdmlkZXIsXG4gIFVzZXJSb2xlLFxuICBQZXJtaXNzaW9uLFxuICBSb2xlUGVybWlzc2lvbixcbiAgQXV0aE1ldHJpY3Ncbn0gZnJvbSAnLi4vLi4vdHlwZXMnO1xuXG4vKipcbiAqIEF1dGhlbnRpY2F0aW9uIFNlcnZpY2UgaW1wbGVtZW50aW5nIHVzZXIgbWFuYWdlbWVudCBmcm9tIHYxMi50ZXhcbiAqIFxuICogRmVhdHVyZXM6XG4gKiAtIEpXVC1iYXNlZCBhdXRoZW50aWNhdGlvblxuICogLSBSb2xlLWJhc2VkIGFjY2VzcyBjb250cm9sXG4gKiAtIFNlc3Npb24gbWFuYWdlbWVudFxuICogLSBXZWIzIHdhbGxldCBpbnRlZ3JhdGlvblxuICovXG5leHBvcnQgY2xhc3MgQXV0aFNlcnZpY2Uge1xuICBwcml2YXRlIHVzZXJzOiBNYXA8c3RyaW5nLCBVc2VyPiA9IG5ldyBNYXAoKTtcbiAgcHJpdmF0ZSBzZXNzaW9uczogTWFwPHN0cmluZywgQXV0aFNlc3Npb24+ID0gbmV3IE1hcCgpO1xuICBwcml2YXRlIHByb3ZpZGVyQWNjb3VudHM6IE1hcDxzdHJpbmcsIEF1dGhQcm92aWRlckFjY291bnRbXT4gPSBuZXcgTWFwKCk7XG4gIHByaXZhdGUgcm9sZVBlcm1pc3Npb25zOiBNYXA8c3RyaW5nLCBSb2xlUGVybWlzc2lvbltdPiA9IG5ldyBNYXAoKTtcblxuICBjb25zdHJ1Y3RvcigpIHtcbiAgICB0aGlzLmluaXRpYWxpemVEZWZhdWx0Um9sZXMoKTtcbiAgfVxuXG4gIC8qKlxuICAgKiBBdXRoZW50aWNhdGUgdXNlciB3aXRoIGNyZWRlbnRpYWxzXG4gICAqL1xuICBwdWJsaWMgYXN5bmMgYXV0aGVudGljYXRlKGNyZWRlbnRpYWxzOiB7XG4gICAgZW1haWw/OiBzdHJpbmc7XG4gICAgcGFzc3dvcmQ/OiBzdHJpbmc7XG4gICAgd2FsbGV0QWRkcmVzcz86IHN0cmluZztcbiAgICBwcm92aWRlcj86IEF1dGhQcm92aWRlcjtcbiAgICBwcm92aWRlcklkPzogc3RyaW5nO1xuICB9KTogUHJvbWlzZTxBdXRoU2Vzc2lvbj4ge1xuICAgIGxldCB1c2VyOiBVc2VyIHwgdW5kZWZpbmVkO1xuXG4gICAgaWYgKGNyZWRlbnRpYWxzLmVtYWlsICYmIGNyZWRlbnRpYWxzLnBhc3N3b3JkKSB7XG4gICAgICB1c2VyID0gYXdhaXQgdGhpcy5hdXRoZW50aWNhdGVXaXRoRW1haWwoY3JlZGVudGlhbHMuZW1haWwsIGNyZWRlbnRpYWxzLnBhc3N3b3JkKTtcbiAgICB9IGVsc2UgaWYgKGNyZWRlbnRpYWxzLndhbGxldEFkZHJlc3MpIHtcbiAgICAgIHVzZXIgPSBhd2FpdCB0aGlzLmF1dGhlbnRpY2F0ZVdpdGhXYWxsZXQoY3JlZGVudGlhbHMud2FsbGV0QWRkcmVzcyk7XG4gICAgfSBlbHNlIGlmIChjcmVkZW50aWFscy5wcm92aWRlciAmJiBjcmVkZW50aWFscy5wcm92aWRlcklkKSB7XG4gICAgICB1c2VyID0gYXdhaXQgdGhpcy5hdXRoZW50aWNhdGVXaXRoUHJvdmlkZXIoY3JlZGVudGlhbHMucHJvdmlkZXIsIGNyZWRlbnRpYWxzLnByb3ZpZGVySWQpO1xuICAgIH1cblxuICAgIGlmICghdXNlcikge1xuICAgICAgdGhyb3cgbmV3IEVycm9yKCdJbnZhbGlkIGNyZWRlbnRpYWxzJyk7XG4gICAgfVxuXG4gICAgaWYgKCF1c2VyLmlzQWN0aXZlKSB7XG4gICAgICB0aHJvdyBuZXcgRXJyb3IoJ1VzZXIgYWNjb3VudCBpcyBkZWFjdGl2YXRlZCcpO1xuICAgIH1cblxuICAgIHJldHVybiB0aGlzLmNyZWF0ZVNlc3Npb24odXNlcik7XG4gIH1cblxuICAvKipcbiAgICogQXV0aG9yaXplIHVzZXIgYWNjZXNzIHRvIHJlc291cmNlXG4gICAqL1xuICBwdWJsaWMgYXN5bmMgYXV0aG9yaXplKHVzZXJJZDogc3RyaW5nLCByZXNvdXJjZTogc3RyaW5nLCBhY3Rpb246IHN0cmluZyk6IFByb21pc2U8Ym9vbGVhbj4ge1xuICAgIGNvbnN0IHVzZXIgPSB0aGlzLnVzZXJzLmdldCh1c2VySWQpO1xuICAgIGlmICghdXNlcikge1xuICAgICAgcmV0dXJuIGZhbHNlO1xuICAgIH1cblxuICAgIGNvbnN0IHBlcm1pc3Npb25zID0gdGhpcy5nZXRVc2VyUGVybWlzc2lvbnModXNlcklkKTtcbiAgICByZXR1cm4gcGVybWlzc2lvbnMuc29tZShwZXJtaXNzaW9uID0+IFxuICAgICAgcGVybWlzc2lvbi5yZXNvdXJjZSA9PT0gcmVzb3VyY2UgJiYgcGVybWlzc2lvbi5hY3Rpb24gPT09IGFjdGlvblxuICAgICk7XG4gIH1cblxuICAvKipcbiAgICogUmVmcmVzaCBhdXRoZW50aWNhdGlvbiB0b2tlblxuICAgKi9cbiAgcHVibGljIGFzeW5jIHJlZnJlc2hUb2tlbihyZWZyZXNoVG9rZW46IHN0cmluZyk6IFByb21pc2U8QXV0aFNlc3Npb24+IHtcbiAgICBjb25zdCBzZXNzaW9uID0gQXJyYXkuZnJvbSh0aGlzLnNlc3Npb25zLnZhbHVlcygpKVxuICAgICAgLmZpbmQocyA9PiBzLnJlZnJlc2hUb2tlbiA9PT0gcmVmcmVzaFRva2VuICYmIHMuaXNBY3RpdmUpO1xuXG4gICAgaWYgKCFzZXNzaW9uKSB7XG4gICAgICB0aHJvdyBuZXcgRXJyb3IoJ0ludmFsaWQgcmVmcmVzaCB0b2tlbicpO1xuICAgIH1cblxuICAgIGNvbnN0IHVzZXIgPSB0aGlzLnVzZXJzLmdldChzZXNzaW9uLnVzZXJJZCk7XG4gICAgaWYgKCF1c2VyIHx8ICF1c2VyLmlzQWN0aXZlKSB7XG4gICAgICB0aHJvdyBuZXcgRXJyb3IoJ1VzZXIgbm90IGZvdW5kIG9yIGluYWN0aXZlJyk7XG4gICAgfVxuXG4gICAgLy8gQ3JlYXRlIG5ldyBzZXNzaW9uXG4gICAgY29uc3QgbmV3U2Vzc2lvbiA9IHRoaXMuY3JlYXRlU2Vzc2lvbih1c2VyKTtcbiAgICBcbiAgICAvLyBEZWFjdGl2YXRlIG9sZCBzZXNzaW9uXG4gICAgc2Vzc2lvbi5pc0FjdGl2ZSA9IGZhbHNlO1xuICAgIHRoaXMuc2Vzc2lvbnMuc2V0KHNlc3Npb24uaWQsIHNlc3Npb24pO1xuXG4gICAgcmV0dXJuIG5ld1Nlc3Npb247XG4gIH1cblxuICAvKipcbiAgICogQ3JlYXRlIG5ldyB1c2VyIGFjY291bnRcbiAgICovXG4gIHB1YmxpYyBhc3luYyBjcmVhdGVVc2VyKHVzZXJEYXRhOiB7XG4gICAgZW1haWw6IHN0cmluZztcbiAgICBuYW1lOiBzdHJpbmc7XG4gICAgd2FsbGV0QWRkcmVzcz86IHN0cmluZztcbiAgICByb2xlPzogVXNlclJvbGU7XG4gIH0pOiBQcm9taXNlPFVzZXI+IHtcbiAgICAvLyBDaGVjayBpZiB1c2VyIGFscmVhZHkgZXhpc3RzXG4gICAgY29uc3QgZXhpc3RpbmdVc2VyID0gQXJyYXkuZnJvbSh0aGlzLnVzZXJzLnZhbHVlcygpKVxuICAgICAgLmZpbmQodSA9PiB1LmVtYWlsID09PSB1c2VyRGF0YS5lbWFpbCB8fCBcbiAgICAgICAgKHVzZXJEYXRhLndhbGxldEFkZHJlc3MgJiYgdS53YWxsZXRBZGRyZXNzID09PSB1c2VyRGF0YS53YWxsZXRBZGRyZXNzKSk7XG5cbiAgICBpZiAoZXhpc3RpbmdVc2VyKSB7XG4gICAgICB0aHJvdyBuZXcgRXJyb3IoJ1VzZXIgYWxyZWFkeSBleGlzdHMnKTtcbiAgICB9XG5cbiAgICBjb25zdCB1c2VyOiBVc2VyID0ge1xuICAgICAgaWQ6IHRoaXMuZ2VuZXJhdGVJZCgpLFxuICAgICAgZW1haWw6IHVzZXJEYXRhLmVtYWlsLFxuICAgICAgbmFtZTogdXNlckRhdGEubmFtZSxcbiAgICAgIHdhbGxldEFkZHJlc3M6IHVzZXJEYXRhLndhbGxldEFkZHJlc3MsXG4gICAgICByb2xlOiB1c2VyRGF0YS5yb2xlIHx8IFVzZXJSb2xlLlVTRVIsXG4gICAgICBpc0FjdGl2ZTogdHJ1ZSxcbiAgICAgIGlzVmVyaWZpZWQ6IGZhbHNlLFxuICAgICAgY3JlYXRlZEF0OiBuZXcgRGF0ZSgpLFxuICAgICAgdXBkYXRlZEF0OiBuZXcgRGF0ZSgpXG4gICAgfTtcblxuICAgIHRoaXMudXNlcnMuc2V0KHVzZXIuaWQsIHVzZXIpO1xuICAgIHJldHVybiB1c2VyO1xuICB9XG5cbiAgLyoqXG4gICAqIFVwZGF0ZSB1c2VyIHByb2ZpbGVcbiAgICovXG4gIHB1YmxpYyBhc3luYyB1cGRhdGVVc2VyKHVzZXJJZDogc3RyaW5nLCB1cGRhdGVzOiBQYXJ0aWFsPFVzZXI+KTogUHJvbWlzZTxVc2VyPiB7XG4gICAgY29uc3QgdXNlciA9IHRoaXMudXNlcnMuZ2V0KHVzZXJJZCk7XG4gICAgaWYgKCF1c2VyKSB7XG4gICAgICB0aHJvdyBuZXcgRXJyb3IoJ1VzZXIgbm90IGZvdW5kJyk7XG4gICAgfVxuXG4gICAgY29uc3QgdXBkYXRlZFVzZXIgPSB7XG4gICAgICAuLi51c2VyLFxuICAgICAgLi4udXBkYXRlcyxcbiAgICAgIHVwZGF0ZWRBdDogbmV3IERhdGUoKVxuICAgIH07XG5cbiAgICB0aGlzLnVzZXJzLnNldCh1c2VySWQsIHVwZGF0ZWRVc2VyKTtcbiAgICByZXR1cm4gdXBkYXRlZFVzZXI7XG4gIH1cblxuICAvKipcbiAgICogTGluayBwcm92aWRlciBhY2NvdW50IHRvIHVzZXJcbiAgICovXG4gIHB1YmxpYyBhc3luYyBsaW5rUHJvdmlkZXJBY2NvdW50KFxuICAgIHVzZXJJZDogc3RyaW5nLFxuICAgIHByb3ZpZGVyOiBBdXRoUHJvdmlkZXIsXG4gICAgcHJvdmlkZXJJZDogc3RyaW5nLFxuICAgIHByb3ZpZGVyRGF0YT86IFJlY29yZDxzdHJpbmcsIGFueT5cbiAgKTogUHJvbWlzZTxBdXRoUHJvdmlkZXJBY2NvdW50PiB7XG4gICAgY29uc3QgYWNjb3VudDogQXV0aFByb3ZpZGVyQWNjb3VudCA9IHtcbiAgICAgIGlkOiB0aGlzLmdlbmVyYXRlSWQoKSxcbiAgICAgIHVzZXJJZCxcbiAgICAgIHByb3ZpZGVyLFxuICAgICAgcHJvdmlkZXJJZCxcbiAgICAgIHByb3ZpZGVyRGF0YSxcbiAgICAgIGlzVmVyaWZpZWQ6IHRydWUsXG4gICAgICBjcmVhdGVkQXQ6IG5ldyBEYXRlKCksXG4gICAgICB1cGRhdGVkQXQ6IG5ldyBEYXRlKClcbiAgICB9O1xuXG4gICAgY29uc3QgYWNjb3VudHMgPSB0aGlzLnByb3ZpZGVyQWNjb3VudHMuZ2V0KHVzZXJJZCkgfHwgW107XG4gICAgYWNjb3VudHMucHVzaChhY2NvdW50KTtcbiAgICB0aGlzLnByb3ZpZGVyQWNjb3VudHMuc2V0KHVzZXJJZCwgYWNjb3VudHMpO1xuXG4gICAgcmV0dXJuIGFjY291bnQ7XG4gIH1cblxuICAvKipcbiAgICogR2V0IHVzZXIgYnkgSURcbiAgICovXG4gIHB1YmxpYyBhc3luYyBnZXRVc2VyQnlJZCh1c2VySWQ6IHN0cmluZyk6IFByb21pc2U8VXNlciB8IG51bGw+IHtcbiAgICByZXR1cm4gdGhpcy51c2Vycy5nZXQodXNlcklkKSB8fCBudWxsO1xuICB9XG5cbiAgLyoqXG4gICAqIEdldCB1c2VyIGJ5IGVtYWlsXG4gICAqL1xuICBwdWJsaWMgYXN5bmMgZ2V0VXNlckJ5RW1haWwoZW1haWw6IHN0cmluZyk6IFByb21pc2U8VXNlciB8IG51bGw+IHtcbiAgICByZXR1cm4gQXJyYXkuZnJvbSh0aGlzLnVzZXJzLnZhbHVlcygpKS5maW5kKHUgPT4gdS5lbWFpbCA9PT0gZW1haWwpIHx8IG51bGw7XG4gIH1cblxuICAvKipcbiAgICogR2V0IHVzZXIgYnkgd2FsbGV0IGFkZHJlc3NcbiAgICovXG4gIHB1YmxpYyBhc3luYyBnZXRVc2VyQnlXYWxsZXRBZGRyZXNzKHdhbGxldEFkZHJlc3M6IHN0cmluZyk6IFByb21pc2U8VXNlciB8IG51bGw+IHtcbiAgICByZXR1cm4gQXJyYXkuZnJvbSh0aGlzLnVzZXJzLnZhbHVlcygpKS5maW5kKHUgPT4gdS53YWxsZXRBZGRyZXNzID09PSB3YWxsZXRBZGRyZXNzKSB8fCBudWxsO1xuICB9XG5cbiAgLyoqXG4gICAqIEdldCBhY3RpdmUgc2Vzc2lvblxuICAgKi9cbiAgcHVibGljIGFzeW5jIGdldEFjdGl2ZVNlc3Npb24odG9rZW46IHN0cmluZyk6IFByb21pc2U8QXV0aFNlc3Npb24gfCBudWxsPiB7XG4gICAgcmV0dXJuIEFycmF5LmZyb20odGhpcy5zZXNzaW9ucy52YWx1ZXMoKSlcbiAgICAgIC5maW5kKHMgPT4gcy50b2tlbiA9PT0gdG9rZW4gJiYgcy5pc0FjdGl2ZSAmJiBzLmV4cGlyZXNBdCA+IG5ldyBEYXRlKCkpIHx8IG51bGw7XG4gIH1cblxuICAvKipcbiAgICogTG9nb3V0IHVzZXJcbiAgICovXG4gIHB1YmxpYyBhc3luYyBsb2dvdXQodG9rZW46IHN0cmluZyk6IFByb21pc2U8dm9pZD4ge1xuICAgIGNvbnN0IHNlc3Npb24gPSBBcnJheS5mcm9tKHRoaXMuc2Vzc2lvbnMudmFsdWVzKCkpXG4gICAgICAuZmluZChzID0+IHMudG9rZW4gPT09IHRva2VuKTtcblxuICAgIGlmIChzZXNzaW9uKSB7XG4gICAgICBzZXNzaW9uLmlzQWN0aXZlID0gZmFsc2U7XG4gICAgICB0aGlzLnNlc3Npb25zLnNldChzZXNzaW9uLmlkLCBzZXNzaW9uKTtcbiAgICB9XG4gIH1cblxuICAvKipcbiAgICogR2V0IGF1dGhlbnRpY2F0aW9uIG1ldHJpY3NcbiAgICovXG4gIHB1YmxpYyBnZXRNZXRyaWNzKCk6IEF1dGhNZXRyaWNzIHtcbiAgICBjb25zdCB1c2VycyA9IEFycmF5LmZyb20odGhpcy51c2Vycy52YWx1ZXMoKSk7XG4gICAgY29uc3QgYWN0aXZlVXNlcnMgPSB1c2Vycy5maWx0ZXIodSA9PiB1LmlzQWN0aXZlKS5sZW5ndGg7XG4gICAgY29uc3QgdmVyaWZpZWRVc2VycyA9IHVzZXJzLmZpbHRlcih1ID0+IHUuaXNWZXJpZmllZCkubGVuZ3RoO1xuICAgIFxuICAgIGNvbnN0IG5vdyA9IG5ldyBEYXRlKCk7XG4gICAgY29uc3QgdG9kYXkgPSBuZXcgRGF0ZShub3cuZ2V0RnVsbFllYXIoKSwgbm93LmdldE1vbnRoKCksIG5vdy5nZXREYXRlKCkpO1xuICAgIGNvbnN0IG5ld1VzZXJzVG9kYXkgPSB1c2Vycy5maWx0ZXIodSA9PiB1LmNyZWF0ZWRBdCA+PSB0b2RheSkubGVuZ3RoO1xuXG4gICAgY29uc3Qgc2Vzc2lvbnMgPSBBcnJheS5mcm9tKHRoaXMuc2Vzc2lvbnMudmFsdWVzKCkpO1xuICAgIGNvbnN0IGFjdGl2ZVNlc3Npb25zID0gc2Vzc2lvbnMuZmlsdGVyKHMgPT4gcy5pc0FjdGl2ZSkubGVuZ3RoO1xuICAgIGNvbnN0IGxvZ2luUmF0ZSA9IHVzZXJzLmxlbmd0aCA+IDAgPyBhY3RpdmVTZXNzaW9ucyAvIHVzZXJzLmxlbmd0aCA6IDA7XG5cbiAgICBjb25zdCBwcm92aWRlckRpc3RyaWJ1dGlvbiA9IHVzZXJzLnJlZHVjZSgoZGlzdCwgdXNlcikgPT4ge1xuICAgICAgY29uc3QgYWNjb3VudHMgPSB0aGlzLnByb3ZpZGVyQWNjb3VudHMuZ2V0KHVzZXIuaWQpIHx8IFtdO1xuICAgICAgYWNjb3VudHMuZm9yRWFjaChhY2NvdW50ID0+IHtcbiAgICAgICAgZGlzdFthY2NvdW50LnByb3ZpZGVyXSA9IChkaXN0W2FjY291bnQucHJvdmlkZXJdIHx8IDApICsgMTtcbiAgICAgIH0pO1xuICAgICAgcmV0dXJuIGRpc3Q7XG4gICAgfSwge30gYXMgUmVjb3JkPEF1dGhQcm92aWRlciwgbnVtYmVyPik7XG5cbiAgICByZXR1cm4ge1xuICAgICAgdG90YWxVc2VyczogdXNlcnMubGVuZ3RoLFxuICAgICAgYWN0aXZlVXNlcnMsXG4gICAgICB2ZXJpZmllZFVzZXJzLFxuICAgICAgbmV3VXNlcnNUb2RheSxcbiAgICAgIGxvZ2luUmF0ZSxcbiAgICAgIHByb3ZpZGVyRGlzdHJpYnV0aW9uXG4gICAgfTtcbiAgfVxuXG4gIC8qKlxuICAgKiBBdXRoZW50aWNhdGUgd2l0aCBlbWFpbCBhbmQgcGFzc3dvcmRcbiAgICovXG4gIHByaXZhdGUgYXN5bmMgYXV0aGVudGljYXRlV2l0aEVtYWlsKGVtYWlsOiBzdHJpbmcsIHBhc3N3b3JkOiBzdHJpbmcpOiBQcm9taXNlPFVzZXIgfCB1bmRlZmluZWQ+IHtcbiAgICBjb25zdCB1c2VyID0gYXdhaXQgdGhpcy5nZXRVc2VyQnlFbWFpbChlbWFpbCk7XG4gICAgaWYgKCF1c2VyKSB7XG4gICAgICByZXR1cm4gdW5kZWZpbmVkO1xuICAgIH1cblxuICAgIC8vIEluIHJlYWwgaW1wbGVtZW50YXRpb24sIHZlcmlmeSBwYXNzd29yZCBoYXNoXG4gICAgLy8gRm9yIG5vdywganVzdCByZXR1cm4gdXNlciBpZiBmb3VuZFxuICAgIHJldHVybiB1c2VyO1xuICB9XG5cbiAgLyoqXG4gICAqIEF1dGhlbnRpY2F0ZSB3aXRoIHdhbGxldCBhZGRyZXNzXG4gICAqL1xuICBwcml2YXRlIGFzeW5jIGF1dGhlbnRpY2F0ZVdpdGhXYWxsZXQod2FsbGV0QWRkcmVzczogc3RyaW5nKTogUHJvbWlzZTxVc2VyIHwgdW5kZWZpbmVkPiB7XG4gICAgcmV0dXJuIGF3YWl0IHRoaXMuZ2V0VXNlckJ5V2FsbGV0QWRkcmVzcyh3YWxsZXRBZGRyZXNzKTtcbiAgfVxuXG4gIC8qKlxuICAgKiBBdXRoZW50aWNhdGUgd2l0aCBwcm92aWRlclxuICAgKi9cbiAgcHJpdmF0ZSBhc3luYyBhdXRoZW50aWNhdGVXaXRoUHJvdmlkZXIocHJvdmlkZXI6IEF1dGhQcm92aWRlciwgcHJvdmlkZXJJZDogc3RyaW5nKTogUHJvbWlzZTxVc2VyIHwgdW5kZWZpbmVkPiB7XG4gICAgY29uc3QgYWNjb3VudCA9IEFycmF5LmZyb20odGhpcy5wcm92aWRlckFjY291bnRzLnZhbHVlcygpKVxuICAgICAgLmZsYXQoKVxuICAgICAgLmZpbmQoYSA9PiBhLnByb3ZpZGVyID09PSBwcm92aWRlciAmJiBhLnByb3ZpZGVySWQgPT09IHByb3ZpZGVySWQpO1xuXG4gICAgaWYgKCFhY2NvdW50KSB7XG4gICAgICByZXR1cm4gdW5kZWZpbmVkO1xuICAgIH1cblxuICAgIHJldHVybiB0aGlzLnVzZXJzLmdldChhY2NvdW50LnVzZXJJZCk7XG4gIH1cblxuICAvKipcbiAgICogQ3JlYXRlIGF1dGhlbnRpY2F0aW9uIHNlc3Npb25cbiAgICovXG4gIHByaXZhdGUgY3JlYXRlU2Vzc2lvbih1c2VyOiBVc2VyKTogQXV0aFNlc3Npb24ge1xuICAgIGNvbnN0IHRva2VuID0gdGhpcy5nZW5lcmF0ZVRva2VuKCk7XG4gICAgY29uc3QgcmVmcmVzaFRva2VuID0gdGhpcy5nZW5lcmF0ZVRva2VuKCk7XG4gICAgY29uc3QgZXhwaXJlc0F0ID0gbmV3IERhdGUoRGF0ZS5ub3coKSArIDcgKiAyNCAqIDYwICogNjAgKiAxMDAwKTsgLy8gNyBkYXlzXG5cbiAgICBjb25zdCBzZXNzaW9uOiBBdXRoU2Vzc2lvbiA9IHtcbiAgICAgIGlkOiB0aGlzLmdlbmVyYXRlSWQoKSxcbiAgICAgIHVzZXJJZDogdXNlci5pZCxcbiAgICAgIHRva2VuLFxuICAgICAgcmVmcmVzaFRva2VuLFxuICAgICAgZXhwaXJlc0F0LFxuICAgICAgaXNBY3RpdmU6IHRydWUsXG4gICAgICBjcmVhdGVkQXQ6IG5ldyBEYXRlKCksXG4gICAgICB1cGRhdGVkQXQ6IG5ldyBEYXRlKClcbiAgICB9O1xuXG4gICAgdGhpcy5zZXNzaW9ucy5zZXQoc2Vzc2lvbi5pZCwgc2Vzc2lvbik7XG5cbiAgICAvLyBVcGRhdGUgdXNlciBsYXN0IGxvZ2luXG4gICAgdXNlci5sYXN0TG9naW5BdCA9IG5ldyBEYXRlKCk7XG4gICAgdGhpcy51c2Vycy5zZXQodXNlci5pZCwgdXNlcik7XG5cbiAgICByZXR1cm4gc2Vzc2lvbjtcbiAgfVxuXG4gIC8qKlxuICAgKiBHZXQgdXNlciBwZXJtaXNzaW9uc1xuICAgKi9cbiAgcHJpdmF0ZSBnZXRVc2VyUGVybWlzc2lvbnModXNlcklkOiBzdHJpbmcpOiBQZXJtaXNzaW9uW10ge1xuICAgIGNvbnN0IHVzZXIgPSB0aGlzLnVzZXJzLmdldCh1c2VySWQpO1xuICAgIGlmICghdXNlcikge1xuICAgICAgcmV0dXJuIFtdO1xuICAgIH1cblxuICAgIGNvbnN0IHJvbGVQZXJtaXNzaW9ucyA9IHRoaXMucm9sZVBlcm1pc3Npb25zLmdldCh1c2VySWQpIHx8IFtdO1xuICAgIHJldHVybiByb2xlUGVybWlzc2lvbnMubWFwKHJwID0+ICh7XG4gICAgICBpZDogcnAuaWQsXG4gICAgICBuYW1lOiBgcGVybWlzc2lvbl8ke3JwLnBlcm1pc3Npb25JZH1gLFxuICAgICAgZGVzY3JpcHRpb246IGBQZXJtaXNzaW9uIGZvciAke3JwLnBlcm1pc3Npb25JZH1gLFxuICAgICAgcmVzb3VyY2U6ICdzeXN0ZW0nLFxuICAgICAgYWN0aW9uOiAnYWNjZXNzJyxcbiAgICAgIGNyZWF0ZWRBdDogbmV3IERhdGUoKSxcbiAgICAgIHVwZGF0ZWRBdDogbmV3IERhdGUoKVxuICAgIH0pKTtcbiAgfVxuXG4gIC8qKlxuICAgKiBJbml0aWFsaXplIGRlZmF1bHQgcm9sZXMgYW5kIHBlcm1pc3Npb25zXG4gICAqL1xuICBwcml2YXRlIGluaXRpYWxpemVEZWZhdWx0Um9sZXMoKTogdm9pZCB7XG4gICAgLy8gVGhpcyB3b3VsZCB0eXBpY2FsbHkgbG9hZCBmcm9tIGRhdGFiYXNlXG4gICAgY29uc29sZS5sb2coJ0luaXRpYWxpemluZyBkZWZhdWx0IHJvbGVzIGFuZCBwZXJtaXNzaW9ucycpO1xuICB9XG5cbiAgLyoqXG4gICAqIEdlbmVyYXRlIGF1dGhlbnRpY2F0aW9uIHRva2VuXG4gICAqL1xuICBwcml2YXRlIGdlbmVyYXRlVG9rZW4oKTogc3RyaW5nIHtcbiAgICByZXR1cm4gTWF0aC5yYW5kb20oKS50b1N0cmluZygzNikuc3Vic3RyKDIpICsgTWF0aC5yYW5kb20oKS50b1N0cmluZygzNikuc3Vic3RyKDIpO1xuICB9XG5cbiAgLyoqXG4gICAqIEdlbmVyYXRlIHVuaXF1ZSBJRFxuICAgKi9cbiAgcHJpdmF0ZSBnZW5lcmF0ZUlkKCk6IHN0cmluZyB7XG4gICAgcmV0dXJuIE1hdGgucmFuZG9tKCkudG9TdHJpbmcoMzYpLnN1YnN0cigyLCA5KTtcbiAgfVxufVxuIl0sIm1hcHBpbmdzIjoiOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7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

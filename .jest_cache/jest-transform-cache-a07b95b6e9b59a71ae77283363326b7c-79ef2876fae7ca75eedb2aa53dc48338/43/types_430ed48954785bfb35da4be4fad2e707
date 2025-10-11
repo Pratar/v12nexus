@@ -1,0 +1,420 @@
+3e527edae8201e318038ef4ab1e9607c
+"use strict";
+
+/* istanbul ignore next */
+function cov_1sc5htlf35() {
+  var path = "/app/src/core/reputation/types.ts";
+  var hash = "ad905b985212ea4efc7ab8baadfdad6472c3e6e9";
+  var global = new Function("return this")();
+  var gcv = "__coverage__";
+  var coverageData = {
+    path: "/app/src/core/reputation/types.ts",
+    statementMap: {
+      "0": {
+        start: {
+          line: 2,
+          column: 0
+        },
+        end: {
+          line: 2,
+          column: 62
+        }
+      },
+      "1": {
+        start: {
+          line: 3,
+          column: 0
+        },
+        end: {
+          line: 3,
+          column: 60
+        }
+      },
+      "2": {
+        start: {
+          line: 5,
+          column: 0
+        },
+        end: {
+          line: 15,
+          column: 75
+        }
+      },
+      "3": {
+        start: {
+          line: 6,
+          column: 4
+        },
+        end: {
+          line: 6,
+          column: 38
+        }
+      },
+      "4": {
+        start: {
+          line: 7,
+          column: 4
+        },
+        end: {
+          line: 7,
+          column: 42
+        }
+      },
+      "5": {
+        start: {
+          line: 8,
+          column: 4
+        },
+        end: {
+          line: 8,
+          column: 48
+        }
+      },
+      "6": {
+        start: {
+          line: 9,
+          column: 4
+        },
+        end: {
+          line: 9,
+          column: 48
+        }
+      },
+      "7": {
+        start: {
+          line: 10,
+          column: 4
+        },
+        end: {
+          line: 10,
+          column: 42
+        }
+      },
+      "8": {
+        start: {
+          line: 11,
+          column: 4
+        },
+        end: {
+          line: 11,
+          column: 56
+        }
+      },
+      "9": {
+        start: {
+          line: 12,
+          column: 4
+        },
+        end: {
+          line: 12,
+          column: 44
+        }
+      },
+      "10": {
+        start: {
+          line: 13,
+          column: 4
+        },
+        end: {
+          line: 13,
+          column: 44
+        }
+      },
+      "11": {
+        start: {
+          line: 14,
+          column: 4
+        },
+        end: {
+          line: 14,
+          column: 44
+        }
+      },
+      "12": {
+        start: {
+          line: 17,
+          column: 0
+        },
+        end: {
+          line: 22,
+          column: 72
+        }
+      },
+      "13": {
+        start: {
+          line: 18,
+          column: 4
+        },
+        end: {
+          line: 18,
+          column: 45
+        }
+      },
+      "14": {
+        start: {
+          line: 19,
+          column: 4
+        },
+        end: {
+          line: 19,
+          column: 41
+        }
+      },
+      "15": {
+        start: {
+          line: 20,
+          column: 4
+        },
+        end: {
+          line: 20,
+          column: 37
+        }
+      },
+      "16": {
+        start: {
+          line: 21,
+          column: 4
+        },
+        end: {
+          line: 21,
+          column: 41
+        }
+      }
+    },
+    fnMap: {
+      "0": {
+        name: "(anonymous_0)",
+        decl: {
+          start: {
+            line: 5,
+            column: 1
+          },
+          end: {
+            line: 5,
+            column: 2
+          }
+        },
+        loc: {
+          start: {
+            line: 5,
+            column: 29
+          },
+          end: {
+            line: 15,
+            column: 1
+          }
+        },
+        line: 5
+      },
+      "1": {
+        name: "(anonymous_1)",
+        decl: {
+          start: {
+            line: 17,
+            column: 1
+          },
+          end: {
+            line: 17,
+            column: 2
+          }
+        },
+        loc: {
+          start: {
+            line: 17,
+            column: 28
+          },
+          end: {
+            line: 22,
+            column: 1
+          }
+        },
+        line: 17
+      }
+    },
+    branchMap: {
+      "0": {
+        loc: {
+          start: {
+            line: 15,
+            column: 3
+          },
+          end: {
+            line: 15,
+            column: 73
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 15,
+            column: 3
+          },
+          end: {
+            line: 15,
+            column: 19
+          }
+        }, {
+          start: {
+            line: 15,
+            column: 24
+          },
+          end: {
+            line: 15,
+            column: 72
+          }
+        }],
+        line: 15
+      },
+      "1": {
+        loc: {
+          start: {
+            line: 22,
+            column: 3
+          },
+          end: {
+            line: 22,
+            column: 70
+          }
+        },
+        type: "binary-expr",
+        locations: [{
+          start: {
+            line: 22,
+            column: 3
+          },
+          end: {
+            line: 22,
+            column: 18
+          }
+        }, {
+          start: {
+            line: 22,
+            column: 23
+          },
+          end: {
+            line: 22,
+            column: 69
+          }
+        }],
+        line: 22
+      }
+    },
+    s: {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0
+    },
+    f: {
+      "0": 0,
+      "1": 0
+    },
+    b: {
+      "0": [0, 0],
+      "1": [0, 0]
+    },
+    inputSourceMap: {
+      file: "/app/src/core/reputation/types.ts",
+      mappings: ";;;AAoBA,IAAY,gBAUX;AAVD,WAAY,gBAAgB;IAC1B,iCAAa,CAAA;IACb,qCAAiB,CAAA;IACjB,2CAAuB,CAAA;IACvB,2CAAuB,CAAA;IACvB,qCAAiB,CAAA;IACjB,mDAA+B,CAAA;IAC/B,uCAAmB,CAAA;IACnB,uCAAmB,CAAA;IACnB,uCAAmB,CAAA;AACrB,CAAC,EAVW,gBAAgB,gCAAhB,gBAAgB,QAU3B;AAUD,IAAY,eAKX;AALD,WAAY,eAAe;IACzB,wCAAqB,CAAA;IACrB,oCAAiB,CAAA;IACjB,gCAAa,CAAA;IACb,oCAAiB,CAAA,CAAS,cAAc;AAC1C,CAAC,EALW,eAAe,+BAAf,eAAe,QAK1B",
+      names: [],
+      sources: ["/app/src/core/reputation/types.ts"],
+      sourcesContent: ["// src/core/reputation/types.ts\nexport interface User {\n  id: string;\n  address: string;\n  name: string;\n  email: string;\n  createdAt: Date;\n  updatedAt: Date;\n}\n\nexport interface Contribution {\n  id: string;\n  userId: string;\n  type: ContributionType;\n  value: number;\n  description: string;\n  verified: boolean;\n  createdAt: Date;\n}\n\nexport enum ContributionType {\n  CODE = 'code',\n  REVIEW = 'review',\n  EDUCATION = 'education',\n  MENTORING = 'mentoring',\n  DESIGN = 'design',\n  DOCUMENTATION = 'documentation',\n  TESTING = 'testing',\n  BUG_FIX = 'bug_fix',\n  FEATURE = 'feature'\n}\n\nexport interface ReputationScore {\n  userId: string;\n  score: number;\n  level: ReputationLevel;\n  contributions: Contribution[];\n  lastUpdated: Date;\n}\n\nexport enum ReputationLevel {\n  SEEDLING = 'seedling',    // 0-50 points\n  SPROUT = 'sprout',        // 51-150 points\n  TREE = 'tree',            // 151-500 points\n  FOREST = 'forest'         // 501+ points\n}\n\nexport interface ReputationCalculation {\n  baseScore: number;\n  multipliers: {\n    [key in ContributionType]: number;\n  };\n  bonuses: {\n    consistency: number;\n    quality: number;\n    community: number;\n  };\n}\n"],
+      version: 3
+    },
+    _coverageSchema: "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    hash: "ad905b985212ea4efc7ab8baadfdad6472c3e6e9"
+  };
+  var coverage = global[gcv] || (global[gcv] = {});
+  if (!coverage[path] || coverage[path].hash !== hash) {
+    coverage[path] = coverageData;
+  }
+  var actualCoverage = coverage[path];
+  {
+    // @ts-ignore
+    cov_1sc5htlf35 = function () {
+      return actualCoverage;
+    };
+  }
+  return actualCoverage;
+}
+cov_1sc5htlf35();
+cov_1sc5htlf35().s[0]++;
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+/* istanbul ignore next */
+cov_1sc5htlf35().s[1]++;
+exports.ReputationLevel = exports.ContributionType = void 0;
+var ContributionType;
+/* istanbul ignore next */
+cov_1sc5htlf35().s[2]++;
+(function (ContributionType) {
+  /* istanbul ignore next */
+  cov_1sc5htlf35().f[0]++;
+  cov_1sc5htlf35().s[3]++;
+  ContributionType["CODE"] = "code";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[4]++;
+  ContributionType["REVIEW"] = "review";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[5]++;
+  ContributionType["EDUCATION"] = "education";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[6]++;
+  ContributionType["MENTORING"] = "mentoring";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[7]++;
+  ContributionType["DESIGN"] = "design";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[8]++;
+  ContributionType["DOCUMENTATION"] = "documentation";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[9]++;
+  ContributionType["TESTING"] = "testing";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[10]++;
+  ContributionType["BUG_FIX"] = "bug_fix";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[11]++;
+  ContributionType["FEATURE"] = "feature";
+})(
+/* istanbul ignore next */
+(cov_1sc5htlf35().b[0][0]++, ContributionType) ||
+/* istanbul ignore next */
+(cov_1sc5htlf35().b[0][1]++, exports.ContributionType = ContributionType = {}));
+var ReputationLevel;
+/* istanbul ignore next */
+cov_1sc5htlf35().s[12]++;
+(function (ReputationLevel) {
+  /* istanbul ignore next */
+  cov_1sc5htlf35().f[1]++;
+  cov_1sc5htlf35().s[13]++;
+  ReputationLevel["SEEDLING"] = "seedling";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[14]++;
+  ReputationLevel["SPROUT"] = "sprout";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[15]++;
+  ReputationLevel["TREE"] = "tree";
+  /* istanbul ignore next */
+  cov_1sc5htlf35().s[16]++;
+  ReputationLevel["FOREST"] = "forest"; // 501+ points
+})(
+/* istanbul ignore next */
+(cov_1sc5htlf35().b[1][0]++, ReputationLevel) ||
+/* istanbul ignore next */
+(cov_1sc5htlf35().b[1][1]++, exports.ReputationLevel = ReputationLevel = {}));
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJjb3ZfMXNjNWh0bGYzNSIsImFjdHVhbENvdmVyYWdlIiwicyIsIkNvbnRyaWJ1dGlvblR5cGUiLCJmIiwiYiIsImV4cG9ydHMiLCJSZXB1dGF0aW9uTGV2ZWwiXSwic291cmNlcyI6WyIvYXBwL3NyYy9jb3JlL3JlcHV0YXRpb24vdHlwZXMudHMiXSwic291cmNlc0NvbnRlbnQiOlsiLy8gc3JjL2NvcmUvcmVwdXRhdGlvbi90eXBlcy50c1xuZXhwb3J0IGludGVyZmFjZSBVc2VyIHtcbiAgaWQ6IHN0cmluZztcbiAgYWRkcmVzczogc3RyaW5nO1xuICBuYW1lOiBzdHJpbmc7XG4gIGVtYWlsOiBzdHJpbmc7XG4gIGNyZWF0ZWRBdDogRGF0ZTtcbiAgdXBkYXRlZEF0OiBEYXRlO1xufVxuXG5leHBvcnQgaW50ZXJmYWNlIENvbnRyaWJ1dGlvbiB7XG4gIGlkOiBzdHJpbmc7XG4gIHVzZXJJZDogc3RyaW5nO1xuICB0eXBlOiBDb250cmlidXRpb25UeXBlO1xuICB2YWx1ZTogbnVtYmVyO1xuICBkZXNjcmlwdGlvbjogc3RyaW5nO1xuICB2ZXJpZmllZDogYm9vbGVhbjtcbiAgY3JlYXRlZEF0OiBEYXRlO1xufVxuXG5leHBvcnQgZW51bSBDb250cmlidXRpb25UeXBlIHtcbiAgQ09ERSA9ICdjb2RlJyxcbiAgUkVWSUVXID0gJ3JldmlldycsXG4gIEVEVUNBVElPTiA9ICdlZHVjYXRpb24nLFxuICBNRU5UT1JJTkcgPSAnbWVudG9yaW5nJyxcbiAgREVTSUdOID0gJ2Rlc2lnbicsXG4gIERPQ1VNRU5UQVRJT04gPSAnZG9jdW1lbnRhdGlvbicsXG4gIFRFU1RJTkcgPSAndGVzdGluZycsXG4gIEJVR19GSVggPSAnYnVnX2ZpeCcsXG4gIEZFQVRVUkUgPSAnZmVhdHVyZSdcbn1cblxuZXhwb3J0IGludGVyZmFjZSBSZXB1dGF0aW9uU2NvcmUge1xuICB1c2VySWQ6IHN0cmluZztcbiAgc2NvcmU6IG51bWJlcjtcbiAgbGV2ZWw6IFJlcHV0YXRpb25MZXZlbDtcbiAgY29udHJpYnV0aW9uczogQ29udHJpYnV0aW9uW107XG4gIGxhc3RVcGRhdGVkOiBEYXRlO1xufVxuXG5leHBvcnQgZW51bSBSZXB1dGF0aW9uTGV2ZWwge1xuICBTRUVETElORyA9ICdzZWVkbGluZycsICAgIC8vIDAtNTAgcG9pbnRzXG4gIFNQUk9VVCA9ICdzcHJvdXQnLCAgICAgICAgLy8gNTEtMTUwIHBvaW50c1xuICBUUkVFID0gJ3RyZWUnLCAgICAgICAgICAgIC8vIDE1MS01MDAgcG9pbnRzXG4gIEZPUkVTVCA9ICdmb3Jlc3QnICAgICAgICAgLy8gNTAxKyBwb2ludHNcbn1cblxuZXhwb3J0IGludGVyZmFjZSBSZXB1dGF0aW9uQ2FsY3VsYXRpb24ge1xuICBiYXNlU2NvcmU6IG51bWJlcjtcbiAgbXVsdGlwbGllcnM6IHtcbiAgICBba2V5IGluIENvbnRyaWJ1dGlvblR5cGVdOiBudW1iZXI7XG4gIH07XG4gIGJvbnVzZXM6IHtcbiAgICBjb25zaXN0ZW5jeTogbnVtYmVyO1xuICAgIHF1YWxpdHk6IG51bWJlcjtcbiAgICBjb21tdW5pdHk6IG51bWJlcjtcbiAgfTtcbn1cbiJdLCJtYXBwaW5ncyI6Ijs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7SUF3Q1k7SUFBQUEsY0FBQSxZQUFBQSxDQUFBO01BQUEsT0FBQUMsY0FBQTtJQUFBO0VBQUE7RUFBQSxPQUFBQSxjQUFBO0FBQUE7QUFBQUQsY0FBQTtBQUFBQSxjQUFBLEdBQUFFLENBQUE7Ozs7Ozs7QUFwQlosSUFBWUMsZ0JBVVg7QUFBQTtBQUFBSCxjQUFBLEdBQUFFLENBQUE7QUFWRCxXQUFZQyxnQkFBZ0I7RUFBQTtFQUFBSCxjQUFBLEdBQUFJLENBQUE7RUFBQUosY0FBQSxHQUFBRSxDQUFBO0VBQzFCQyxnQkFBQSxpQkFBYTtFQUFBO0VBQUFILGNBQUEsR0FBQUUsQ0FBQTtFQUNiQyxnQkFBQSxxQkFBaUI7RUFBQTtFQUFBSCxjQUFBLEdBQUFFLENBQUE7RUFDakJDLGdCQUFBLDJCQUF1QjtFQUFBO0VBQUFILGNBQUEsR0FBQUUsQ0FBQTtFQUN2QkMsZ0JBQUEsMkJBQXVCO0VBQUE7RUFBQUgsY0FBQSxHQUFBRSxDQUFBO0VBQ3ZCQyxnQkFBQSxxQkFBaUI7RUFBQTtFQUFBSCxjQUFBLEdBQUFFLENBQUE7RUFDakJDLGdCQUFBLG1DQUErQjtFQUFBO0VBQUFILGNBQUEsR0FBQUUsQ0FBQTtFQUMvQkMsZ0JBQUEsdUJBQW1CO0VBQUE7RUFBQUgsY0FBQSxHQUFBRSxDQUFBO0VBQ25CQyxnQkFBQSx1QkFBbUI7RUFBQTtFQUFBSCxjQUFBLEdBQUFFLENBQUE7RUFDbkJDLGdCQUFBLHVCQUFtQjtBQUNyQixDQUFDO0FBVlc7QUFBQSxDQUFBSCxjQUFBLEdBQUFLLENBQUEsVUFBQUYsZ0JBQWdCO0FBQUE7QUFBQSxDQUFBSCxjQUFBLEdBQUFLLENBQUEsVUFBQUMsT0FBQSxDQUFBSCxnQkFBQSxHQUFoQkEsZ0JBQWdCO0FBb0I1QixJQUFZSSxlQUtYO0FBQUE7QUFBQVAsY0FBQSxHQUFBRSxDQUFBO0FBTEQsV0FBWUssZUFBZTtFQUFBO0VBQUFQLGNBQUEsR0FBQUksQ0FBQTtFQUFBSixjQUFBLEdBQUFFLENBQUE7RUFDekJLLGVBQUEseUJBQXFCO0VBQUE7RUFBQVAsY0FBQSxHQUFBRSxDQUFBO0VBQ3JCSyxlQUFBLHFCQUFpQjtFQUFBO0VBQUFQLGNBQUEsR0FBQUUsQ0FBQTtFQUNqQkssZUFBQSxpQkFBYTtFQUFBO0VBQUFQLGNBQUEsR0FBQUUsQ0FBQTtFQUNiSyxlQUFBLHFCQUFpQixFQUFTO0FBQzVCLENBQUM7QUFMVztBQUFBLENBQUFQLGNBQUEsR0FBQUssQ0FBQSxVQUFBRSxlQUFlO0FBQUE7QUFBQSxDQUFBUCxjQUFBLEdBQUFLLENBQUEsVUFBQUMsT0FBQSxDQUFBQyxlQUFBLEdBQWZBLGVBQWUiLCJpZ25vcmVMaXN0IjpbXX0=

@@ -1,0 +1,248 @@
+f719690d3b6c4e639b6574825dafbe12
+"use strict";
+
+/* istanbul ignore next */
+function cov_szcx3w6ct() {
+  var path = "/app/src/api/rest/routes/reputation.ts";
+  var hash = "f5e7fd399f3e31633f8d2232badac359667d40aa";
+  var global = new Function("return this")();
+  var gcv = "__coverage__";
+  var coverageData = {
+    path: "/app/src/api/rest/routes/reputation.ts",
+    statementMap: {
+      "0": {
+        start: {
+          line: 2,
+          column: 0
+        },
+        end: {
+          line: 2,
+          column: 62
+        }
+      },
+      "1": {
+        start: {
+          line: 3,
+          column: 0
+        },
+        end: {
+          line: 3,
+          column: 34
+        }
+      },
+      "2": {
+        start: {
+          line: 5,
+          column: 18
+        },
+        end: {
+          line: 5,
+          column: 36
+        }
+      },
+      "3": {
+        start: {
+          line: 6,
+          column: 31
+        },
+        end: {
+          line: 6,
+          column: 77
+        }
+      },
+      "4": {
+        start: {
+          line: 7,
+          column: 15
+        },
+        end: {
+          line: 7,
+          column: 44
+        }
+      },
+      "5": {
+        start: {
+          line: 8,
+          column: 21
+        },
+        end: {
+          line: 8,
+          column: 56
+        }
+      },
+      "6": {
+        start: {
+          line: 9,
+          column: 15
+        },
+        end: {
+          line: 9,
+          column: 38
+        }
+      },
+      "7": {
+        start: {
+          line: 10,
+          column: 0
+        },
+        end: {
+          line: 10,
+          column: 34
+        }
+      },
+      "8": {
+        start: {
+          line: 11,
+          column: 29
+        },
+        end: {
+          line: 11,
+          column: 78
+        }
+      },
+      "9": {
+        start: {
+          line: 13,
+          column: 0
+        },
+        end: {
+          line: 13,
+          column: 86
+        }
+      },
+      "10": {
+        start: {
+          line: 15,
+          column: 0
+        },
+        end: {
+          line: 15,
+          column: 126
+        }
+      },
+      "11": {
+        start: {
+          line: 17,
+          column: 0
+        },
+        end: {
+          line: 17,
+          column: 97
+        }
+      },
+      "12": {
+        start: {
+          line: 19,
+          column: 0
+        },
+        end: {
+          line: 19,
+          column: 88
+        }
+      },
+      "13": {
+        start: {
+          line: 21,
+          column: 0
+        },
+        end: {
+          line: 21,
+          column: 159
+        }
+      }
+    },
+    fnMap: {},
+    branchMap: {},
+    s: {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0
+    },
+    f: {},
+    b: {},
+    inputSourceMap: {
+      file: "/app/src/api/rest/routes/reputation.ts",
+      mappings: ";;;AAAA,oCAAoC;AACpC,qCAAiC;AACjC,8EAA2E;AAC3E,6CAAyE;AACzE,yDAAgE;AAEhE,MAAM,MAAM,GAAG,IAAA,gBAAM,GAAE,CAAC;AAkBL,kCAAgB;AAjBnC,MAAM,oBAAoB,GAAG,IAAI,2CAAoB,EAAE,CAAC;AAExD,kCAAkC;AAClC,MAAM,CAAC,GAAG,CAAC,UAAU,EAAE,qBAAc,EAAE,oBAAoB,CAAC,iBAAiB,CAAC,CAAC;AAE/E,uBAAuB;AACvB,MAAM,CAAC,IAAI,CAAC,YAAY,EAAE,qBAAc,EAAE,iCAAoB,EAAE,oBAAoB,CAAC,mBAAmB,CAAC,CAAC;AAE1G,6BAA6B;AAC7B,MAAM,CAAC,GAAG,CAAC,kBAAkB,EAAE,qBAAc,EAAE,oBAAoB,CAAC,oBAAoB,CAAC,CAAC;AAE1F,6BAA6B;AAC7B,MAAM,CAAC,GAAG,CAAC,mBAAmB,EAAE,qBAAc,EAAE,oBAAoB,CAAC,UAAU,CAAC,CAAC;AAEjF,qDAAqD;AACrD,MAAM,CAAC,GAAG,CAAC,UAAU,EAAE,qBAAc,EAAE,IAAA,0BAAmB,EAAC,OAAO,CAAC,EAAE,iCAAoB,EAAE,oBAAoB,CAAC,aAAa,CAAC,CAAC",
+      names: [],
+      sources: ["/app/src/api/rest/routes/reputation.ts"],
+      sourcesContent: ["// src/api/rest/routes/reputation.ts\nimport { Router } from 'express';\nimport { ReputationController } from '../controllers/ReputationController';\nimport { authMiddleware, authorizeMiddleware } from '../middleware/auth';\nimport { validationMiddleware } from '../middleware/validation';\n\nconst router = Router();\nconst reputationController = new ReputationController();\n\n// \u041F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u0440\u0435\u043F\u0443\u0442\u0430\u0446\u0438\u044E \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044F\nrouter.get('/:userId', authMiddleware, reputationController.getUserReputation);\n\n// \u0420\u0430\u0441\u0441\u0447\u0438\u0442\u0430\u0442\u044C \u0440\u0435\u043F\u0443\u0442\u0430\u0446\u0438\u044E\nrouter.post('/calculate', authMiddleware, validationMiddleware, reputationController.calculateReputation);\n\n// \u041F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u0438\u0441\u0442\u043E\u0440\u0438\u044E \u0440\u0435\u043F\u0443\u0442\u0430\u0446\u0438\u0438\nrouter.get('/:userId/history', authMiddleware, reputationController.getReputationHistory);\n\n// \u041F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u043C\u0435\u0442\u0440\u0438\u043A\u0438 \u0440\u0435\u043F\u0443\u0442\u0430\u0446\u0438\u0438\nrouter.get('/metrics/overview', authMiddleware, reputationController.getMetrics);\n\n// \u041E\u0431\u043D\u043E\u0432\u0438\u0442\u044C \u0432\u0435\u0441\u0430 \u0432\u043A\u043B\u0430\u0434\u043E\u0432 (\u0442\u043E\u043B\u044C\u043A\u043E \u0434\u043B\u044F \u0430\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440\u043E\u0432)\nrouter.put('/weights', authMiddleware, authorizeMiddleware('admin'), validationMiddleware, reputationController.updateWeights);\n\nexport { router as reputationRoutes };\n"],
+      version: 3
+    },
+    _coverageSchema: "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    hash: "f5e7fd399f3e31633f8d2232badac359667d40aa"
+  };
+  var coverage = global[gcv] || (global[gcv] = {});
+  if (!coverage[path] || coverage[path].hash !== hash) {
+    coverage[path] = coverageData;
+  }
+  var actualCoverage = coverage[path];
+  {
+    // @ts-ignore
+    cov_szcx3w6ct = function () {
+      return actualCoverage;
+    };
+  }
+  return actualCoverage;
+}
+cov_szcx3w6ct();
+cov_szcx3w6ct().s[0]++;
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+/* istanbul ignore next */
+cov_szcx3w6ct().s[1]++;
+exports.reputationRoutes = void 0;
+// src/api/rest/routes/reputation.ts
+const express_1 =
+/* istanbul ignore next */
+(cov_szcx3w6ct().s[2]++, require("express"));
+const ReputationController_1 =
+/* istanbul ignore next */
+(cov_szcx3w6ct().s[3]++, require("../controllers/ReputationController"));
+const auth_1 =
+/* istanbul ignore next */
+(cov_szcx3w6ct().s[4]++, require("../middleware/auth"));
+const validation_1 =
+/* istanbul ignore next */
+(cov_szcx3w6ct().s[5]++, require("../middleware/validation"));
+const router =
+/* istanbul ignore next */
+(cov_szcx3w6ct().s[6]++, (0, express_1.Router)());
+/* istanbul ignore next */
+cov_szcx3w6ct().s[7]++;
+exports.reputationRoutes = router;
+const reputationController =
+/* istanbul ignore next */
+(cov_szcx3w6ct().s[8]++, new ReputationController_1.ReputationController());
+// Получить репутацию пользователя
+/* istanbul ignore next */
+cov_szcx3w6ct().s[9]++;
+router.get('/:userId', auth_1.authMiddleware, reputationController.getUserReputation);
+// Рассчитать репутацию
+/* istanbul ignore next */
+cov_szcx3w6ct().s[10]++;
+router.post('/calculate', auth_1.authMiddleware, validation_1.validationMiddleware, reputationController.calculateReputation);
+// Получить историю репутации
+/* istanbul ignore next */
+cov_szcx3w6ct().s[11]++;
+router.get('/:userId/history', auth_1.authMiddleware, reputationController.getReputationHistory);
+// Получить метрики репутации
+/* istanbul ignore next */
+cov_szcx3w6ct().s[12]++;
+router.get('/metrics/overview', auth_1.authMiddleware, reputationController.getMetrics);
+// Обновить веса вкладов (только для администраторов)
+/* istanbul ignore next */
+cov_szcx3w6ct().s[13]++;
+router.put('/weights', auth_1.authMiddleware, (0, auth_1.authorizeMiddleware)('admin'), validation_1.validationMiddleware, reputationController.updateWeights);
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJjb3Zfc3pjeDN3NmN0IiwiYWN0dWFsQ292ZXJhZ2UiLCJzIiwiZXhwcmVzc18xIiwicmVxdWlyZSIsIlJlcHV0YXRpb25Db250cm9sbGVyXzEiLCJhdXRoXzEiLCJ2YWxpZGF0aW9uXzEiLCJyb3V0ZXIiLCJSb3V0ZXIiLCJleHBvcnRzIiwicmVwdXRhdGlvblJvdXRlcyIsInJlcHV0YXRpb25Db250cm9sbGVyIiwiUmVwdXRhdGlvbkNvbnRyb2xsZXIiLCJnZXQiLCJhdXRoTWlkZGxld2FyZSIsImdldFVzZXJSZXB1dGF0aW9uIiwicG9zdCIsInZhbGlkYXRpb25NaWRkbGV3YXJlIiwiY2FsY3VsYXRlUmVwdXRhdGlvbiIsImdldFJlcHV0YXRpb25IaXN0b3J5IiwiZ2V0TWV0cmljcyIsInB1dCIsImF1dGhvcml6ZU1pZGRsZXdhcmUiLCJ1cGRhdGVXZWlnaHRzIl0sInNvdXJjZXMiOlsiL2FwcC9zcmMvYXBpL3Jlc3Qvcm91dGVzL3JlcHV0YXRpb24udHMiXSwic291cmNlc0NvbnRlbnQiOlsiLy8gc3JjL2FwaS9yZXN0L3JvdXRlcy9yZXB1dGF0aW9uLnRzXG5pbXBvcnQgeyBSb3V0ZXIgfSBmcm9tICdleHByZXNzJztcbmltcG9ydCB7IFJlcHV0YXRpb25Db250cm9sbGVyIH0gZnJvbSAnLi4vY29udHJvbGxlcnMvUmVwdXRhdGlvbkNvbnRyb2xsZXInO1xuaW1wb3J0IHsgYXV0aE1pZGRsZXdhcmUsIGF1dGhvcml6ZU1pZGRsZXdhcmUgfSBmcm9tICcuLi9taWRkbGV3YXJlL2F1dGgnO1xuaW1wb3J0IHsgdmFsaWRhdGlvbk1pZGRsZXdhcmUgfSBmcm9tICcuLi9taWRkbGV3YXJlL3ZhbGlkYXRpb24nO1xuXG5jb25zdCByb3V0ZXIgPSBSb3V0ZXIoKTtcbmNvbnN0IHJlcHV0YXRpb25Db250cm9sbGVyID0gbmV3IFJlcHV0YXRpb25Db250cm9sbGVyKCk7XG5cbi8vINCf0L7Qu9GD0YfQuNGC0Ywg0YDQtdC/0YPRgtCw0YbQuNGOINC/0L7Qu9GM0LfQvtCy0LDRgtC10LvRj1xucm91dGVyLmdldCgnLzp1c2VySWQnLCBhdXRoTWlkZGxld2FyZSwgcmVwdXRhdGlvbkNvbnRyb2xsZXIuZ2V0VXNlclJlcHV0YXRpb24pO1xuXG4vLyDQoNCw0YHRgdGH0LjRgtCw0YLRjCDRgNC10L/Rg9GC0LDRhtC40Y5cbnJvdXRlci5wb3N0KCcvY2FsY3VsYXRlJywgYXV0aE1pZGRsZXdhcmUsIHZhbGlkYXRpb25NaWRkbGV3YXJlLCByZXB1dGF0aW9uQ29udHJvbGxlci5jYWxjdWxhdGVSZXB1dGF0aW9uKTtcblxuLy8g0J/QvtC70YPRh9C40YLRjCDQuNGB0YLQvtGA0LjRjiDRgNC10L/Rg9GC0LDRhtC40LhcbnJvdXRlci5nZXQoJy86dXNlcklkL2hpc3RvcnknLCBhdXRoTWlkZGxld2FyZSwgcmVwdXRhdGlvbkNvbnRyb2xsZXIuZ2V0UmVwdXRhdGlvbkhpc3RvcnkpO1xuXG4vLyDQn9C+0LvRg9GH0LjRgtGMINC80LXRgtGA0LjQutC4INGA0LXQv9GD0YLQsNGG0LjQuFxucm91dGVyLmdldCgnL21ldHJpY3Mvb3ZlcnZpZXcnLCBhdXRoTWlkZGxld2FyZSwgcmVwdXRhdGlvbkNvbnRyb2xsZXIuZ2V0TWV0cmljcyk7XG5cbi8vINCe0LHQvdC+0LLQuNGC0Ywg0LLQtdGB0LAg0LLQutC70LDQtNC+0LIgKNGC0L7Qu9GM0LrQviDQtNC70Y8g0LDQtNC80LjQvdC40YHRgtGA0LDRgtC+0YDQvtCyKVxucm91dGVyLnB1dCgnL3dlaWdodHMnLCBhdXRoTWlkZGxld2FyZSwgYXV0aG9yaXplTWlkZGxld2FyZSgnYWRtaW4nKSwgdmFsaWRhdGlvbk1pZGRsZXdhcmUsIHJlcHV0YXRpb25Db250cm9sbGVyLnVwZGF0ZVdlaWdodHMpO1xuXG5leHBvcnQgeyByb3V0ZXIgYXMgcmVwdXRhdGlvblJvdXRlcyB9O1xuIl0sIm1hcHBpbmdzIjoiOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7SUFlQTtJQUFBQSxhQUFBLFlBQUFBLENBQUE7TUFBQSxPQUFBQyxjQUFBO0lBQUE7RUFBQTtFQUFBLE9BQUFBLGNBQUE7QUFBQTtBQUFBRCxhQUFBO0FBQUFBLGFBQUEsR0FBQUUsQ0FBQTs7Ozs7OztBQWZBO0FBQ0EsTUFBQUMsU0FBQTtBQUFBO0FBQUEsQ0FBQUgsYUFBQSxHQUFBRSxDQUFBLE9BQUFFLE9BQUE7QUFDQSxNQUFBQyxzQkFBQTtBQUFBO0FBQUEsQ0FBQUwsYUFBQSxHQUFBRSxDQUFBLE9BQUFFLE9BQUE7QUFDQSxNQUFBRSxNQUFBO0FBQUE7QUFBQSxDQUFBTixhQUFBLEdBQUFFLENBQUEsT0FBQUUsT0FBQTtBQUNBLE1BQUFHLFlBQUE7QUFBQTtBQUFBLENBQUFQLGFBQUEsR0FBQUUsQ0FBQSxPQUFBRSxPQUFBO0FBRUEsTUFBTUksTUFBTTtBQUFBO0FBQUEsQ0FBQVIsYUFBQSxHQUFBRSxDQUFBLE9BQUcsSUFBQUMsU0FBQSxDQUFBTSxNQUFNLEdBQUU7QUFBQztBQUFBVCxhQUFBLEdBQUFFLENBQUE7QUFrQkxRLE9BQUEsQ0FBQUMsZ0JBQUEsR0FBQUgsTUFBQTtBQWpCbkIsTUFBTUksb0JBQW9CO0FBQUE7QUFBQSxDQUFBWixhQUFBLEdBQUFFLENBQUEsT0FBRyxJQUFJRyxzQkFBQSxDQUFBUSxvQkFBb0IsRUFBRTtBQUV2RDtBQUFBO0FBQUFiLGFBQUEsR0FBQUUsQ0FBQTtBQUNBTSxNQUFNLENBQUNNLEdBQUcsQ0FBQyxVQUFVLEVBQUVSLE1BQUEsQ0FBQVMsY0FBYyxFQUFFSCxvQkFBb0IsQ0FBQ0ksaUJBQWlCLENBQUM7QUFFOUU7QUFBQTtBQUFBaEIsYUFBQSxHQUFBRSxDQUFBO0FBQ0FNLE1BQU0sQ0FBQ1MsSUFBSSxDQUFDLFlBQVksRUFBRVgsTUFBQSxDQUFBUyxjQUFjLEVBQUVSLFlBQUEsQ0FBQVcsb0JBQW9CLEVBQUVOLG9CQUFvQixDQUFDTyxtQkFBbUIsQ0FBQztBQUV6RztBQUFBO0FBQUFuQixhQUFBLEdBQUFFLENBQUE7QUFDQU0sTUFBTSxDQUFDTSxHQUFHLENBQUMsa0JBQWtCLEVBQUVSLE1BQUEsQ0FBQVMsY0FBYyxFQUFFSCxvQkFBb0IsQ0FBQ1Esb0JBQW9CLENBQUM7QUFFekY7QUFBQTtBQUFBcEIsYUFBQSxHQUFBRSxDQUFBO0FBQ0FNLE1BQU0sQ0FBQ00sR0FBRyxDQUFDLG1CQUFtQixFQUFFUixNQUFBLENBQUFTLGNBQWMsRUFBRUgsb0JBQW9CLENBQUNTLFVBQVUsQ0FBQztBQUVoRjtBQUFBO0FBQUFyQixhQUFBLEdBQUFFLENBQUE7QUFDQU0sTUFBTSxDQUFDYyxHQUFHLENBQUMsVUFBVSxFQUFFaEIsTUFBQSxDQUFBUyxjQUFjLEVBQUUsSUFBQVQsTUFBQSxDQUFBaUIsbUJBQW1CLEVBQUMsT0FBTyxDQUFDLEVBQUVoQixZQUFBLENBQUFXLG9CQUFvQixFQUFFTixvQkFBb0IsQ0FBQ1ksYUFBYSxDQUFDIiwiaWdub3JlTGlzdCI6W119
