@@ -22,4 +22,20 @@ export class SmartContractService {
   async getContract(id: string): Promise<SmartContract | undefined> {
     return this.contracts.get(id);
   }
+
+  async calculateReward(contribution: any): Promise<number> {
+    // Mock implementation for reward calculation
+    // In real system, this would calculate based on contribution value and reputation
+    return contribution.value * 0.1; // 10% of contribution value as reward
+  }
+
+  async executeContract(contractId: string, functionName: string, params: any[]): Promise<{ success: boolean; data?: any }> {
+    const contract = this.contracts.get(contractId);
+    if (!contract) {
+      throw new Error('Contract not found');
+    }
+
+    // Mock implementation for contract execution
+    return { success: true, data: { contractId, functionName, params } };
+  }
 }
