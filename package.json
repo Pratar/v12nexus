@@ -1,0 +1,84 @@
+{
+  "name": "v12nexus",
+  "version": "1.0.0",
+  "description": "A Decentralized Ecosystem for Collaboration and Growth",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\" \"npm run dev:blockchain\"",
+    "dev:frontend": "cd src/frontend && npm run dev",
+    "dev:backend": "cd src/backend && npm run dev",
+    "dev:blockchain": "cd src/core/blockchain && npm run dev",
+    "build": "npm run build:frontend && npm run build:backend && npm run build:contracts",
+    "build:frontend": "cd src/frontend && npm run build",
+    "build:backend": "cd src/backend && npm run build",
+    "build:contracts": "cd src/core/smart-contracts && npm run build",
+    "test": "npm run test:unit && npm run test:integration && npm run test:e2e",
+    "test:unit": "jest --testPathPattern=tests/unit",
+    "test:integration": "jest --testPathPattern=tests/integration",
+    "test:e2e": "playwright test",
+    "lint": "eslint src/ tests/ --ext .js,.ts,.tsx,.jsx",
+    "lint:fix": "eslint src/ tests/ --ext .js,.ts,.tsx,.jsx --fix",
+    "format": "prettier --write \"src/**/*.{js,ts,tsx,jsx,json,css,md}\"",
+    "type-check": "tsc --noEmit",
+    "security": "npm audit && snyk test",
+    "docs": "typedoc src/ --out docs/api",
+    "deploy": "npm run build && npm run deploy:contracts && npm run deploy:frontend",
+    "deploy:contracts": "cd src/core/smart-contracts && npm run deploy",
+    "deploy:frontend": "cd src/frontend && npm run deploy"
+  },
+  "keywords": [
+    "decentralized",
+    "blockchain",
+    "collaboration",
+    "reputation",
+    "education",
+    "smart-contracts",
+    "peer-to-peer",
+    "ecosystem"
+  ],
+  "author": "Project v12 Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/v12nexus/v12nexus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/v12nexus/v12nexus/issues"
+  },
+  "homepage": "https://github.com/v12nexus/v12nexus#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "concurrently": "^8.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "husky": "^8.0.0",
+    "jest": "^29.0.0",
+    "lint-staged": "^14.0.0",
+    "playwright": "^1.40.0",
+    "prettier": "^3.0.0",
+    "snyk": "^1.1200.0",
+    "typedoc": "^0.25.0",
+    "typescript": "^5.0.0"
+  },
+  "lint-staged": {
+    "src/**/*.{js,ts,tsx,jsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "src/**/*.{json,css,md}": [
+      "prettier --write"
+    ]
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged",
+      "pre-push": "npm run type-check && npm run test:unit"
+    }
+  }
+}
