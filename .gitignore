@@ -42,9 +42,19 @@ pids/
 # Coverage directory used by tools like istanbul
 coverage/
 *.lcov
+lcov.info
+coverage-final.json
 
 # nyc test coverage
 .nyc_output/
+
+# Jest cache
+.jest_cache/
+jest-cache/
+
+# Test results
+test-results/
+test-output/
 
 # Dependency directories
 jspm_packages/
@@ -88,6 +98,10 @@ public
 # Temporary folders
 tmp/
 temp/
+/dev/shm/v12*
+v12_*
+*.tmp
+*.temp
 
 # Editor directories and files
 .vscode/
@@ -149,3 +163,4 @@ Dockerfile.dev
 sentry.properties
 
 .cursorrules
+.*_cache

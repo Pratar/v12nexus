@@ -65,4 +65,21 @@ export class APIController {
       }
     });
   }
+
+  async getReputation(req: any, res: any): Promise<void> {
+    try {
+      const { userId } = req.params;
+      const reputation = await this.reputationService.calculateReputation(userId);
+
+      res.status(200).json({
+        success: true,
+        data: reputation
+      });
+    } catch (error: any) {
+      res.status(500).json({
+        success: false,
+        error: { code: 'REPUTATION_ERROR', message: error.message }
+      });
+    }
+  }
 }

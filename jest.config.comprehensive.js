@@ -43,7 +43,8 @@ module.exports = {
 
   // Setup files
   setupFilesAfterEnv: [
-    '<rootDir>/tests/setup.comprehensive.ts'
+    '<rootDir>/tests/setup.comprehensive.ts',
+    '<rootDir>/tests/utils/custom-matchers.ts'
   ],
 
   // Coverage configuration

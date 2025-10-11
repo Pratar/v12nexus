@@ -1,7 +1,3 @@
-// src/core/validation/services/ValidationService.ts
-// Validation service implementation
-// MKK/GIOS methodology implementation
-
 import {
   ValidationLevel,
   ValidationResult,

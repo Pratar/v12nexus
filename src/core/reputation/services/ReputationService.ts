@@ -13,9 +13,17 @@ import { IReputationCalculator } from '../interfaces/IReputationCalculator';
 export class ReputationService {
   private calculator: IReputationCalculator;
   private reputationData: Map<string, ReputationScore> = new Map();
+  private contributions: Map<string, Contribution[]> = new Map();
 
-  constructor() {
-    this.calculator = new ReputationCalculator();
+  constructor(calculator?: IReputationCalculator) {
+    this.calculator = calculator || new ReputationCalculator();
+  }
+
+  async addContribution(contribution: Contribution): Promise<void> {
+    const userId = contribution.userId;
+    const userContributions = this.contributions.get(userId) || [];
+    userContributions.push(contribution);
+    this.contributions.set(userId, userContributions);
   }
 
   async updateReputation(userId: string, contribution: Contribution): Promise<void> {
@@ -42,8 +50,9 @@ export class ReputationService {
   }
 
   async calculateReputation(userId: string): Promise<ReputationScore> {
-    const reputation = this.reputationData.get(userId);
-    if (!reputation) {
+    const contributions = this.contributions.get(userId) || [];
+
+    if (contributions.length === 0) {
       return {
         userId,
         score: 0,
@@ -53,7 +62,15 @@ export class ReputationService {
       };
     }
 
-    return reputation;
+    const reputationScore = this.calculator.calculateReputation(contributions);
+
+    return {
+      userId,
+      score: reputationScore.score,
+      level: reputationScore.level,
+      contributions,
+      lastUpdated: new Date()
+    };
   }
 
   async getReputationHistory(userId: string): Promise<any[]> {

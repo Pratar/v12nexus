@@ -22,10 +22,11 @@ export enum ReputationLevel {
   ECOSYSTEM = 'ECOSYSTEM'
 }
 
-export enum ValidationLevel {
-  AUTOMATIC = 'AUTOMATIC',
-  PEER_REVIEW = 'PEER_REVIEW',
-  EXPERT = 'EXPERT'
+export enum UserRole {
+  USER = 'USER',
+  ADMIN = 'ADMIN',
+  MODERATOR = 'MODERATOR',
+  VALIDATOR = 'VALIDATOR'
 }
 
 export enum ValidationStatus {

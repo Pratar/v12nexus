@@ -13,11 +13,16 @@ export class BackendService {
   private reputationService: ReputationService;
   private validationService: ValidationService;
 
-  constructor() {
-    this.databaseService = new DatabaseService();
-    this.authService = new AuthService();
-    this.reputationService = new ReputationService();
-    this.validationService = new ValidationService();
+  constructor(
+    databaseService?: DatabaseService,
+    authService?: AuthService,
+    reputationService?: ReputationService,
+    validationService?: ValidationService
+  ) {
+    this.databaseService = databaseService || new DatabaseService();
+    this.authService = authService || new AuthService();
+    this.reputationService = reputationService || new ReputationService();
+    this.validationService = validationService || new ValidationService();
   }
 
   async processContribution(contribution: any): Promise<{ success: boolean; data?: any }> {
@@ -43,5 +48,17 @@ export class BackendService {
     } catch (error) {
       return { success: false, error: error as Error };
     }
+  }
+
+  async initializeSystem(): Promise<void> {
+    // Mock implementation - initialize all services
+    console.log('Initializing V12Nexus system...');
+    // In real implementation, this would initialize databases, caches, etc.
+  }
+
+  async shutdownSystem(): Promise<void> {
+    // Mock implementation - shutdown all services
+    console.log('Shutting down V12Nexus system...');
+    // In real implementation, this would close connections, cleanup resources, etc.
   }
 }
