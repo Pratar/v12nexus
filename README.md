@@ -44,6 +44,28 @@ npm install
 npm run dev
 ```
 
+## 📚 **Documentation**
+
+### **📖 Complete Wiki Documentation**
+- **[🏠 Home](docs/wiki/Home.md)** - Main wiki page with navigation
+- **[🚀 Quick Start Guide](docs/wiki/Quick-Start-Guide.md)** - Get up and running in minutes
+- **[🏗️ Architecture Overview](docs/wiki/Architecture-Overview.md)** - System design and components
+- **[📖 API Documentation](docs/wiki/API-Documentation.md)** - Complete API reference
+- **[🤝 Contributing Guidelines](docs/wiki/Contributing-Guidelines.md)** - How to contribute
+- **[👤 User Manual](docs/wiki/User-Manual.md)** - Complete user guide
+- **[🔧 Development Guide](docs/wiki/Development-Guide.md)** - Developer documentation
+
+### **📋 Project Management**
+- **[📊 Project Backlog](PROJECT_BACKLOG.md)** - Complete agile project backlog
+- **[🚀 Deployment Guide](DEPLOYMENT.md)** - Deployment instructions
+- **[🔒 Security Policy](SECURITY.md)** - Security guidelines
+- **[📝 Contributing](CONTRIBUTING.md)** - Contribution guidelines
+
+### **🔧 GitHub Wiki Activation**
+- **[📖 Wiki Activation Guide](GITHUB_WIKI_ACTIVATION_GUIDE.md)** - How to activate GitHub Wiki
+- **[📚 Local Wiki Documentation](WIKI/README.md)** - Complete Wiki documentation in repository
+- **Note**: GitHub Wiki requires manual activation through GitHub web interface
+
 ## 💡 Why v12?
 
 | Traditional | **Project v12** |
